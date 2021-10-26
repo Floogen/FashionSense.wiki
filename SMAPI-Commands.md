@@ -1,2 +1,2 @@
 ## Reloading
-Using the `lh_reload` command will reload all Lively Hair content packs and apply the changes to the existing players that utilize the textures. This is useful to apply changes to a content pack and see how they reflect in-game, without having to reload the game itself.
+Using the `fs_reload` command will reload all Fashion Sense content packs and apply the changes to the existing players that utilize the textures. This is useful to apply changes to a content pack and see how they reflect in-game, without having to reload the game itself.
