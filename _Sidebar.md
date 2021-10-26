@@ -2,7 +2,7 @@
 * [Creating a Content Pack][content_pack]
 <br/><br/>
 * Resources
-  * [Examples][examples]
+  * [Examples & Gallery][examples]
   * [Hand Mirror Tool][hand_mirror]
 
 # SMAPI Commands
