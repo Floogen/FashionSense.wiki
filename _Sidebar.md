@@ -13,5 +13,5 @@
 
 [content_pack]: https://github.com/Floogen/LivelyHair/wiki/Creating-a-Content-Pack
 [smapi_reload]: https://github.com/Floogen/LivelyHair/wiki/SMAPI-Commands#reloading
-[hand_mirror]: https://github.com/Floogen/LivelyHair/wiki/Paint-Bucket-Tool
+[hand_mirror]: https://github.com/Floogen/LivelyHair/wiki/Hand-Mirror-Tool
 [examples]: https://github.com/Floogen/LivelyHair/wiki/Examples-&-Gallery
