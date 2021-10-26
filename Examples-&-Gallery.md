@@ -1,4 +1,4 @@
-### [See the example content pack here.](https://github.com/Floogen/AlternativeTextures/tree/development/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures)
+### [See the example content pack here.](https://github.com/Floogen/FashionSense/tree/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack)
 
 # Gallery
 **Character creation menu**
