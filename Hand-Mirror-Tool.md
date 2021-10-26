@@ -9,7 +9,9 @@ The Hand Mirror can be purchased from Pierre's general store for 1500 coins.
 
 ### How to use
 Simply left click while holding the Hand Mirror to use it.
+
 ![](https://imgur.com/8MjVJjs.gif)
+
 
 ### Revert to vanilla hair
 While using the Hand Mirror, set the `Hairstyles` option to `None` to revert back to your vanilla hair.
