@@ -19,5 +19,32 @@ Fashion Sense content packs are compatible with other FS packs, meaning you can 
     a. The image size doesn't matter, so long as it is under 16384x16384 pixels (though smaller files are preferred to reduce memory usage).
 
 
+***
+# Structure
+A Fashion Sense content pack consists of the following structure:
+```
+[FS] Example Pack
+├── manifest.json
+│
+└── Hairs
+    ├── LongHair
+    │   ├── hair.json
+    │   └── hair.png
+    │
+    ├── ShortHairWithCurl
+    │   ├── hair.json
+    │   └── hair.png
+    │
+    └── ShortHairWithFleas
+        ├── hair.json
+        └── hair.png
+```
+
+If this is your first time creating a content pack, it may be useful to read the [Stardew Valley Wiki for creating a content pack](https://stardewvalleywiki.com/Modding:Content_packs).
+
+&nbsp;
+# First Steps
+The first step to making your content pack is to create a top level folder with the name of your content pack. For example: `[FS] Example Pack`.
+
 # Next Step
 If you're looking for examples, see the [examples page](https://github.com/Floogen/FashionSense/wiki/Examples-&-Gallery).
