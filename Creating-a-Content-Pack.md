@@ -1,6 +1,6 @@
 A content pack for **Fashion Sense** (FS) allows mod authors to create hairstyles with the following benefits:
-* Be larger than 16x32 pixels
-* Be animated
+* Can be larger than 16x32 pixels
+* Can be animated
 * Can override the player's hair color
 
 Fashion Sense content packs are compatible with other FS packs, meaning you can have as many Fashion Sense hairstyles as you'd like!
