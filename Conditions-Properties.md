@@ -10,4 +10,4 @@ Name | Description | Expected Value | Example Value
 ------------ | ------------- | ------------- | -------------
 `MovementSpeed` | The speed which the player is moving at.<br/>Affected by terrain, buffs and horse riding. | `long` | `5`
 `MovementDuration` | Duration (milliseconds) that the player has been moving.<br/>The duration resets when the player stops moving. | `long` | `1000`
-`Independent` | Determines how long this section plays in milliseconds | `boolean` | `false` 
+`RidingHorse` | If the player is currently riding a horse | `boolean` | `false` 
