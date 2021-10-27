@@ -1,6 +1,7 @@
 # Overview
 * Tutorials
   * [Creating a Content Pack][content_pack]
+    * [Creating a Content Pack][content_pack]
 <br/><br/>
 * Properties
   * [Hair Model][hairmodel]
