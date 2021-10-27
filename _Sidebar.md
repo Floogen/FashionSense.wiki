@@ -3,6 +3,8 @@
 <br/><br/>
 * Properties
   * [Hair Model][hairmodel]
+  * [Animation][animations]
+  * [Conditions][conditions]
 <br/><br/>
 * Resources
   * [Examples & Gallery][examples]
@@ -13,6 +15,9 @@
 
 [content_pack]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Content-Pack
 [hairmodel]: https://github.com/Floogen/FashionSense/wiki/Hair-Model-Properties
+[animations]: https://github.com/Floogen/FashionSense/wiki/Animations-Properties
+[conditions]: https://github.com/Floogen/FashionSense/wiki/Conditions
+
 [smapi_reload]: https://github.com/Floogen/FashionSense/wiki/SMAPI-Commands#reloading
 [hand_mirror]: https://github.com/Floogen/FashionSense/wiki/Hand-Mirror-Tool
 [examples]: https://github.com/Floogen/FashionSense/wiki/Examples-&-Gallery
