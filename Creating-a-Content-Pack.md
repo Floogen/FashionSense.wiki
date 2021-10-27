@@ -131,8 +131,8 @@ Property |  | Description | Default
     a. Note that `HairModel` have their own required properties, [as can be seen here](https://github.com/Floogen/FashionSense/wiki/Hair-Model-Properties).<br/>
 
 
-### Basic JSON example
-This is a simple `hair.json`, which adds a hairstyle with an idle animation and only applies while the player is facing forward.
+### Animated JSON example
+This is an animated `hair.json`, which adds a hairstyle with an idle animation and only applies while the player is facing forward.
 
 ```jsonc
 {
@@ -180,7 +180,7 @@ You can see `IdleAnimation` was specified with 4 frames. As the name implies, `I
 
 To play an animation only while the player is moving, you would instead utilize `MovementAnimation`.
 
-### Basic hairstyle example
+### Animated hairstyle example
 The corresponding `hair.png`
 
 ![](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Hairs/ShortHairWithCurl/hair.png)
