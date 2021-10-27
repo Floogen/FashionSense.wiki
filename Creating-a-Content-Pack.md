@@ -224,7 +224,7 @@ The corresponding `hair.png`
 ![](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Hairs/ShortHairWithCurl/hair.png)
 
 The layout requirements for animated `hair.png` is fairly relaxed, as it only requires the following condition(s):
-* For `HairModel` with animation, each frame of the hairstyle should be placed next to each other horizontally (as seen in the example above).
+* For [HairModel](https://github.com/Floogen/FashionSense/wiki/Hair-Model-Properties) with animation, each frame of the hairstyle should be placed next to each other horizontally (as seen in the example above).
 
 See the [example pack](https://github.com/Floogen/FashionSense/tree/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Hairs) for references on how to create your hairstyles.
 
