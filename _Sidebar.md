@@ -16,7 +16,7 @@
 [content_pack]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Content-Pack
 [hairmodel]: https://github.com/Floogen/FashionSense/wiki/Hair-Model-Properties
 [animations]: https://github.com/Floogen/FashionSense/wiki/Animation-Properties
-[conditions]: https://github.com/Floogen/FashionSense/wiki/Conditions
+[conditions]: https://github.com/Floogen/FashionSense/wiki/Conditions-Properties
 
 [smapi_reload]: https://github.com/Floogen/FashionSense/wiki/SMAPI-Commands#reloading
 [hand_mirror]: https://github.com/Floogen/FashionSense/wiki/Hand-Mirror-Tool
