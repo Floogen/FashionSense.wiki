@@ -126,7 +126,10 @@ Property |  | Description | Default
 `FrontHair` | **Optional** <sup>[1](#hairmodel)</sup> | Specifies how the hairstyle will look while the player is facing forward.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Hair-Model-Properties) | `null`
 `LeftHair` | **Optional** <sup>[1](#hairmodel)</sup> | Specifies how the hairstyle will look while the player is facing left.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Hair-Model-Properties) | `null`
 
-1. <a name="hairmodel"> At least one HairModel (`FrontHair`, `BackHair`, etc.) must be given for the hairstyle to be valid.
+1. <a name="hairmodel"> At least one `HairModel`(FrontHair, BackHair, etc.) must be given for the hairstyle to be valid.
+
+    a. Note that `HairModel` have their own required properties, [as can be seen here](https://github.com/Floogen/FashionSense/wiki/Hair-Model-Properties).<br/>
+
 
 ### Basic JSON example
 This is a simple `hair.json`, which adds a hairstyle with an idle animation and only applies while the player is facing forward.
@@ -176,6 +179,16 @@ This is a simple `hair.json`, which adds a hairstyle with an idle animation and 
 You can see `IdleAnimation` was specified with 4 frames. As the name implies, `IdleAnimation` only play while the player is not moving.
 
 To play an animation only while the player is moving, you would instead utilize `MovementAnimation`.
+
+### Basic hairstyle example
+The corresponding `hair.png`
+
+![](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Hairs/ShortHairWithCurl/hair.png)
+
+The layout requirements for `hair.png` is fairly relaxed, as it only requires the following condition(s):
+* For `HairModel` with animation, each frame of the hairstyle should be placed next to each other horizontally (as seen in the example above).
+
+See the [example pack](https://github.com/Floogen/FashionSense/tree/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Hairs) for references on how to create your hairstyles.
 
 # Next Step
 If you're looking for examples, see the [examples page](https://github.com/Floogen/FashionSense/wiki/Examples-&-Gallery).
