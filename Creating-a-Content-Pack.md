@@ -10,7 +10,7 @@ Fashion Sense content packs are compatible with other FS packs, meaning you can 
 1. Create a parent folder with the content pack's name.
 2. Create and fill in `manifest.json` as a [content pack](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest).
 3. Create a `Hairs` folder, add it under the content pack's main folder.
-4. Create a sub-folder under `Hairs` with the name of the hair style
+4. Create a sub-folder under `Hairs` with the name of the hairstyle
 
     a. The name of the folder(s) under `Hairs` do not matter.
 5. Create a `hair.json` under the created sub-folder, using the required fields [found here](https://github.com/Floogen/FashionSense/wiki/Creating-a-Content-Pack#adding-texture-variation).
