@@ -46,5 +46,23 @@ If this is your first time creating a content pack, it may be useful to read the
 # First Steps
 The first step to making your content pack is to create a top level folder with the name of your content pack. For example: `[FS] Example Pack`.
 
+After that, you'll want to create the `manifest.json` file under that folder. Detailed instructions can be found on the [Stardew Valley Wiki](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest). Additionally, you can check out the [example manifest.json](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/manifest.json) as a reference.
+
+For example:
+```
+[FS] Example Pack
+└──  manifest.json
+```
+<br/><br/>
+It is important to note that the `manifest.json` file must contain the following for it to be a content pack by Fashion Sense:
+```json
+"ContentPackFor": {
+    "UniqueID": "PeacefulEnd.FashionSense",
+    "MinimumVersion": "USE.LATEST.VERSION"
+}
+```
+
+**Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Fashion Sense [found here](https://github.com/Floogen/FashionSense/blob/stable/FashionSense/Properties/AssemblyInfo.cs#L35).
+
 # Next Step
 If you're looking for examples, see the [examples page](https://github.com/Floogen/FashionSense/wiki/Examples-&-Gallery).
