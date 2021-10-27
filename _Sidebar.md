@@ -9,9 +9,10 @@
 * Resources
   * [Examples & Gallery][examples]
   * [Hand Mirror Tool][hand_mirror]
+<br/><br/>
+* SMAPI
+  * [Reloading Content Packs][smapi_reload]
 
-# SMAPI Commands
-* [Reloading Content Packs][smapi_reload]
 
 [content_pack]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Content-Pack
 [hairmodel]: https://github.com/Floogen/FashionSense/wiki/Hair-Model-Properties
