@@ -169,6 +169,10 @@ The layout requirements for `hair.png` is fairly relaxed, as the framework utili
 
 See the [example pack](https://github.com/Floogen/FashionSense/tree/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Hairs) for references on how to create your hairstyles.
 
+
+***
+
+
 ### Animated JSON example
 This is an animated `hair.json`, which adds a hairstyle with an idle animation and only applies while the player is facing forward.
 
