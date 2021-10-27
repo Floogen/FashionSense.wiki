@@ -131,6 +131,41 @@ Property |  | Description | Default
     a. Note that `HairModel` have their own required properties, [as can be seen here](https://github.com/Floogen/FashionSense/wiki/Hair-Model-Properties).<br/>
 
 
+### Basic JSON example
+This is a simple `hair.json`, which adds a static (non-animated) hairstyle that only applies while the player is facing forward.
+
+```jsonc
+{
+  "Name": "Short Hair With Curl (Static)",
+  "FrontHair": {
+    "StartingPosition": {
+      "X": 0,
+      "Y": 0
+    },
+    "HeadPosition": {
+      "X": 0,
+      "Y": 0
+    },
+    "HairSize": {
+      "Width": 16,
+      "Length": 16
+    }
+}
+```
+
+The `StartingPosition` property is used to determine where the starting point is (top-left most pixel for the hairstyle).
+
+The `HeadPosition` property is used to tell the framework where the player's head would be in relation to the hairstyle. This is useful for situations where the hairstyle is larger than 16x16, such as with the [Short Hair With Fleas](https://github.com/Floogen/FashionSense/tree/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Hairs/ShortHairWithFleas) example.
+
+### Basic hairstyle example
+The corresponding `hair.png`
+
+![](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Hairs/ShortHairWithCurlStatic/hair.png)
+
+The layout requirements for `hair.png` is fairly relaxed, as the framework utilizes `StartingPosition`, `HeadPosition` and `HairSize` to determine where the hairstyle sprites are located.
+
+See the [example pack](https://github.com/Floogen/FashionSense/tree/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Hairs) for references on how to create your hairstyles.
+
 ### Animated JSON example
 This is an animated `hair.json`, which adds a hairstyle with an idle animation and only applies while the player is facing forward.
 
