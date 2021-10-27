@@ -1,6 +1,6 @@
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
-`Name` | `true` | The logical condition to check against<br/>[See this section for more details.](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties#conditions-list) | `null` | `N/A`
+`Name` | `true` | The logical condition to check against<br/>[See this section for more details.](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties#conditions-list) | `N/A`
 `Value` | `true` | When `true` the animation will start from this point onward.<br/> It will continue to do this until its `Conditions` are `false` or the player changes direction / movement state | `N/A`
 `Independent` | `false` | Determines how long this section plays in milliseconds | `false`
 
