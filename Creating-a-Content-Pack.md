@@ -21,7 +21,7 @@ Fashion Sense content packs are compatible with other FS packs, meaning you can 
 
 ***
 # Structure
-A Fashion Sense content pack consists of the following structure:
+A **Fashion Sense** content pack consists of the following structure:
 ```
 [FS] Example Pack
 ├── manifest.json
