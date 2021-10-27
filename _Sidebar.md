@@ -1,15 +1,15 @@
 # Overview
 * [Creating a Content Pack][content_pack]
 <br/><br/>
+* Properties
+  * [Hair Model][hairmodel]
+<br/><br/>
 * Resources
   * [Examples & Gallery][examples]
   * [Hand Mirror Tool][hand_mirror]
 
 # SMAPI Commands
 * [Reloading Content Packs][smapi_reload]
-
-# Properties
-* [Hair Model][hairmodel]
 
 [content_pack]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Content-Pack
 [hairmodel]: https://github.com/Floogen/FashionSense/wiki/Hair-Model-Properties
