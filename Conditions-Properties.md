@@ -11,3 +11,186 @@ Name | Description | Expected Value | Example Value
 `MovementSpeed` | The speed which the player is moving at.<br/>Affected by terrain, buffs and horse riding. | `long` | `5`
 `MovementDuration` | Duration (milliseconds) that the player has been moving.<br/>The duration resets when the player stops moving. | `long` | `1000`
 `RidingHorse` | If the player is currently riding a horse | `boolean` | `false` 
+
+&nbsp;
+## Example Condition Usage
+```json
+{
+  "Name": "Long Hair",
+  "RightHair": {
+    "DisableGrayscale": true,
+    "StartingPosition": {
+      "X": 0,
+      "Y": 0
+    },
+    "HeadPosition": {
+      "X": 16,
+      "Y": 0
+    },
+    "HairSize": {
+      "Width": 48,
+      "Length": 32
+    },
+    "IdleAnimation": [
+      {
+        "Frame": 0,
+        "Duration": 100
+      }
+    ],
+    "RequireAnimationToFinish": true,
+    "MovementAnimation": [
+      {
+        "Frame": 0,
+        "Duration": 100
+      },
+      {
+        "Frame": 1,
+        "Duration": 100
+      },
+      {
+        "Frame": 2,
+        "Duration": 100
+      },
+      {
+        "Frame": 3,
+        "Duration": 100,
+        "OverrideStartingIndex": true,
+        "Conditions": [
+          {
+            "Name": "MovementDuration",
+            "Value": 500
+          },
+          {
+            "Name": "MovementSpeed",
+            "Value": 4
+          }
+        ]
+      },
+      {
+        "Frame": 4,
+        "Duration": 100,
+        "Conditions": [
+          {
+            "Name": "MovementDuration",
+            "Value": 500
+          },
+          {
+            "Name": "MovementSpeed",
+            "Value": 4
+          }
+        ]
+      },
+      {
+        "Frame": 5,
+        "Duration": 100,
+        "Conditions": [
+          {
+            "Name": "RidingHorse",
+            "Value": true
+          }
+        ]
+      },
+      {
+        "Frame": 6,
+        "Duration": 100,
+        "Conditions": [
+          {
+            "Name": "RidingHorse",
+            "Value": true
+          }
+        ]
+      }
+    ]
+  },
+  "LeftHair": {
+    "Flipped": true,
+    "DisableGrayscale": true,
+    "StartingPosition": {
+      "X": 0,
+      "Y": 0
+    },
+    "HeadPosition": {
+      "X": 16,
+      "Y": 0
+    },
+    "HairSize": {
+      "Width": 48,
+      "Length": 32
+    },
+    "IdleAnimation": [
+      {
+        "Frame": 0,
+        "Duration": 100
+      }
+    ],
+    "RequireAnimationToFinish": true,
+    "MovementAnimation": [
+      {
+        "Frame": 0,
+        "Duration": 100
+      },
+      {
+        "Frame": 1,
+        "Duration": 100
+      },
+      {
+        "Frame": 2,
+        "Duration": 100
+      },
+      {
+        "Frame": 3,
+        "Duration": 100,
+        "OverrideStartingIndex": true,
+        "Conditions": [
+          {
+            "Name": "MovementDuration",
+            "Value": 500,
+            "Independent": true
+          },
+          {
+            "Name": "MovementSpeed",
+            "Value": 4,
+            "Independent": true
+          }
+        ]
+      },
+      {
+        "Frame": 4,
+        "Duration": 100,
+        "Conditions": [
+          {
+            "Name": "MovementDuration",
+            "Value": 500,
+            "Independent": true
+          },
+          {
+            "Name": "MovementSpeed",
+            "Value": 4,
+            "Independent": true
+          }
+        ]
+      },
+      {
+        "Frame": 5,
+        "Duration": 100,
+        "Conditions": [
+          {
+            "Name": "RidingHorse",
+            "Value": true
+          }
+        ]
+      },
+      {
+        "Frame": 6,
+        "Duration": 100,
+        "Conditions": [
+          {
+            "Name": "RidingHorse",
+            "Value": true
+          }
+        ]
+      }
+    ]
+  }
+}
+```
