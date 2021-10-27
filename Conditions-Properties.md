@@ -4,5 +4,5 @@ Property | Required | Description | Default
 `Value` | `true` | When `true` the animation will start from this point onward.<br/> It will continue to do this until its `Conditions` are `false` or the player changes direction / movement state | `N/A`
 `Independent` | `false` | Determines how long this section plays in milliseconds | `false`
 
-
+&nbsp;
 ## Conditions List
