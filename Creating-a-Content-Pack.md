@@ -121,10 +121,10 @@ An overview of the required properties for `hair.json`:
 Property |  | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Name` | **Required** | Name of the hairstyle, which **can** contain spaces. | `N/A`
-`BackHair` | **Optional** <sup>[1](#hairmodel)</sup> | Specifies how the hairstyle will look while the player is facing backwards. | `[]`
-`RightHair` | **Optional** <sup>[1](#hairmodel)</sup> | Specifies how the hairstyle will look while the player is facing right. | `[]`
-`FrontHair` | **Optional** <sup>[1](#hairmodel)</sup> | Specifies how the hairstyle will look while the player is facing forward. | `[]`
-`LeftHair` | **Optional** <sup>[1](#hairmodel)</sup> | Specifies how the hairstyle will look while the player is facing left. | `[]`
+`BackHair` | **Optional** <sup>[1](#hairmodel)</sup> | Specifies how the hairstyle will look while the player is facing backwards. | `null`
+`RightHair` | **Optional** <sup>[1](#hairmodel)</sup> | Specifies how the hairstyle will look while the player is facing right. | `null`
+`FrontHair` | **Optional** <sup>[1](#hairmodel)</sup> | Specifies how the hairstyle will look while the player is facing forward. | `null`
+`LeftHair` | **Optional** <sup>[1](#hairmodel)</sup> | Specifies how the hairstyle will look while the player is facing left. | `null`
 
 1. <a name="hairmodel"> At least one HairModel (`FrontHair`, `BackHair`, etc.) must be given for the hairstyle to be valid.
 
