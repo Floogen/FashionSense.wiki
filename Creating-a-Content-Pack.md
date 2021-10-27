@@ -128,6 +128,54 @@ Property |  | Description | Default
 
 1. <a name="hairmodel"> At least one HairModel (`FrontHair`, `BackHair`, etc.) must be given for the hairstyle to be valid.
 
+### Basic JSON example
+This is a simple `hair.json`, which adds a hairstyle with an idle animation and only applies while the player is facing forward.
+
+```jsonc
+{
+  "Name": "Short Hair With Curl",
+  "FrontHair": {
+    "StartingPosition": {
+      "X": 0,
+      "Y": 0
+    },
+    "HeadPosition": {
+      "X": 0,
+      "Y": 0
+    },
+    "HairSize": {
+      "Width": 16,
+      "Length": 16
+    },
+    "IdleAnimation": [
+      {
+        "Frame": 0,
+        "Duration": 5000
+      },
+      {
+        "Frame": 1,
+        "Duration": 250
+      },
+      {
+        "Frame": 2,
+        "Duration": 250
+      },
+      {
+        "Frame": 3,
+        "Duration": 250
+      },
+      {
+        "Frame": 4,
+        "Duration": 250
+      }
+    ]
+  }
+}
+```
+
+You can see `IdleAnimation` was specified with 4 frames. As the name implies, `IdleAnimation` only play while the player is not moving.
+
+To play an animation only while the player is moving, you would instead utilize `MovementAnimation`.
 
 # Next Step
 If you're looking for examples, see the [examples page](https://github.com/Floogen/FashionSense/wiki/Examples-&-Gallery).
