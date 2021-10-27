@@ -64,5 +64,60 @@ It is important to note that the `manifest.json` file must contain the following
 
 **Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Fashion Sense [found here](https://github.com/Floogen/FashionSense/blob/stable/FashionSense/Properties/AssemblyInfo.cs#L35).
 
+&nbsp;
+# Creating Hairstyles
+
+### The folder structure
+You will first need to create a `Hairs` folder underneath your main content pack folder.
+
+After creating the `Hairs` folder you'll want to create a sub-folder **for every hairstyle** you want to add, like so:
+```
+.
+└── Hairs
+    ├── LongHair
+    │
+    ├── ShortHairWithCurl
+    │
+    └── ShortHairWithFleas
+```
+
+You can also have sub-folders under the `Hairs` folder for organizing, like so:
+```
+.
+└── Hairs
+    ├── Short Hair
+    │   ├── ShortHairWithCurl
+    │   └── ShortHairWithFleas
+    │
+    └── Long Hair
+        └── LongHair
+```
+
+&nbsp;
+## Adding the hairstyle
+To add a hairstyle to your content pack, the framework requires a `hair.json` under each sub-folder of `Hairs`.
+
+For example: 
+```
+.
+└── Hairs
+    ├── LongHair
+    │   ├── hair.json
+    │   └── hair.png
+    │
+    ├── ShortHairWithCurl
+    │   ├── hair.json
+    │   └── hair.png
+    │
+    └── ShortHairWithFleas
+        ├── hair.json
+        └── hair.png
+```
+
+The file `hair.json` determines how the hairstyle is to be applied and allows the usage of certain conditions for animation.
+
+An overview of the required properties for `hair.json`:
+
+
 # Next Step
 If you're looking for examples, see the [examples page](https://github.com/Floogen/FashionSense/wiki/Examples-&-Gallery).
