@@ -153,7 +153,7 @@ This is a simple `hair.json`, which adds a static (non-animated) hairstyle that 
 }
 ```
 
-The `StartingPosition` property is used to determine where the starting point is (top-left most pixel for the hairstyle).
+The `StartingPosition` property is used to determine where the starting point is (top-left most pixel for the `HairModel`).
 
 The `HeadPosition` property is used to tell the framework where the player's head would be in relation to the hairstyle. This is useful for situations where the hairstyle is larger than 16x16, such as with the [Short Hair With Fleas](https://github.com/Floogen/FashionSense/tree/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Hairs/ShortHairWithFleas) example.
 
