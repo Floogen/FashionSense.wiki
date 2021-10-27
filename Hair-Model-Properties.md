@@ -11,6 +11,8 @@ Property | Required | Description | Default
 
 &nbsp;
 ## All Four Hair Models Example
+![](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Hairs/LongHair/hair.png)
+
 ```json
 {
   "Name": "Long Hair",
