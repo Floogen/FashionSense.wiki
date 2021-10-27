@@ -126,7 +126,7 @@ Property |  | Description | Default
 `FrontHair` | **Optional** <sup>[1](#hairmodel)</sup> | Specifies how the hairstyle will look while the player is facing forward. | `[]`
 `LeftHair` | **Optional** <sup>[1](#hairmodel)</sup> | Specifies how the hairstyle will look while the player is facing left. | `[]`
 
-1. <a name="hairmodel"> At least one HairModel (`FrontHair`, `BackHair`, etc.) must be given.
+1. <a name="hairmodel"> At least one HairModel (`FrontHair`, `BackHair`, etc.) must be given for the hairstyle to be valid.
 
 
 # Next Step
