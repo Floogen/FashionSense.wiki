@@ -6,4 +6,4 @@ This is useful to apply changes to a content pack and see how they reflect in-ga
 ## Debugging
 Using the `fs_display_movement` command will display debugging information in the top left corner of the game.
 
-This information displayed is useful to see things such as movement speed and movement duration.
+The information displayed is useful to see things such as movement speed and movement duration.
