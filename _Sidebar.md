@@ -16,6 +16,7 @@
 <br/><br/>
 * SMAPI
   * [Reloading Content Packs][smapi_reload]
+  * [Debugging][smapi_debug]
 
 
 [content_pack]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Content-Pack
@@ -28,5 +29,7 @@
 [conditions]: https://github.com/Floogen/FashionSense/wiki/Conditions-Properties
 
 [smapi_reload]: https://github.com/Floogen/FashionSense/wiki/SMAPI-Commands#reloading
+[smapi_debug]: https://github.com/Floogen/FashionSense/wiki/SMAPI-Commands#debugging
+
 [hand_mirror]: https://github.com/Floogen/FashionSense/wiki/Hand-Mirror-Tool
 [examples]: https://github.com/Floogen/FashionSense/wiki/Examples-&-Gallery
