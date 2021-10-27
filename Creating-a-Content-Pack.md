@@ -218,6 +218,8 @@ You can see `IdleAnimation` was specified with 4 frames. As the name implies, `I
 
 To play an animation only while the player is moving, you would instead utilize `MovementAnimation`.
 
+`Conditions` can also be used to determine which frames are played. [See the conditions page for more details.](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties)
+
 ### Animated hairstyle example
 The corresponding `hair.png`
 
