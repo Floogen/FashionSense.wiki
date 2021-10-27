@@ -1,6 +1,7 @@
 # Overview
 * Tutorials
   * [Creating a Content Pack][content_pack]
+    * [Structure][structure]
     * [Basic Example][basic_example]
     * [Animated Example][animated_example]
 <br/><br/>
@@ -18,6 +19,7 @@
 
 
 [content_pack]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Content-Pack
+[structure]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Content-Pack#structure
 [basic_example]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Content-Pack#basic-json-example
 [animated_example]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Content-Pack#animated-json-example
 
