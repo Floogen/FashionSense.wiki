@@ -15,7 +15,7 @@ Fashion Sense content packs are compatible with other FS packs, meaning you can 
 4. Create a sub-folder under `Accessories` with the name of the accessory
 
     a. The name of the folder(s) under `Accessories` do not matter.
-5. Create a `accessory.json` under the created sub-folder, using the required fields [found here](https://github.com/Floogen/FashionSense/wiki/Creating-an-Accessory-Content-Pack#adding-texture-variation).
+5. Create a `accessory.json` under the created sub-folder, using the required fields [found here](https://github.com/Floogen/FashionSense/wiki/Accessory-Model-Properties).
 6. Create a `accessory.png` under the same sub-folder. 
 
     a. The image size doesn't matter, so long as it is under 16384x16384 pixels (though smaller files are preferred to reduce memory usage).
