@@ -1,4 +1,4 @@
-The Hand Mirror tool allows for users to change their Fashion Sense hairstyles (**not vanilla hair**).
+The Hand Mirror tool allows for users to change their Fashion Sense accessories and hairstyles.
 
 The tool can also be used to change your hair color or revert back to your vanilla hair.
 
