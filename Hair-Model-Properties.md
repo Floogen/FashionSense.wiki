@@ -6,6 +6,7 @@ Property | Required | Description | Default
 `Flipped` | `false` | Flips the hairstyle sprite if `true`, which is useful for `LeftHair` / `RightHair` | `false`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
 `DisableGrayscale` | `false` | Disables the player's hair color choice and uses the sprite's native color instead | `false`
+`UniformAnimation` | `false` | Animation to always play, regardless of player movement.<br/>This is ignored if `IdleAnimation` or `MovementAnimation` are given.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
 `IdleAnimation` | `false` | Animation to play while the player is standing still.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
 `MovementAnimation` | `false` | Animation to play while the player is moving.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
 
