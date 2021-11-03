@@ -15,7 +15,7 @@ Fashion Sense content packs are compatible with other FS packs, meaning you can 
 4. Create a sub-folder under `Hairs` with the name of the hairstyle
 
     a. The name of the folder(s) under `Hairs` do not matter.
-5. Create a `hair.json` under the created sub-folder, using the required fields [found here](https://github.com/Floogen/FashionSense/wiki/Creating-a-Content-Pack#adding-texture-variation).
+5. Create a `hair.json` under the created sub-folder, using the required fields [found here](https://github.com/Floogen/FashionSense/wiki/Creating-a-Hairstyle-Content-Pack#adding-texture-variation).
 6. Create a `hair.png` under the same sub-folder. 
 
     a. The image size doesn't matter, so long as it is under 16384x16384 pixels (though smaller files are preferred to reduce memory usage).
