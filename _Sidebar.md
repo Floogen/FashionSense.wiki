@@ -1,12 +1,19 @@
 # Overview
-* Tutorials
-  * [Creating a Content Pack][content_pack]
-    * [Structure][structure]
-    * [Basic Example][basic_example]
-    * [Animated Example][animated_example]
+* [Creating a Content Pack][content_pack]
+  * [Accessory Content Pack][content_pack_accessory]
+    * [Structure][structure_accessory]
+    * [Basic Example][basic_example_accessory]
+    * [Animated Example][animated_example_accessory]
+  * [Hairstyle Content Pack][content_pack_hairstyle]
+    * [Structure][structure_hairstyle]
+    * [Basic Example][basic_example_hairstyle]
+    * [Animated Example][animated_example_hairstyle]
+<br/><br/>
+* Models
+  * [Accessory][accessorymodel]
+  * [Hair][hairmodel]
 <br/><br/>
 * Properties
-  * [Hair Model][hairmodel]
   * [Animation][animations]
   * [Conditions][conditions]
 <br/><br/>
@@ -20,11 +27,20 @@
 
 
 [content_pack]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Content-Pack
-[structure]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Content-Pack#structure
-[basic_example]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Content-Pack#basic-json-example
-[animated_example]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Content-Pack#animated-json-example
 
+[content_pack_accessory]: https://github.com/Floogen/FashionSense/wiki/Creating-an-Accessory-Content-Pack
+[structure_accessory]: https://github.com/Floogen/FashionSense/wiki/Creating-an-Accessory-Content-Pack#structure
+[basic_example_accessory]: https://github.com/Floogen/FashionSense/wiki/Creating-an-Accessory-Content-Pack#basic-json-example
+[animated_example_accessory]: https://github.com/Floogen/FashionSense/wiki/Creating-an-Accessory-Content-Pack#animated-json-example
+
+[content_pack_hairstyle]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Hairstyle-Content-Pack
+[structure_hairstyle]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Hairstyle-Content-Pack#structure
+[basic_example_hairstyle]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Hairstyle-Content-Pack#basic-json-example
+[animated_example_hairstyle]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Hairstyle-Content-Pack#animated-json-example
+
+[accessorymodel]: https://github.com/Floogen/FashionSense/wiki/Accessory-Model-Properties
 [hairmodel]: https://github.com/Floogen/FashionSense/wiki/Hair-Model-Properties
+
 [animations]: https://github.com/Floogen/FashionSense/wiki/Animation-Properties
 [conditions]: https://github.com/Floogen/FashionSense/wiki/Conditions-Properties
 
