@@ -10,4 +10,4 @@ Fashion Sense content packs are compatible with other FS packs, meaning you can 
 See [Creating an Accessory Content Pack](https://github.com/Floogen/FashionSense/wiki/Creating-an-Accessory-Content-Pack).
 
 ### Hairstyles
-See [Creating a Hairstyle Content Pack](https://github.com/Floogen/FashionSense/wiki/Creating-an-Hairstyle-Content-Pack).
+See [Creating a Hairstyle Content Pack](https://github.com/Floogen/FashionSense/wiki/Creating-a-Hairstyle-Content-Pack).
