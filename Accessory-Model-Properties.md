@@ -1,0 +1,146 @@
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`StartingPosition` | `true` | Used to determine where the starting point is (top-left most pixel for the `AccessoryModel`) | `N/A`
+`HeadPosition` | `true` | Where the player's head would be in relation to the accessories in `accessory.png` | `N/A`
+`AccessorySize` | `true` | Specifies how width and long the accessories sprite is in pixels | `N/A`
+`Flipped` | `false` | Flips the accessories sprite if `true`, which is useful for `LeftAccessory` / `RightAccessory` | `false`
+`DrawBeforeHair` | `false` | Performs the draw before the player's hair is drawn | `false`
+`DrawBeforePlayer` | `false` | Performs the draw before the player's sprite is drawn | `false`
+`RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
+`DisableGrayscale` | `false` | Disables the player's accessory color choice and uses the sprite's native color instead | `false`
+`UniformAnimation` | `false` | Animation to always play, regardless of player movement.<br/>This is ignored if `IdleAnimation` or `MovementAnimation` are given.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
+`IdleAnimation` | `false` | Animation to play while the player is standing still.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
+`MovementAnimation` | `false` | Animation to play while the player is moving.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
+
+&nbsp;
+## All Four Accessory Models Example
+![](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Accessories/FlowingScarf/accessory.png)
+
+```json
+{
+  "Name": "Flowing Scarf",
+  "FrontAccessory": {
+    "DisableGrayscale": true,
+    "StartingPosition": {
+      "X": 0,
+      "Y": 0
+    },
+    "HeadPosition": {
+      "X": 0,
+      "Y": 0
+    },
+    "AccessorySize": {
+      "Width": 16,
+      "Length": 32
+    },
+    "IdleAnimation": [
+      {
+        "Frame": 0
+      }
+    ]
+  },
+  "BackAccessory": {
+    "DisableGrayscale": true,
+    "StartingPosition": {
+      "X": 16,
+      "Y": 0
+    },
+    "HeadPosition": {
+      "X": 0,
+      "Y": 0
+    },
+    "AccessorySize": {
+      "Width": 16,
+      "Length": 32
+    },
+    "MovementAnimation": [
+      {
+        "Frame": 0,
+        "Duration": 100
+      },
+      {
+        "Frame": 1,
+        "Duration": 100,
+        "OverrideStartingIndex": true
+      },
+      {
+        "Frame": 2,
+        "Duration": 100
+      },
+      {
+        "Frame": 3,
+        "Duration": 100
+      }
+    ]
+  },
+  "RightAccessory": {
+    "DisableGrayscale": true,
+    "StartingPosition": {
+      "X": 0,
+      "Y": 32
+    },
+    "HeadPosition": {
+      "X": 16,
+      "Y": 0
+    },
+    "AccessorySize": {
+      "Width": 32,
+      "Length": 32
+    },
+    "MovementAnimation": [
+      {
+        "Frame": 0,
+        "Duration": 125
+      },
+      {
+        "Frame": 1,
+        "Duration": 125,
+        "OverrideStartingIndex": true
+      },
+      {
+        "Frame": 2,
+        "Duration": 125
+      },
+      {
+        "Frame": 3,
+        "Duration": 125
+      }
+    ]
+  },
+  "LeftAccessory": {
+    "DisableGrayscale": true,
+    "Flipped": true,
+    "StartingPosition": {
+      "X": 0,
+      "Y": 32
+    },
+    "HeadPosition": {
+      "X": 0,
+      "Y": 0
+    },
+    "AccessorySize": {
+      "Width": 32,
+      "Length": 32
+    },
+    "MovementAnimation": [
+      {
+        "Frame": 0,
+        "Duration": 125
+      },
+      {
+        "Frame": 1,
+        "Duration": 125,
+        "OverrideStartingIndex": true
+      },
+      {
+        "Frame": 2,
+        "Duration": 125
+      },
+      {
+        "Frame": 3,
+        "Duration": 125
+      }
+    ]
+  }
+}
+```
