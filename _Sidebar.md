@@ -18,8 +18,9 @@
   * [Conditions][conditions]
 <br/><br/>
 * Resources
-  * [Examples & Gallery][examples]
+  * [Content Patcher Tokens][tokens]
   * [Hand Mirror Tool][hand_mirror]
+  * [Examples & Gallery][examples]
 <br/><br/>
 * SMAPI
   * [Reloading Content Packs][smapi_reload]
@@ -47,5 +48,6 @@
 [smapi_reload]: https://github.com/Floogen/FashionSense/wiki/SMAPI-Commands#reloading
 [smapi_debug]: https://github.com/Floogen/FashionSense/wiki/SMAPI-Commands#debugging
 
+[tokens]: https://github.com/Floogen/FashionSense/wiki/Content-Patcher-Tokens
 [hand_mirror]: https://github.com/Floogen/FashionSense/wiki/Hand-Mirror-Tool
 [examples]: https://github.com/Floogen/FashionSense/wiki/Examples-&-Gallery
