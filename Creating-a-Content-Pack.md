@@ -6,6 +6,10 @@ A content pack for **Fashion Sense** (FS) allows mod authors to create custom ac
 Fashion Sense content packs are compatible with other FS packs, meaning you can have as many Fashion Sense accessories and hairs as you'd like!
 
 ## Getting Started
+It is highly recommended to utilize the [SMAPI command](https://github.com/Floogen/FashionSense/wiki/SMAPI-Commands#reloading) `fs_reload` while building your Fashion Sense content pack.
+
+The `fs_reload` command allows you to make changes to your pack **_without having to restart the game_**.
+
 ### Accessories
 See [Creating an Accessory Content Pack](https://github.com/Floogen/FashionSense/wiki/Creating-an-Accessory-Content-Pack).
 
