@@ -8,7 +8,7 @@ Property | Required | Description | Default
 1. <a name="frame"> The sprite displayed is based off the following formula: `StartingPosition` + `SpriteSize` * `Frame`.
 
 &nbsp;
-## Example Animation
+## Example Hairstyle Animation
 ```json
 {
   "Name": "Short Hair With Curl",
