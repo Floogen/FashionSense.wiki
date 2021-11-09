@@ -3,7 +3,7 @@
 A content pack for **Fashion Sense** (FS) allows mod authors to create accessories with the following benefits:
 * Can be larger than 16x32 pixels
 * Can be animated
-* Can override the player's accessory (accessory) color
+* Can override the player's accessory color
 
 Fashion Sense content packs are compatible with other FS packs, meaning you can have as many Fashion Sense accessories as you'd like!
 
