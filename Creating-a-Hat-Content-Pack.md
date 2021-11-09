@@ -1,4 +1,4 @@
-###### Requires FS v1.0+
+###### Requires FS v2.2+
 
 A content pack for **Fashion Sense** (FS) allows mod authors to create hats with the following benefits:
 * Can be larger than 16x32 pixels
