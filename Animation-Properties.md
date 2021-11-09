@@ -1,6 +1,6 @@
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
-`Frame` <sup>[1](#frame)</sup> | `true` | Determines which sprite (horizontally) to use for the hairstyle.<br/>This property starts at 0, which would be the first sprite. | `N/A`
+`Frame` <sup>[1](#frame)</sup> | `true` | Determines which sprite (horizontally) to use for the sprite.<br/>This property starts at 0, which would be the first sprite. | `N/A`
 `OverrideStartingIndex` | `false` | When `true` the animation will start from this point onward.<br/> It will continue to do this until its `Conditions` are `false` or the player changes direction / movement state | `false`
 `Duration` | `false` | Determines how long this section plays in milliseconds | `1000`
 `Conditions` | `false` | If given, this section will only play if the required conditions evaluate `true`.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties) | `null`
