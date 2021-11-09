@@ -3,6 +3,7 @@ Fashion Sense offers a Content Patcher (CP) token called `PeacefulEnd.FashionSen
 The accepted values for the `PeacefulEnd.FashionSense/Appearance` token are as follows:
 * `Hairstyle`
 * `Accessory`
+* `Hat`
 
 ### Expected output
 If the player isn't wearing a Fashion Sense appearance for the particular given value (such as `Hairstyle`), the returned output will be `null`.
