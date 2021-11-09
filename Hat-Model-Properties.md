@@ -4,8 +4,7 @@ Property | Required | Description | Default
 `HeadPosition` | `true` | Where the player's head would be in relation to the hats in `hat.png` | `N/A`
 `HatSize` | `true` | Specifies how width and long the hats sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the hats sprite if `true`, which is useful for `LeftHat` / `RightHat` | `false`
-`DrawBeforeHair` | `false` | Performs the draw before the player's hair is drawn | `false`
-`DrawBeforePlayer` | `false` | Performs the draw before the player's sprite is drawn | `false`
+`HideHair` | `false` | Hides the player's hair | `false`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
 `DisableGrayscale` | `false` | Disables the player's hair color choice and uses the sprite's native color instead | `false`
 `IsPrismatic` | `false` | Causes the sprite to change colors, similiar to the [prismatic slime](https://stardewvalleywiki.com/Slimes#Prismatic_Slime) | `false`
