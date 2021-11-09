@@ -12,6 +12,8 @@ If the player is wearing a Fashion Sense hairstyle (`PeacefulEnd.FashionSense/Ap
 
 If the player is wearing a Fashion Sense accessory (`PeacefulEnd.FashionSense/Appearance:Accessory`), the return output will be `UniqueID/Accessory/AccessoryName`.
 
+If the player is wearing a Fashion Sense hat (`PeacefulEnd.FashionSense/Appearance:Hat`), the return output will be `UniqueID/Hat/HatName`.
+
 ### Example
 As a simple example, when using a Fashion Sense accessory (such as the **One Winged Angel** found in the example pack), the token `PeacefulEnd.FashionSense/Appearance:Hairstyle` would give you the value "PeacefulEnd.FashionSense/Accessory/One Winged Angel".
 
