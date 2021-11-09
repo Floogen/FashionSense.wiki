@@ -1,0 +1,124 @@
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`StartingPosition` | `true` | Used to determine where the starting point is (top-left most pixel for the `HatModel`) | `N/A`
+`HeadPosition` | `true` | Where the player's head would be in relation to the hats in `hat.png` | `N/A`
+`HatSize` | `true` | Specifies how width and long the hats sprite is in pixels | `N/A`
+`Flipped` | `false` | Flips the hats sprite if `true`, which is useful for `LeftHat` / `RightHat` | `false`
+`DrawBeforeHair` | `false` | Performs the draw before the player's hair is drawn | `false`
+`DrawBeforePlayer` | `false` | Performs the draw before the player's sprite is drawn | `false`
+`RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
+`DisableGrayscale` | `false` | Disables the player's hair color choice and uses the sprite's native color instead | `false`
+`IsPrismatic` | `false` | Causes the sprite to change colors, similiar to the [prismatic slime](https://stardewvalleywiki.com/Slimes#Prismatic_Slime) | `false`
+`PrismaticAnimationSpeedMultiplier` | `false` | Determines how quickly the prismatic colors change | `1.0`
+`ColorMasks` | `false` | List of RGB colors to use as a color mask.<br/>Any color given will be replaced by the player's hair color choice or by a prismatic color (if `IsPrismatic` is set to true). | `null`
+`UniformAnimation` | `false` | Animation to always play, regardless of player movement.<br/>This is ignored if `IdleAnimation` or `MovementAnimation` are given.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
+`IdleAnimation` | `false` | Animation to play while the player is standing still.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
+`MovementAnimation` | `false` | Animation to play while the player is moving.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
+
+&nbsp;
+## All Four Hat Models Example
+![](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Hats/AnimatedPumpkinHead/hat.png)
+
+```json
+{
+  "Name": "Animated Pumpkin Head",
+  "FrontHat": {
+    "HideHair": true,
+    "DisableGrayscale": true,
+    "StartingPosition": {
+      "X": 0,
+      "Y": 0
+    },
+    "HeadPosition": {
+      "X": -2,
+      "Y": -2
+    },
+    "HatSize": {
+      "Width": 16,
+      "Length": 16
+    },
+    "UniformAnimation": [
+      {
+        "Frame": 0,
+        "Duration": 200
+      },
+      {
+        "Frame": 1,
+        "Duration": 200
+      },
+      {
+        "Frame": 0,
+        "Duration": 167
+      },
+      {
+        "Frame": 2,
+        "Duration": 200
+      },
+      {
+        "Frame": 0,
+        "Duration": 2000
+      },
+      {
+        "Frame": 3,
+        "Duration": 167
+      },
+      {
+        "Frame": 4,
+        "Duration": 167
+      },
+      {
+        "Frame": 0,
+        "Duration": 2000
+      }
+    ]
+  },
+  "RightHat": {
+    "HideHair": true,
+    "DisableGrayscale": true,
+    "StartingPosition": {
+      "X": 0,
+      "Y": 16
+    },
+    "HeadPosition": {
+      "X": -2,
+      "Y": -2
+    },
+    "HatSize": {
+      "Width": 16,
+      "Length": 16
+    }
+  },
+  "LeftHat": {
+    "HideHair": true,
+    "DisableGrayscale": true,
+    "StartingPosition": {
+      "X": 16,
+      "Y": 16
+    },
+    "HeadPosition": {
+      "X": -2,
+      "Y": -2
+    },
+    "HatSize": {
+      "Width": 16,
+      "Length": 16
+    }
+  },
+  "BackHat": {
+    "HideHair": true,
+    "DisableGrayscale": true,
+    "StartingPosition": {
+      "X": 32,
+      "Y": 16
+    },
+    "HeadPosition": {
+      "X": -2,
+      "Y": -2
+    },
+    "HatSize": {
+      "Width": 16,
+      "Length": 16
+    }
+  }
+}
+```
