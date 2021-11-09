@@ -1,4 +1,4 @@
-A content pack for **Fashion Sense** (FS) allows mod authors to create custom appearance with the following benefits:
+A content pack for **Fashion Sense** (FS) allows mod authors to create custom appearances with the following benefits:
 * Can be larger than 16x32 pixels
 * Can be animated
 * Can override the player's color choice
