@@ -8,10 +8,15 @@
     * [Structure][structure_hairstyle]
     * [Basic Example][basic_example_hairstyle]
     * [Animated Example][animated_example_hairstyle]
+  * [Hat Content Pack][content_pack_hat]
+    * [Structure][structure_hat]
+    * [Basic Example][basic_example_hat]
+    * [Animated Example][animated_example_hat]
 <br/><br/>
 * Models
   * [Accessory][accessorymodel]
   * [Hair][hairmodel]
+  * [Hat][hatmodel]
 <br/><br/>
 * Properties
   * [Animation][animations]
@@ -39,8 +44,14 @@
 [basic_example_hairstyle]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Hairstyle-Content-Pack#basic-json-example
 [animated_example_hairstyle]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Hairstyle-Content-Pack#animated-json-example
 
+[content_pack_hat]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Hat-Content-Pack
+[structure_hat]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Hat-Content-Pack#structure
+[basic_example_hat]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Hat-Content-Pack#basic-json-example
+[animated_example_hat]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Hat-Content-Pack#animated-json-example
+
 [accessorymodel]: https://github.com/Floogen/FashionSense/wiki/Accessory-Model-Properties
 [hairmodel]: https://github.com/Floogen/FashionSense/wiki/Hair-Model-Properties
+[hatmodel]: https://github.com/Floogen/FashionSense/wiki/Hat-Model-Properties
 
 [animations]: https://github.com/Floogen/FashionSense/wiki/Animation-Properties
 [conditions]: https://github.com/Floogen/FashionSense/wiki/Conditions-Properties
