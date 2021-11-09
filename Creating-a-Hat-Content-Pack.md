@@ -67,7 +67,7 @@ It is important to note that the `manifest.json` file must contain the following
 **Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Fashion Sense [found here](https://github.com/Floogen/FashionSense/blob/stable/FashionSense/Properties/AssemblyInfo.cs#L35).
 
 &nbsp;
-# Creating Hatstyles
+# Creating Hats
 
 ### The folder structure
 You will first need to create a `Hats` folder underneath your main content pack folder.
