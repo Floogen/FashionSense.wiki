@@ -5,7 +5,7 @@ Property | Required | Description | Default
 `Duration` | `false` | Determines how long this section plays in milliseconds | `1000`
 `Conditions` | `false` | If given, this section will only play if the required conditions evaluate `true`.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties) | `null`
 
-1. <a name="frame"> The sprite displayed is based off the following formula: `StartingPosition` + `HairSize` * `Frame`.
+1. <a name="frame"> The sprite displayed is based off the following formula: `StartingPosition` + `SpriteSize` * `Frame`.
 
 &nbsp;
 ## Example Animation
