@@ -1,7 +1,14 @@
+# What are conditions?
+Conditions allow frames to be skipped or only played when certain criteria are met.
+
+If a frame's condition(s) fails to pass, then the frame will be skipped.
+
+# Parameters
+
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Name` | `true` | The logical condition to check against<br/>[See the section below for more details.](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties#conditions-list) | `N/A`
-`Value` | `true` | The value to check against, based on `Name` | `N/A`
+`Value` | `true` | The value to check against, based on `Name`.<br/>This can utilize the [random function](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties/#random-function). | `N/A`
 `Independent` | `false` | If `false`, this condition will require all other conditions to be `true`.<br/><br/>If `true`, this condition will return `true` so long as it evaluates as `true`, regardless of the other conditions | `false`
 
 &nbsp;
@@ -10,7 +17,45 @@ Name | Description | Expected Value | Example Value
 ------------ | ------------- | ------------- | -------------
 `MovementSpeed` | The speed which the player is moving at.<br/>Affected by terrain, buffs and horse riding. | `long` | `5`
 `MovementDuration` | Duration (milliseconds) that the player has been moving.<br/>The duration resets when the player stops moving. | `long` | `1000`
+`IsElapsedTimeMultipleOf ` | Duration (milliseconds) that has passed since this frame has been played.<br/>The duration resets after the frame is played. | `long` | `1000`
+`DidPreviousFrameDisplay` | Whether or not the frame before this one played successfully (i.e. passed its conditions) | `bool` | `true`
 `RidingHorse` | If the player is currently riding a horse | `boolean` | `false` 
+
+&nbsp;
+# Random Function
+Random values can be generated or selected for the `Value` property of conditions.
+
+**Note:** Random values are recalculated after the frame that requests them is played successfully.
+
+### RandomRange
+Selects a random numerical value between `Min` and `Max`.
+
+Example usage
+```jsonc
+"Conditions": [
+  {
+    "Name": "IsElapsedTimeMultipleOf",
+    "Value": {
+      "RandomRange": {
+        "Min": 1000,
+        "Max": 5000
+      }
+    }
+  }
+```
+
+### RandomValue
+Selects a random value from a given list.
+
+Example usage
+```jsonc
+"Conditions": [
+  {
+    "Name": "IsElapsedTimeMultipleOf",
+    "Value": "RandomValue": [ 1000, 2500, 5000 ]
+    }
+  }
+```
 
 &nbsp;
 ## Example Condition Usage
