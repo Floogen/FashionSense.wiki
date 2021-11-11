@@ -1,4 +1,4 @@
-# What are conditions?
+# What are Conditions?
 Conditions allow frames to be skipped or only played when certain criteria are met.
 
 If a frame's condition(s) fails to pass, then the frame will be skipped.
