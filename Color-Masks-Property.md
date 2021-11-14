@@ -3,6 +3,13 @@ Color masks allow mod authors to specify a list of RGB colors to target for colo
 
 If the `ColorMasks` property is excluded or left blank, then the whole sprite will be targeted by the player's color choice (unless `DisableGrayscale` is `true`).
 
+## Multiple Color Targets
+Multiple RGB colors can be targeted via `ColorMasks`, allowing mod authors to create different regions within the sprite that change color according to the player's color choice.
+
+**Note:** The RGB colors listed in `ColorMasks` **do not have** to be grayscale, as they can be any possible RGB color.
+
+**Additional note:** If the color given is not grayscale, then the color overlay will be treated as additive. This means the resulting color will be a different hue compared to any grayscale counterpart.
+
 # Example Usage
 Below is the [Colorable Mouse Ears](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Hats/ColorableMouseEars), found in the example pack.
 
