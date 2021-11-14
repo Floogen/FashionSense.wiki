@@ -20,6 +20,7 @@
 <br/><br/>
 * Properties
   * [Animation][animations]
+  * [Color Masks][color_mask]
   * [Conditions][conditions]
 <br/><br/>
 * Resources
@@ -54,6 +55,7 @@
 [hatmodel]: https://github.com/Floogen/FashionSense/wiki/Hat-Model-Properties
 
 [animations]: https://github.com/Floogen/FashionSense/wiki/Animation-Properties
+[color_masks]: https://github.com/Floogen/FashionSense/wiki/Color-Masks-Property
 [conditions]: https://github.com/Floogen/FashionSense/wiki/Conditions-Properties
 
 [smapi_reload]: https://github.com/Floogen/FashionSense/wiki/SMAPI-Commands#reloading
