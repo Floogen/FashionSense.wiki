@@ -20,7 +20,7 @@
 <br/><br/>
 * Properties
   * [Animation][animations]
-  * [Color Masks][color_mask]
+  * [Color Masks][color_masks]
   * [Conditions][conditions]
 <br/><br/>
 * Resources
