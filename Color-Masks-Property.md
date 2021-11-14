@@ -1,5 +1,5 @@
 # What are Color Masks?
-Color masks allow mod authors to specify a list of RGB colors to target for color overlays, if `DisableGrayscale` is `false`.
+Color masks allow mod authors to specify a list of RGB colors to target for color overlays (if `DisableGrayscale` is `false`).
 
 If the `ColorMasks` property is excluded or left blank, then the whole sprite will be targeted by the player's color choice (unless `DisableGrayscale` is `true`).
 
