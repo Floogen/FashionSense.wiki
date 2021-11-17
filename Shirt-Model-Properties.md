@@ -1,0 +1,120 @@
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`StartingPosition` | `true` | Used to determine where the starting point is (top-left most pixel for the `ShirtModel`) | `N/A`
+`BodyPosition` | `true` | Where the player's body would be in relation to the shirts in `shirt.png` | `N/A`
+`ShirtSize` | `true` | Specifies how width and long the shirts sprite is in pixels | `N/A`
+`Flipped` | `false` | Flips the shirts sprite if `true`, which is useful for `LeftShirt` / `RightShirt` | `false`
+`SleeveColors` | `false` | Accepts a list of up to three RGB colors, which will be used to color the player's sleeves.<br/>If not given, the player will be sleeveless. | `null`
+`RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
+`DisableGrayscale` | `false` | Disables the player's shirt color choice and uses the sprite's native color instead | `false`
+`IsPrismatic` | `false` | Causes the sprite to change colors, similar to the [prismatic slime](https://stardewvalleywiki.com/Slimes#Prismatic_Slime) | `false`
+`PrismaticAnimationSpeedMultiplier` | `false` | Determines how quickly the prismatic colors change | `1.0`
+`ColorMasks` | `false` | List of RGB colors to use as a color mask.<br/>Any color given will be replaced by the player's color choice or by a prismatic color (if `IsPrismatic` is set to true).<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Color-Masks-Property) | `null`
+`UniformAnimation` | `false` | Animation to always play, regardless of player movement.<br/>This is ignored if `IdleAnimation` or `MovementAnimation` are given.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
+`IdleAnimation` | `false` | Animation to play while the player is standing still.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
+`MovementAnimation` | `false` | Animation to play while the player is moving.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
+
+&nbsp;
+## All Four Shirt Models Example
+![](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Shirts/MageRobe/shirt.png)
+
+```json
+{
+  "Name": "Mage's Robe",
+  "FrontShirt": {
+    "IsPrismatic": true,
+    "PrismaticAnimationSpeedMultiplier": 2.0,
+    "SleeveColors": [
+      [ 9, 9, 10 ],
+      [ 107, 84, 79 ],
+      [ 198, 157, 131 ]
+    ],
+    "ColorMasks": [
+      [ 93, 92, 83 ],
+      [ 68, 68, 62 ]
+    ],
+    "StartingPosition": {
+      "X": 1,
+      "Y": 2
+    },
+    "BodyPosition": {
+      "X": 3,
+      "Y": 2
+    },
+    "ShirtSize": {
+      "Width": 16,
+      "Length": 14
+    }
+  },
+  "RightShirt": {
+    "IsPrismatic": true,
+    "PrismaticAnimationSpeedMultiplier": 2.0,
+    "SleeveColors": [
+      [ 9, 9, 10 ],
+      [ 107, 84, 79 ],
+      [ 198, 157, 131 ]
+    ],
+    "ColorMasks": [
+      [ 93, 92, 83 ],
+      [ 68, 68, 62 ]
+    ],
+    "StartingPosition": {
+      "X": 0,
+      "Y": 16
+    },
+    "BodyPosition": {
+      "X": 0,
+      "Y": 0
+    },
+    "ShirtSize": {
+      "Width": 8,
+      "Length": 8
+    }
+  },
+  "LeftShirt": {
+    "Flipped": true,
+    "IsPrismatic": true,
+    "PrismaticAnimationSpeedMultiplier": 2.0,
+    "SleeveColors": [
+      [ 9, 9, 10 ],
+      [ 107, 84, 79 ],
+      [ 198, 157, 131 ]
+    ],
+    "ColorMasks": [
+      [ 93, 92, 83 ],
+      [ 68, 68, 62 ]
+    ],
+    "StartingPosition": {
+      "X": 0,
+      "Y": 16
+    },
+    "BodyPosition": {
+      "X": 0,
+      "Y": 0
+    },
+    "ShirtSize": {
+      "Width": 8,
+      "Length": 8
+    }
+  },
+  "BackShirt": {
+    "SleeveColors": [
+      [ 9, 9, 10 ],
+      [ 107, 84, 79 ],
+      [ 198, 157, 131 ]
+    ],
+    "StartingPosition": {
+      "X": 0,
+      "Y": 24
+    },
+    "BodyPosition": {
+      "X": 0,
+      "Y": 0
+    },
+    "ShirtSize": {
+      "Width": 8,
+      "Length": 8
+    }
+  }
+}
+```
