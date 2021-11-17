@@ -162,17 +162,17 @@ This is a simple `shirt.json`, which adds a static (non-animated) shirt that onl
 
 The `StartingPosition` property is used to determine where the starting point is (top-left most pixel for the `ShirtModel`).
 
-The `HeadPosition` property is used to tell the framework where the player's head would be in relation to the shirt. See the [Short Shirt With Fleas](https://github.com/Floogen/FashionSense/tree/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Shirts/ShortShirtWithFleas) for another example.
+The `BodyPosition` property is used to tell the framework where the player's head would be in relation to the shirt. See the [Mage's Robe](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Shirts/MageRobe) for another example.
 
 
-**Note:** It is important to know that each [ShirtModel](https://github.com/Floogen/FashionSense/wiki/Shirt-Model-Properties) added (FrontShirt, BackShirt, etc.) must have a `StartingPosition`, `HeadPosition` and `ShirtSize`, as the framework uses those properties to display the shirt.
+**Note:** It is important to know that each [ShirtModel](https://github.com/Floogen/FashionSense/wiki/Shirt-Model-Properties) added (FrontShirt, BackShirt, etc.) must have a `StartingPosition`, `BodyPosition` and `ShirtSize`, as the framework uses those properties to display the shirt.
 
 ### Basic shirt example
 The corresponding `shirt.png`
 
 ![](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Shirts/ColorableSmiley/shirt.png)
 
-The layout requirements for `shirt.png` is fairly relaxed, as the framework utilizes `StartingPosition`, `HeadPosition` and `ShirtSize` to determine where the shirt sprites are located.
+The layout requirements for `shirt.png` is fairly relaxed, as the framework utilizes `StartingPosition`, `BodyPosition` and `ShirtSize` to determine where the shirt sprites are located.
 
 See the [example pack](https://github.com/Floogen/FashionSense/tree/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Shirts) for references on how to create your shirts.
 
