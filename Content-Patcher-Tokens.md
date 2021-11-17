@@ -1,9 +1,10 @@
-Fashion Sense offers a Content Patcher (CP) token called `PeacefulEnd.FashionSense/Appearance`, which allows mod authors to determine what Fashion Sense accessory / hairstyle the player is currently wearing.
+Fashion Sense offers a Content Patcher (CP) token called `PeacefulEnd.FashionSense/Appearance`, which allows mod authors to determine what Fashion Sense accessory / hairstyle / hat / shirt the player is currently wearing.
 
 The accepted values for the `PeacefulEnd.FashionSense/Appearance` token are as follows:
 * `Hairstyle`
 * `Accessory`
 * `Hat`
+* `Shirt`
 
 ### Expected output
 If the player isn't wearing a Fashion Sense appearance for the particular given value (such as `Hairstyle`), the returned output will be `null`.
