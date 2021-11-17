@@ -5,7 +5,7 @@ Property | Required | Description | Default
 `AccessorySize` | `true` | Specifies how width and long the accessories sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the accessories sprite if `true`, which is useful for `LeftAccessory` / `RightAccessory` | `false`
 `DrawBeforeHair` | `false` | Performs the draw before the player's hair is drawn | `false`
-`DrawBeforePlayer` | `false` | Performs the draw before the player's sprite is drawn | `false`
+`DrawAfterPlayer` <sup>[1](#drawAfterPlayer)</sup> | `false` | Performs the draw after the player's sprite is drawn | `false`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
 `DisableGrayscale` | `false` | Disables the player's accessory color choice and uses the sprite's native color instead | `false`
 `IsPrismatic` | `false` | Causes the sprite to change colors, similar to the [prismatic slime](https://stardewvalleywiki.com/Slimes#Prismatic_Slime) | `false`
@@ -14,6 +14,9 @@ Property | Required | Description | Default
 `UniformAnimation` | `false` | Animation to always play, regardless of player movement.<br/>This is ignored if `IdleAnimation` or `MovementAnimation` are given.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
 `IdleAnimation` | `false` | Animation to play while the player is standing still.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
 `MovementAnimation` | `false` | Animation to play while the player is moving.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
+
+
+1. <a name="drawAfterPlayer"> Starting in v2.6.2 and in order to better represent its functionality, `DrawBeforePlayer` was renamed to `DrawAfterPlayer`.
 
 &nbsp;
 ## All Four Accessory Models Example
