@@ -53,7 +53,8 @@ Example usage
 "Conditions": [
   {
     "Name": "IsElapsedTimeMultipleOf",
-    "Value": "RandomValue": [ 1000, 2500, 5000 ]
+    "Value": {
+      "RandomValue": [ 1000, 2500, 5000 ]
     }
   }
 ]
