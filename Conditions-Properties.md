@@ -42,6 +42,7 @@ Example usage
       }
     }
   }
+]
 ```
 
 ### RandomValue
@@ -55,6 +56,7 @@ Example usage
     "Value": "RandomValue": [ 1000, 2500, 5000 ]
     }
   }
+]
 ```
 
 &nbsp;
