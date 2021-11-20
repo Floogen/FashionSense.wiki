@@ -15,8 +15,8 @@ Property | Required | Description | Default
 # Conditions List
 Name | Description | Expected Value | Example Value
 ------------ | ------------- | ------------- | -------------
-`MovementSpeed` | The speed which the player is moving at.<br/>Affected by terrain, buffs and horse riding.<br/>Is true if the given input is greater than or equal to the player's current speed. | `long` | `5`
-`MovementDuration` | Duration (milliseconds) that the player has been moving.<br/>The duration resets when the player stops moving. | `long` | `1000`
+`MovementSpeed` | The speed which the player is moving at.<br/>Affected by terrain, buffs and horse riding.<br/><br/>Is true if the given input is greater than or equal to the player's current speed. | `long` | `5`
+`MovementDuration` | Duration (milliseconds) that the player has been moving.<br/>The duration resets when the player stops moving.<br/><br/>Is true if the given input is greater than or equal to the player's current movement duration. | `long` | `1000`
 `IsElapsedTimeMultipleOf ` | Duration (milliseconds) that has passed since this frame has been played.<br/>The duration resets after the frame is played. | `long` | `1000`
 `DidPreviousFrameDisplay` | Whether or not the frame before this one played successfully (i.e. passed its conditions) | `bool` | `true`
 `RidingHorse` | If the player is currently riding a horse | `boolean` | `false` 
