@@ -28,7 +28,9 @@ Random values can be generated or selected for the `Value` property of condition
 **Note:** Random values are recalculated after the frame that requests them is played successfully.
 
 ### RandomRange
-Selects a random numerical value between `Min` and `Max`.
+Selects a random integer value between `Min` and `Max`.
+
+**Note:** This **does not** accept decimal values (1.0, 1.1, etc.)
 
 Example usage
 ```jsonc
@@ -47,6 +49,8 @@ Example usage
 
 ### RandomValue
 Selects a random value from a given list.
+
+**Note:** This **does** accept decimal values (1.0, 1.1, etc.) and other values such as strings ("test", "123", etc.)
 
 Example usage
 ```jsonc
