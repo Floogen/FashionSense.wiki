@@ -20,7 +20,6 @@ Name | Description | Expected Value | Example Value
 `IsElapsedTimeMultipleOf ` | Duration (milliseconds) that has passed since this frame has been played.<br/><br/>The duration resets after the frame is played. | `long` | `1000`
 `DidPreviousFrameDisplay` | Whether or not the frame before this one played successfully (i.e. passed its conditions) | `bool` | `true`
 `RidingHorse` | If the player is currently riding a horse | `boolean` | `false` 
-
 `InventoryItemCount` | The current amount of items in the player's inventory | `int` | `12` 
 `IsInventoryFull` | If the player's inventory is currently full | `boolean` | `false` 
 `IsDarkOut` | If the current location is dark or raining | `boolean` | `false` 
