@@ -5,6 +5,7 @@ The accepted values for the `PeacefulEnd.FashionSense/Appearance` token are as f
 * `Accessory`
 * `Hat`
 * `Shirt`
+* `Pants`
 
 ### Expected output
 If the player isn't wearing a Fashion Sense appearance for the particular given value (such as `Hairstyle`), the returned output will be `null`.
