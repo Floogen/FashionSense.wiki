@@ -3,7 +3,7 @@ A content pack for **Fashion Sense** (FS) allows mod authors to create custom ap
 * Can be animated
 * Can override the player's color choice
 
-Fashion Sense content packs are compatible with other FS packs, meaning you can have as many Fashion Sense accessories, hairs, hats and shirts as you'd like!
+Fashion Sense content packs are compatible with other FS packs, meaning you can have as many Fashion Sense accessories, hairs, hats, shirts and pants as you'd like!
 
 ## Getting Started
 It is highly recommended to utilize the [SMAPI command](https://github.com/Floogen/FashionSense/wiki/SMAPI-Commands#reloading) `fs_reload` while building your Fashion Sense content pack.
@@ -21,3 +21,6 @@ See [Creating a Hat Content Pack](https://github.com/Floogen/FashionSense/wiki/C
 
 ### Shirts
 See [Creating a Shirt Content Pack](https://github.com/Floogen/FashionSense/wiki/Creating-a-Shirt-Content-Pack).
+
+### Pants
+See [Creating a Pants Content Pack](https://github.com/Floogen/FashionSense/wiki/Creating-a-Pants-Content-Pack).
