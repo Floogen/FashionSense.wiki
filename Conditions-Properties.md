@@ -21,6 +21,24 @@ Name | Description | Expected Value | Example Value
 `DidPreviousFrameDisplay` | Whether or not the frame before this one played successfully (i.e. passed its conditions) | `bool` | `true`
 `RidingHorse` | If the player is currently riding a horse | `boolean` | `false` 
 
+`InventoryItemCount` | The current amount of items in the player's inventory | `int` | `12` 
+`IsInventoryFull` | If the player's inventory is currently full | `boolean` | `false` 
+`IsDarkOut` | If the current location is dark or raining | `boolean` | `false` 
+`IsRaining` | If the current location is raining | `boolean` | `false` 
+`IsWalking` | If the player is performing the walking animation | `boolean` | `false` 
+`IsRunning` | If the player is performing the running animation | `boolean` | `false` 
+`IsEating` | If the player is performing the eating animation | `boolean` | `false` 
+`IsDrinking` | If the player is performing the drinking animation | `boolean` | `false` 
+`IsFishing` | If the player is performing the fishing animation | `boolean` | `false` 
+`IsUsingHeavyTool` | If the player is currently using the hoe / pickaxe / axe | `boolean` | `false` 
+`IsUsingMilkPail` | If the player is currently using the milk pail | `boolean` | `false` 
+`IsUsingShears` | If the player is currently using the shears | `boolean` | `false` 
+`IsUsingPan` | If the player is currently using the pan | `boolean` | `false` 
+`IsUsingScythe` | If the player is currently using the scythe | `boolean` | `false` 
+`IsUsingMeleeWeapon` | If the player is currently using a melee weapon | `boolean` | `false` 
+`IsUsingSlingshot` | If the player is currently using a slingshot | `boolean` | `false` 
+`IsHarvesting` | If the player is performing the harvesting animation (plucking crop from the ground) | `boolean` | `false` 
+
 &nbsp;
 # Random Function
 Random values can be generated or selected for the `Value` property of conditions.
