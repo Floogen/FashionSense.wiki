@@ -2,7 +2,7 @@ Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Frame` <sup>[1](#frame)</sup> | `true` | Determines which sprite (horizontally) to use for the appearance.<br/>This property starts at 0, which would be the first sprite. | `N/A`
 `Light` | `false` | If given, allows the appearance to give off a custom light.<br/> See [See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Light-Properties). | `false`
-`EndWhenFarmerFrameUpdates` | `false` | When `true` the animation will immediately stop when the player's farmer sprite updates (such as when taking a step forward). | `false`
+`EndWhenFarmerFrameUpdates` | `false` | When `true` this animation will immediately stop (and go to the next frame) when the player's farmer sprite updates (such as when taking a step forward). | `false`
 `OverrideStartingIndex` | `false` | When `true` the animation will start from this point onward.<br/> It will continue to do this until its `Conditions` are `false` or the player changes direction / movement state | `false`
 `Duration` | `false` | Determines how long this section plays in milliseconds | `1000`
 `Conditions` | `false` | If given, this section will only play if the required conditions evaluate `true`.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties) | `null`
