@@ -80,7 +80,7 @@
 [animations]: https://github.com/Floogen/FashionSense/wiki/Animation-Properties
 [color_masks]: https://github.com/Floogen/FashionSense/wiki/Color-Masks-Property
 [conditions]: https://github.com/Floogen/FashionSense/wiki/Conditions-Properties
-[lights]: https://github.com/Floogen/FashionSense/wiki/Lights-Properties
+[lights]: https://github.com/Floogen/FashionSense/wiki/Light-Properties
 
 [smapi_reload]: https://github.com/Floogen/FashionSense/wiki/SMAPI-Commands#reloading
 [smapi_debug]: https://github.com/Floogen/FashionSense/wiki/SMAPI-Commands#debugging
