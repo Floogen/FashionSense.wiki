@@ -16,12 +16,17 @@
     * [Structure][structure_shirt]
     * [Basic Example][basic_example_shirt]
     * [Animated Example][animated_example_shirt]
+  * [Pants Content Pack][content_pack_pants]
+    * [Structure][structure_pants]
+    * [Basic Example][basic_example_pants]
+    * [Animated Example][animated_example_pants]
 <br/><br/>
 * Models
   * [Accessory][accessorymodel]
   * [Hair][hairmodel]
   * [Hat][hatmodel]
   * [Shirt][shirtmodel]
+  * [Pants][pantsmodel]
 <br/><br/>
 * Properties
   * [Animation][animations]
@@ -60,10 +65,16 @@
 [basic_example_shirt]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Shirt-Content-Pack#basic-json-example
 [animated_example_shirt]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Shirt-Content-Pack#animated-json-example
 
+[content_pack_pants]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Pants-Content-Pack
+[structure_pants]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Pants-Content-Pack#structure
+[basic_example_pants]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Pants-Content-Pack#basic-json-example
+[animated_example_pants]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Pants-Content-Pack#animated-json-example
+
 [accessorymodel]: https://github.com/Floogen/FashionSense/wiki/Accessory-Model-Properties
 [hairmodel]: https://github.com/Floogen/FashionSense/wiki/Hair-Model-Properties
 [hatmodel]: https://github.com/Floogen/FashionSense/wiki/Hat-Model-Properties
 [shirtmodel]: https://github.com/Floogen/FashionSense/wiki/Shirt-Model-Properties
+[pantsmodel]: https://github.com/Floogen/FashionSense/wiki/Pants-Model-Properties
 
 [animations]: https://github.com/Floogen/FashionSense/wiki/Animation-Properties
 [color_masks]: https://github.com/Floogen/FashionSense/wiki/Color-Masks-Property
