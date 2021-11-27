@@ -32,6 +32,7 @@
   * [Animation][animations]
   * [Color Masks][color_masks]
   * [Conditions][conditions]
+  * [Lights][lights]
 <br/><br/>
 * Resources
   * [Content Patcher Tokens][tokens]
@@ -79,6 +80,7 @@
 [animations]: https://github.com/Floogen/FashionSense/wiki/Animation-Properties
 [color_masks]: https://github.com/Floogen/FashionSense/wiki/Color-Masks-Property
 [conditions]: https://github.com/Floogen/FashionSense/wiki/Conditions-Properties
+[lights]: https://github.com/Floogen/FashionSense/wiki/Lights-Properties
 
 [smapi_reload]: https://github.com/Floogen/FashionSense/wiki/SMAPI-Commands#reloading
 [smapi_debug]: https://github.com/Floogen/FashionSense/wiki/SMAPI-Commands#debugging
