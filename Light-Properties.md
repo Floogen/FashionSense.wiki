@@ -9,7 +9,7 @@ Property | Required | Description | Default
 ## Light Textures
 * 1: Lantern
 * 2: Window
-* 3: Not used by Stardew Valley, using this value will cause the light to use the window texture (2)
+* 3: Not used by Stardew Valley, framework will revert it to texture 2 (window).
 * 4: Sconce
 * 5: Cauldron
 * 6: Indoor Window
