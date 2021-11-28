@@ -9,6 +9,7 @@ Property | Required | Description | Default
 ## Light Textures
 * 1: Lantern
 * 2: Window
+* 3: Not used by Stardew Valley, using this value will cause the light to use the Window texture (2).
 * 4: Sconce
 * 5: Cauldron
 * 6: Indoor Window
