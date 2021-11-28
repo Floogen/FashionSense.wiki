@@ -43,6 +43,7 @@ Name | Description | Expected Value | Example Value
 &nbsp;
 # Comparison Operators
 Name | Description
+------------ | -------------
 GreaterThan | Returns `true` if the `Value` is greater than the `Condition`'s current value
 EqualTo | Returns `true` if the `Value` is equal to the `Condition`'s current value
 LessThan | Returns `true` if the `Value` is less than the `Condition`'s current value
