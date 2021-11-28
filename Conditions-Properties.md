@@ -8,7 +8,7 @@ If a frame's condition(s) fails to pass, then the frame will be skipped.
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Name` | `true` | The logical condition to check against<br/>[See the section below for more details.](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties#conditions-list) | `N/A`
-`Value` | `true` | The value to check against, based on `Name`.<br/>This can utilize the [random function](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties/#random-function). | `N/A`
+`Value` | `true` | The value to check against, based on `Name`.<br/><br/>This can utilize the [random function](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties/#random-function) and [comparison operators](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties/#comparison-operators). | `N/A`
 `Independent` | `false` | If `false`, this condition will require all other conditions to be `true`.<br/><br/>If `true`, this condition will return `true` so long as it evaluates as `true`, regardless of the other conditions | `false`
 
 &nbsp;
@@ -39,6 +39,83 @@ Name | Description | Expected Value | Example Value
 `IsHarvesting` | If the player is performing the harvesting animation (plucking crop from the ground) | `boolean` | `false` 
 `IsInMines` | If the current location is within the mines | `boolean` | `false` 
 `IsOutdoors` | If the current location is outdoors | `boolean` | `false` 
+
+&nbsp;
+# Comparison Operators
+Name | Description
+GreaterThan | Returns `true` if the `Value` is greater than the `Condition`'s current value
+EqualTo | Returns `true` if the `Value` is equal to the `Condition`'s current value
+LessThan | Returns `true` if the `Value` is less than the `Condition`'s current value
+
+## Comparison Usage Example
+```jsonc
+{
+  "Name": "Accessory Which Changes Sprite Based On Player's Inventory Space",
+  "BackAccessory": {
+    "DrawAfterPlayer": true,
+    "StartingPosition": {
+      "X": 0,
+      "Y": 0
+    },
+    "HeadPosition": {
+      "X": 0,
+      "Y": -12
+    },
+    "AccessorySize": {
+      "Width": 16,
+      "Length": 16
+    },
+    "UniformAnimation": [
+      {
+        "Frame": 0,
+        "Duration": 100,
+        "OverrideStartingIndex": true,
+        "Conditions": [
+          {
+            "Name": "InventoryItemCount",
+            "Operator": "GreaterThan",
+            "Value": 0
+          },
+          {
+            "Name": "InventoryItemCount",
+            "Operator": "LessThan",
+            "Value": 12
+          }
+        ]
+      },
+      {
+        "Frame": 1,
+        "Duration": 100,
+        "OverrideStartingIndex": true,
+        "Conditions": [
+          {
+            "Name": "InventoryItemCount",
+            "Operator": "GreaterThan",
+            "Value": 11
+          },
+          {
+            "Name": "InventoryItemCount",
+            "Operator": "LessThan",
+            "Value": 24
+          }
+        ]
+      },
+      {
+        "Frame": 2,
+        "Duration": 100,
+        "OverrideStartingIndex": true,
+        "Conditions": [
+          {
+            "Name": "InventoryItemCount",
+            "Operator": "GreaterThan",
+            "Value": 23
+          }
+        ]
+      }
+    ]
+  }
+}
+```
 
 &nbsp;
 # Random Function
