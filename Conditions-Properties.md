@@ -22,7 +22,7 @@ Name | Description | Expected Value | Example Value
 `RidingHorse` | If the player is currently riding a horse | `boolean` | `false` 
 `InventoryItemCount` | The current amount of items in the player's inventory | `int` | `12` 
 `IsInventoryFull` | If the player's inventory is currently full | `boolean` | `false` 
-`IsDarkOut` | If the current location is dark or raining | `boolean` | `false` 
+`IsDarkOut` | If the current location is dark or raining or if the current mine location is dark | `boolean` | `false` 
 `IsRaining` | If the current location is raining | `boolean` | `false` 
 `IsWalking` | If the player is performing the walking animation | `boolean` | `false` 
 `IsRunning` | If the player is performing the running animation | `boolean` | `false` 
@@ -37,6 +37,8 @@ Name | Description | Expected Value | Example Value
 `IsUsingMeleeWeapon` | If the player is currently using a melee weapon | `boolean` | `false` 
 `IsUsingSlingshot` | If the player is currently using a slingshot | `boolean` | `false` 
 `IsHarvesting` | If the player is performing the harvesting animation (plucking crop from the ground) | `boolean` | `false` 
+`IsInMines` | If the current location is within the mines | `boolean` | `false` 
+`IsOutdoors` | If the current location is outdoors | `boolean` | `false` 
 
 &nbsp;
 # Random Function
