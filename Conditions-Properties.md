@@ -8,7 +8,8 @@ If a frame's condition(s) fails to pass, then the frame will be skipped.
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Name` | `true` | The logical condition to check against<br/>[See the section below for more details.](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties#conditions-list) | `N/A`
-`Value` | `true` | The value to check against, based on `Name`.<br/><br/>This can utilize the [random function](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties/#random-function) and [comparison operators](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties/#comparison-operators). | `N/A`
+`Value` | `true` | The value to check against, based on `Name`.<br/><br/>This can utilize the [random function](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties/#random-function). | `N/A`
+`Operator` | `false` | Accepts a [comparison operators](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties/#comparison-operators), which allows for comparison against the `Value` property. | `N/A`
 `Independent` | `false` | If `false`, this condition will require all other conditions to be `true`.<br/><br/>If `true`, this condition will return `true` so long as it evaluates as `true`, regardless of the other conditions | `false`
 
 &nbsp;
