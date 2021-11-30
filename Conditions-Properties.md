@@ -40,6 +40,8 @@ Name | Description | Expected Value | Example Value
 `IsHarvesting` | If the player is performing the harvesting animation (plucking crop from the ground) | `boolean` | `false` 
 `IsInMines` | If the current location is within the mines | `boolean` | `false` 
 `IsOutdoors` | If the current location is outdoors | `boolean` | `false` 
+`HealthLevel` | The player's current health | `int` | `100` 
+`StaminaLevel` | The player's current stamina | `int` | `100` 
 
 &nbsp;
 # Comparison Operators
