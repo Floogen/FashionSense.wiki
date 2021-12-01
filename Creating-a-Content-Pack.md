@@ -36,6 +36,6 @@ The default draw order is the following:
 * Hair
 * Hat
 
-**Note: **Each appearance draws over the previous item in the above list. For example, shirts draw over pants, hats over hairstyles and so on.
+**Note:** Each appearance draws over the previous item in the above list. For example, shirts draw over pants, hats over hairstyles and so on.
 
-**Secondary Note: **This order can be changed by using appearance specific properties, such as accessory's `DrawBeforeHair` property.
+**Secondary Note:** This order can be changed by using appearance specific properties, such as accessory's `DrawBeforeHair` property.
