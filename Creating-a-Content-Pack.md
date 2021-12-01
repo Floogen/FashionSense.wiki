@@ -24,3 +24,18 @@ See [Creating a Shirt Content Pack](https://github.com/Floogen/FashionSense/wiki
 
 ### Pants
 See [Creating a Pants Content Pack](https://github.com/Floogen/FashionSense/wiki/Creating-a-Pants-Content-Pack).
+
+## Default Draw Order
+The default draw order is the following:
+
+* Pants
+* Shirts
+* Accessory #1
+* Accessory #2
+* Accessory #3
+* Hair
+* Hat
+
+**Note: **Each appearance draws over the previous item in the above list. For example, shirts draw over pants, hats over hairstyles and so on.
+
+**Secondary Note: **This order can be changed by using appearance specific properties, such as accessory's `DrawBeforeHair` property.
