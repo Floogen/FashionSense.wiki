@@ -24,6 +24,8 @@ If only one color is given, all three of the vanilla sleeve's colors (darkest, m
 
 If only two colors are given, the darkest color will be replaced by the first color while the medium and lightest sleeve colors will be replaced by the second given color.
 
+If no colors are given, the player will be sleeveless.
+
 &nbsp;
 ## All Four Shirt Models Example
 ![](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Shirts/MageRobe/shirt.png)
