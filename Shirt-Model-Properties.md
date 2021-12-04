@@ -4,7 +4,7 @@ Property | Required | Description | Default
 `BodyPosition` | `true` | Where the player's body would be in relation to the shirts in `shirt.png` | `N/A`
 `ShirtSize` | `true` | Specifies how width and long the shirts sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the shirts sprite if `true`, which is useful for `LeftShirt` / `RightShirt` | `false`
-`SleeveColors` | `false` | Accepts a list of up to three RGB colors, which will be used to color the player's sleeves.<br/>If not given, the player will be sleeveless. | `null`
+`SleeveColors` | `false` | Accepts a list of up to three RGB colors, which will be used to color the player's sleeves.<br/>If not given, the player will be sleeveless.<br/>[See this section for more details.](https://github.com/Floogen/FashionSense/wiki/Shirt-Model-Properties#sleevecolors-property) | `null`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
 `DisableGrayscale` | `false` | Disables the player's shirt color choice and uses the sprite's native color instead | `false`
 `IsPrismatic` | `false` | Causes the sprite to change colors, similar to the [prismatic slime](https://stardewvalleywiki.com/Slimes#Prismatic_Slime) | `false`
@@ -13,6 +13,16 @@ Property | Required | Description | Default
 `UniformAnimation` | `false` | Animation to always play, regardless of player movement.<br/>This is ignored if `IdleAnimation` or `MovementAnimation` are given.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
 `IdleAnimation` | `false` | Animation to play while the player is standing still.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
 `MovementAnimation` | `false` | Animation to play while the player is moving.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
+
+&nbsp;
+## SleeveColors Property
+The amount and order of the colors given with the `SleeveColors` property affect how the sleeves are recolored.
+
+The first color given will replace the vanilla sleeve's darkest color, while the second replaces the medium color and the last will replace the lightest color.
+
+If only one color is given, all three of the vanilla sleeve's colors (darkest, medium and lightest) will be replaced by the singular given color.
+
+If only two colors are given, the darkest color will be replaced by the first color while the medium and lightest sleeve colors will be replaced by the second given color.
 
 &nbsp;
 ## All Four Shirt Models Example
