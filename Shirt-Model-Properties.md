@@ -14,6 +14,7 @@ Property | Required | Description | Default
 `IdleAnimation` | `false` | Animation to play while the player is standing still.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
 `MovementAnimation` | `false` | Animation to play while the player is moving.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
 
+&nbsp;
 ## SleeveColors Property
 The amount and order of the colors given with the `SleeveColors` property affect how the sleeves are recolored.
 
@@ -25,7 +26,6 @@ If only two colors are given, the darkest color will be replaced by the first co
 
 If no colors are given, the player will be sleeveless.
 
-&nbsp;
 ## All Four Shirt Models Example
 ![](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Shirts/MageRobe/shirt.png)
 
