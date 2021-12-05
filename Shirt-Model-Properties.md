@@ -15,7 +15,7 @@ Property | Required | Description | Default
 `MovementAnimation` | `false` | Animation to play while the player is moving.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
 
 &nbsp;
-## Recoloring Sleeves
+## Custom Sleeve Recoloring 
 Sleeves can be recolored with the player's shirt color choice when the `ColorMasks` property contains matching colors from `SleeveColors`.
 
 &nbsp;
