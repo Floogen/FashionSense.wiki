@@ -26,6 +26,9 @@ If only two colors are given, the darkest color will be replaced by the first co
 
 If no colors are given, the player will be sleeveless.
 
+## Recoloring Sleeves
+Sleeves can be recolored per the player's shirt color choice when the `ColorMasks` property contains matching colors from `SleeveColors`.
+
 ## All Four Shirt Models Example
 ![](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Shirts/MageRobe/shirt.png)
 
