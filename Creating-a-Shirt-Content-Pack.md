@@ -64,7 +64,7 @@ It is important to note that the `manifest.json` file must contain the following
 }
 ```
 
-**Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Fashion Sense [found here](https://github.com/Floogen/FashionSense/blob/stable/FashionSense/Properties/AssemblyInfo.cs#L35).
+**Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Fashion Sense [found here](https://github.com/Floogen/FashionSense/blob/af7d0576b96f6045a26e31eed0a64967ca91e77c/FashionSense/FashionSense.csproj#L3).
 
 &nbsp;
 # Creating Shirts
