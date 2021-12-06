@@ -26,7 +26,8 @@ Name | Description | Expected Value | Example Value
 `IsDarkOut` | If the current location is dark or raining or if the current mine location is dark | `boolean` | `false` 
 `IsRaining` | If the current location is raining | `boolean` | `false` 
 `IsWalking` | If the player is performing the walking animation | `boolean` | `false` 
-`IsRunning` | If the player is performing the running animation | `boolean` | `false` 
+`IsRunning` | If the player is performing the running animation | `boolean` | `false`
+`IsSitting` | If the player is currently sitting | `boolean` | `false`
 `IsEating` | If the player is performing the eating animation | `boolean` | `false` 
 `IsDrinking` | If the player is performing the drinking animation | `boolean` | `false` 
 `IsFishing` | If the player is performing the fishing animation | `boolean` | `false` 
