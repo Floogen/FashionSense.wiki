@@ -590,7 +590,7 @@ The `BodyPosition` property is used to tell the framework where the player's bod
 ### Basic sleeves example
 The corresponding `sleeves.png`
 
-![](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Sleeves/Striped Sleeves/sleeves.png)
+![](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Sleeves/StripedSleeves/sleeves.png)
 
 The layout requirements for `sleeves.png` is fairly relaxed, as the framework utilizes `StartingPosition`, `BodyPosition` and `SleevesSize` to determine where the sleeves sprites are located.
 
