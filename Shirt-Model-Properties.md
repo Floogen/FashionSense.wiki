@@ -7,7 +7,7 @@ Property | Required | Description | Default
 `SleeveColors` | `false` | Accepts a list of up to three RGB colors, which will be used to color the player's sleeves.<br/>If not given, the player will be sleeveless.<br/>[See this section for more details.](https://github.com/Floogen/FashionSense/wiki/Shirt-Model-Properties#sleevecolors-property) | `null`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
 `DisableGrayscale` | `false` | Disables the player's shirt color choice and uses the sprite's native color instead | `false`
-`DisableSkinGrayscale` | `false` | If true, prevents the sleeve's `SkinToneMasks` from being affected by the player's color choice | `false`
+`DisableSkinGrayscale` | `false` | If true, prevents the shirt's `SkinToneMasks` from being affected by the player's color choice | `false`
 `IsPrismatic` | `false` | Causes the sprite to change colors, similar to the [prismatic slime](https://stardewvalleywiki.com/Slimes#Prismatic_Slime) | `false`
 `PrismaticAnimationSpeedMultiplier` | `false` | Determines how quickly the prismatic colors change | `1.0`
 `ColorMasks` | `false` | List of RGB colors to use as a color mask.<br/>Any color given will be replaced by the player's color choice or by a prismatic color (if `IsPrismatic` is set to true).<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Color-Masks-Property) | `null`
