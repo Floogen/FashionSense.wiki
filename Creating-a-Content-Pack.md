@@ -8,7 +8,7 @@ Fashion Sense content packs are compatible with other FS packs, meaning you can 
 ## Getting Started
 It is highly recommended to utilize the [SMAPI command](https://github.com/Floogen/FashionSense/wiki/SMAPI-Commands#reloading) `fs_reload` while building your Fashion Sense content pack.
 
-The `fs_reload` command allows you to make changes to your pack **_without having to restart the game_**. This is especially useful when trying to pinpoint the coordinates to use for `HeadPosition` or `BodyPosition`.
+The `fs_reload` command allows you to make changes to your pack **_without having to restart the game_**. This is especially useful when trying to pinpoint the coordinates for `HeadPosition` and `BodyPosition`.
 
 ### Accessories
 See [Creating an Accessory Content Pack](https://github.com/Floogen/FashionSense/wiki/Creating-an-Accessory-Content-Pack).
