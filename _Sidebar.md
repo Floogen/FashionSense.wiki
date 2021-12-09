@@ -16,6 +16,10 @@
     * [Structure][structure_shirt]
     * [Basic Example][basic_example_shirt]
     * [Animated Example][animated_example_shirt]
+  * [Sleeves Content Pack][content_pack_sleeves]
+    * [Structure][structure_sleeves]
+    * [Basic Example][basic_example_sleeves]
+    * [Animated Example][animated_example_sleeves]
   * [Pants Content Pack][content_pack_pants]
     * [Structure][structure_pants]
     * [Basic Example][basic_example_pants]
@@ -26,11 +30,13 @@
   * [Hair][hairmodel]
   * [Hat][hatmodel]
   * [Shirt][shirtmodel]
+  * [Sleeves][sleevesmodel]
   * [Pants][pantsmodel]
 <br/><br/>
 * Properties
   * [Animation][animations]
   * [Color Masks][color_masks]
+  * [Skin Tone Masks][skin_tone_masks]
   * [Conditions][conditions]
   * [Lights][lights]
 <br/><br/>
@@ -71,14 +77,21 @@
 [basic_example_pants]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Pants-Content-Pack#basic-json-example
 [animated_example_pants]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Pants-Content-Pack#animated-json-example
 
+[content_pack_sleeves]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Sleeves-Content-Pack
+[structure_sleeves]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Sleeves-Content-Pack#structure
+[basic_example_sleeves]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Sleeves-Content-Pack#basic-json-example
+[animated_example_sleeves]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Sleeves-Content-Pack#animated-json-example
+
 [accessorymodel]: https://github.com/Floogen/FashionSense/wiki/Accessory-Model-Properties
 [hairmodel]: https://github.com/Floogen/FashionSense/wiki/Hair-Model-Properties
 [hatmodel]: https://github.com/Floogen/FashionSense/wiki/Hat-Model-Properties
 [shirtmodel]: https://github.com/Floogen/FashionSense/wiki/Shirt-Model-Properties
+[sleevesmodel]: https://github.com/Floogen/FashionSense/wiki/Sleeves-Model-Properties
 [pantsmodel]: https://github.com/Floogen/FashionSense/wiki/Pants-Model-Properties
 
 [animations]: https://github.com/Floogen/FashionSense/wiki/Animation-Properties
 [color_masks]: https://github.com/Floogen/FashionSense/wiki/Color-Masks-Property
+[skin_tone_masks]: https://github.com/Floogen/FashionSense/wiki/Skin-Tone-Masks-Property
 [conditions]: https://github.com/Floogen/FashionSense/wiki/Conditions-Properties
 [lights]: https://github.com/Floogen/FashionSense/wiki/Light-Properties
 
