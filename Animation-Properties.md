@@ -2,12 +2,20 @@ Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Frame` <sup>[1](#frame)</sup> | `true` | Determines which sprite (horizontally) to use for the appearance.<br/>This property starts at 0, which would be the first sprite. | `N/A`
 `Light` | `false` | If given, allows the appearance to give off a custom light.<br/> See [See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Light-Properties) | `false`
-`EndWhenFarmerFrameUpdates` | `false` | When `true` this animation will immediately stop (and go to the next frame) when the player's farmer sprite updates.<br/> The farmer's sprite updates when performing animations such as walking (each frame change will trigger this property).<br/><br/>If the farmer's sprite doesn't update (such as when riding a horse), the frame will play indefinitely until the farmer's sprite updates again (such as when dismounting). | `false`
+`EndWhenFarmerFrameUpdates` | `false` | When `true` this animation will ignore the `Duration` property and immediately stop (and go to the next frame) when the player's farmer sprite updates.<br/> The farmer's sprite updates when performing animations such as walking (each frame change will trigger this property).<br/>[See the section below for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties##endwhenfarmerframeupdates-property) | `false`
 `OverrideStartingIndex` | `false` | When `true` the animation will start from this point onward.<br/> It will continue to do this until its `Conditions` are `false` or the player changes direction / movement state | `false`
 `Duration` | `false` | Determines how long this section plays in milliseconds | `1000`
 `Conditions` | `false` | If given, this section will only play if the required conditions evaluate `true`.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties) | `null`
 
 1. <a name="frame"> The sprite displayed is based off the following formula: `StartingPosition` + `SpriteSize` * `Frame`.
+
+&nbsp;
+## EndWhenFarmerFrameUpdates Property
+This property causes the current frame to end when the farmer's sprite updates (such as when the farmer uses their tool or walks forward). This is especially useful when creating sleeves or pants pack, as it allows the framework to determine when to update the sprite instead of relying on a static duration.
+
+**Note:** The `Duration` property is ignored when using this property.
+
+**Additional Note:** If the farmer's sprite doesn't update (such as when riding a horse), the frame will play indefinitely until the farmer's sprite updates again (such as when dismounting).
 
 &nbsp;
 ## Example Hairstyle Animation
