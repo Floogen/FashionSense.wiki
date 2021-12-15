@@ -5,6 +5,7 @@ Property | Required | Description | Default
 `PantsSize` | `true` | Specifies how width and long the pants sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the pants sprite if `true`, which is useful for `LeftPants` / `RightPants` | `false`
 `HideLegs` | `false` | Hides the player's legs and shoes. | `false`
+`HideShadow` | `false` | Hides the player's shadow. | `false`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
 `DisableGrayscale` | `false` | Disables the player's pants color choice and uses the sprite's native color instead | `false`
 `DisableSkinGrayscale` | `false` | If true, prevents the pants' `SkinToneMasks` from being affected by the player's color choice | `false`
