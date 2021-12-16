@@ -1,4 +1,4 @@
-###### Requires FS v2.7+
+###### Requires FS v3.1+
 
 A content pack for **Fashion Sense** (FS) allows mod authors to create sleeves with the following benefits:
 * Can be larger than 16x32 pixels
