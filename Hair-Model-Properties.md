@@ -4,7 +4,7 @@ Property | Required | Description | Default
 `HeadPosition` | `true` | Where the player's head would be in relation to the hairstyle in `hair.png` | `N/A`
 `HairSize` | `true` | Specifies how width and long the hairstyle sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the hairstyle sprite if `true`, which is useful for `LeftHair` / `RightHair` | `false`
-`HideWhileSwimming` | `false` | Hides the hairstyle sprite if true while the player is swimming | `false`
+`HideWhileSwimming` | `false` | Hides the hairstyle sprite if `true` while the player is swimming | `false`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
 `DisableGrayscale` | `false` | Disables the player's hair color choice and uses the sprite's native color instead | `false`
 `DisableSkinGrayscale` | `false` | If true, prevents the hair's `SkinToneMasks` from being affected by the player's color choice | `false`
