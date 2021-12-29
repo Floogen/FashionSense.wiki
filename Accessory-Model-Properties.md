@@ -4,6 +4,7 @@ Property | Required | Description | Default
 `HeadPosition` | `true` | Where the player's head would be in relation to the accessories in `accessory.png` | `N/A`
 `AccessorySize` | `true` | Specifies how width and long the accessories sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the accessories sprite if `true`, which is useful for `LeftAccessory` / `RightAccessory` | `false`
+`HideWhileSwimming` | `false` | Hides the accessories sprite if true while the player is swimming | `false`
 `DrawBeforeHair` | `false` | Performs the draw before the player's hair is drawn | `false`
 `DrawAfterPlayer` <sup>[1](#drawAfterPlayer)</sup> | `false` | Performs the draw after the player's sprite is drawn | `false`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
