@@ -4,12 +4,13 @@ Property | Required | Description | Default
 `BodyPosition` | `true` | Where the player's body would be in relation to the sleeves in `sleeves.png` | `N/A`
 `SleevesSize` | `true` | Specifies how width and long the sleeves sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the sleeves sprite if `true`, which is useful for `LeftSleeves` / `RightSleeves` | `false`
+`HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the sleeves sprite | `false`
 `DrawBeforeShirt` | `false` | Draws the sleeves before the player's shirt. | `false`
 `DrawBeforeHair` | `false` | Draws the sleeves before the player's hair. | `false`
 `UseShirtColors` | `false` | Use the FS shirt's `SleeveColors` property to recolor the sleeves, based on the first three colors within sleeves's `ColorMasks`.<br/>Overrides the player's sleeve color choice. | `false`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
 `DisableGrayscale` | `false` | Disables the player's sleeves color choice and uses the sprite's native color instead | `false`
-`DisableSkinGrayscale` | `false` | If true, prevents the sleeve's `SkinToneMasks` from being affected by the player's color choice | `false`
+`DisableSkinGrayscale` | `false` | If `true`, prevents the sleeve's `SkinToneMasks` from being affected by the player's color choice | `false`
 `IsPrismatic` | `false` | Causes the sprite to change colors, similar to the [prismatic slime](https://stardewvalleywiki.com/Slimes#Prismatic_Slime) | `false`
 `PrismaticAnimationSpeedMultiplier` | `false` | Determines how quickly the prismatic colors change | `1.0`
 `ColorMasks` | `false` | List of RGB colors to use as a color mask.<br/>Any color given will be replaced by the player's color choice or by a prismatic color (if `IsPrismatic` is set to true).<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Color-Masks-Property) | `null`
