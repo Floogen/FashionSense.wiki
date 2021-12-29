@@ -4,6 +4,7 @@ Property | Required | Description | Default
 `HeadPosition` | `true` | Where the player's head would be in relation to the hats in `hat.png` | `N/A`
 `HatSize` | `true` | Specifies how width and long the hats sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the hats sprite if `true`, which is useful for `LeftHat` / `RightHat` | `false`
+`HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the hat sprite | `false`
 `HideHair` | `false` | Hides the player's hair | `false`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
 `DisableGrayscale` | `false` | Disables the player's hat color choice and uses the sprite's native color instead | `false`
