@@ -4,12 +4,12 @@ Property | Required | Description | Default
 `HeadPosition` | `true` | Where the player's head would be in relation to the accessories in `accessory.png` | `N/A`
 `AccessorySize` | `true` | Specifies how width and long the accessories sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the accessories sprite if `true`, which is useful for `LeftAccessory` / `RightAccessory` | `false`
-`HideWhileSwimming` | `false` | Hides the accessories sprite if true while the player is swimming | `false`
+`HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the accessories sprite | `false`
 `DrawBeforeHair` | `false` | Performs the draw before the player's hair is drawn | `false`
 `DrawAfterPlayer` <sup>[1](#drawAfterPlayer)</sup> | `false` | Performs the draw after the player's sprite is drawn | `false`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
 `DisableGrayscale` | `false` | Disables the player's accessory color choice and uses the sprite's native color instead | `false`
-`DisableSkinGrayscale` | `false` | If true, prevents the accessory's `SkinToneMasks` from being affected by the player's color choice | `false`
+`DisableSkinGrayscale` | `false` | If `true`, prevents the accessory's `SkinToneMasks` from being affected by the player's color choice | `false`
 `IsPrismatic` | `false` | Causes the sprite to change colors, similar to the [prismatic slime](https://stardewvalleywiki.com/Slimes#Prismatic_Slime) | `false`
 `PrismaticAnimationSpeedMultiplier` | `false` | Determines how quickly the prismatic colors change | `1.0`
 `ColorMasks` | `false` | List of RGB colors to use as a color mask.<br/>Any color given will be replaced by the player's color choice or by a prismatic color (if `IsPrismatic` is set to true).<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Color-Masks-Property) | `null`
