@@ -7,6 +7,7 @@ Property | Required | Description | Default
 `HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the accessories sprite | `false`
 `DrawBeforeHair` | `false` | Performs the draw before the player's hair is drawn | `false`
 `DrawAfterPlayer` <sup>[1](#drawAfterPlayer)</sup> | `false` | Performs the draw after the player's sprite is drawn | `false`
+`DrawAfterSleeves` | `false` | Performs the draw after the player's sleeves are drawn.<br/>Note that this will automatically make `DrawAfterPlayer` true. | `false`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
 `DisableGrayscale` | `false` | Disables the player's accessory color choice and uses the sprite's native color instead | `false`
 `DisableSkinGrayscale` | `false` | If `true`, prevents the accessory's `SkinToneMasks` from being affected by the player's color choice | `false`
