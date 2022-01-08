@@ -17,12 +17,14 @@ Fashion Sense has three different types of animations available:
 * IdleAnimation
 * MovementAnimation
 
+### IdleAnimation
 `IdleAnimation` is animation that plays while the player does not move. Can be used in conjunction with `MovementAnimation`.
 
+### MovementAnimation
 `MovementAnimation` is animation that plays while the player is moving. Can be used in conjunction with `IdleAnimation.
 
+### UniformAnimation
 `UniformAnimation` is an animation that always plays, regardless if the player is moving or not. 
-
 
 **Note:** Fashion Sense will ignore `UniformAnimation` if `IdleAnimation` or `MovementAnimation` is given.
 
