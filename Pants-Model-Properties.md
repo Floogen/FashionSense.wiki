@@ -5,6 +5,7 @@ Property | Required | Description | Default
 `PantsSize` | `true` | Specifies how width and long the pants sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the pants sprite if `true`, which is useful for `LeftPants` / `RightPants` | `false`
 `HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the pants sprite | `false`
+`HideSleeves` | `false` | If `true`, hides the player's sleeves / arms | `false`
 `HideLegs` | `false` | Hides the player's legs and shoes. | `false`
 `HideShadow` | `false` | Hides the player's shadow. | `false`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
