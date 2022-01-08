@@ -5,6 +5,7 @@ Property | Required | Description | Default
 `ShirtSize` | `true` | Specifies how width and long the shirts sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the shirts sprite if `true`, which is useful for `LeftShirt` / `RightShirt` | `false`
 `HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the shirt sprite | `false`
+`HideSleeves` | `false` | If `true`, hides the player's sleeves / arms | `false`
 `SleeveColors` | `false` | Accepts a list of up to three RGB colors, which will be used to color the player's sleeves.<br/>If not given, the player will be sleeveless.<br/>[See this section for more details.](https://github.com/Floogen/FashionSense/wiki/Shirt-Model-Properties#sleevecolors-property) | `null`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
 `DisableGrayscale` | `false` | Disables the player's shirt color choice and uses the sprite's native color instead | `false`
