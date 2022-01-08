@@ -9,6 +9,24 @@ Property | Required | Description | Default
 
 1. <a name="frame"> The sprite displayed is based off the following formula: `StartingPosition` + `SpriteSize` * `Frame`.
 
+
+&nbsp;
+## Animation Types
+Fashion Sense has three different types of animations available:
+* UniformAnimation
+* IdleAnimation
+* MovementAnimation
+
+`IdleAnimation` is animation that plays while the player does not move. Can be used in conjunction with `MovementAnimation.
+
+`MovementAnimation` is animation that plays while the player is moving. Can be used in conjunction with `IdleAnimation.
+
+`UniformAnimation` is an animation that always plays, regardless if the player is moving or not. 
+
+
+**Note:** Fashion Sense will ignore `UniformAnimation` if `IdleAnimation` or `MovementAnimation` is given.
+
+
 &nbsp;
 ## EndWhenFarmerFrameUpdates Property
 This property causes the current frame to end when the farmer's sprite updates (such as when the farmer uses their tool or walks forward). This is especially useful when creating sleeves or pants pack, as it allows the framework to determine when to update the sprite instead of relying on a static duration.
