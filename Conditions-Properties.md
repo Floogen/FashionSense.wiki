@@ -46,6 +46,8 @@ Name | Description | Expected Value | Example Value
 `HealthLevel` | The player's current health | `int` | `100` 
 `StaminaLevel` | The player's current stamina | `int` | `100` 
 `IsCarrying` | If the player is currently holding an item above their head | `boolean` | `false` 
+`IsSwimming` | If the player is currently swimming | `boolean` | `false` 
+`IsInBathingSuit ` | If the player is currently wearing their bathing suit | `boolean` | `false` 
 
 &nbsp;
 # Comparison Operators
