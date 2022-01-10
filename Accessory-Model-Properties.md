@@ -5,6 +5,8 @@ Property | Required | Description | Default
 `AccessorySize` | `true` | Specifies how width and long the accessories sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the accessories sprite if `true`, which is useful for `LeftAccessory` / `RightAccessory` | `false`
 `HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the accessories sprite | `false`
+`HideWhileWearingBathingSuit ` | `false` | If `true` and the player is wearing a bathing suit, hides the accessories sprite | `false`
+`HideWaterLine` | `false` | If `true` and the player is swimming, hides water line sprite that appears while swimming | `false`
 `HideSleeves` | `false` | If `true`, hides the player's sleeves / arms | `false`
 `DrawBeforeHair` | `false` | Performs the draw before the player's hair is drawn | `false`
 `DrawAfterPlayer` <sup>[1](#drawAfterPlayer)</sup> | `false` | Performs the draw after the player's sprite is drawn | `false`
