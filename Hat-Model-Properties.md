@@ -5,6 +5,8 @@ Property | Required | Description | Default
 `HatSize` | `true` | Specifies how width and long the hats sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the hats sprite if `true`, which is useful for `LeftHat` / `RightHat` | `false`
 `HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the hat sprite | `false`
+`HideWhileWearingBathingSuit ` | `false` | If `true` and the player is wearing a bathing suit, hides the hat sprite | `false`
+`HideWaterLine` | `false` | If `true` and the player is swimming, hides water line sprite that appears while swimming | `false`
 `HideSleeves` | `false` | If `true`, hides the player's sleeves / arms | `false`
 `HideHair` | `false` | Hides the player's hair | `false`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
