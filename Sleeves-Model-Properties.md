@@ -4,7 +4,9 @@ Property | Required | Description | Default
 `BodyPosition` | `true` | Where the player's body would be in relation to the sleeves in `sleeves.png` | `N/A`
 `SleevesSize` | `true` | Specifies how width and long the sleeves sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the sleeves sprite if `true`, which is useful for `LeftSleeves` / `RightSleeves` | `false`
-`HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the sleeves sprite | `false`
+`HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the sleeves sprite | `true`
+`HideWhileWearingBathingSuit ` | `false` | If `true` and the player is wearing a bathing suit, hides the sleeves sprite | `true`
+`HideWaterLine` | `false` | If `true` and the player is swimming, hides water line sprite that appears while swimming | `false`
 `DrawBeforeShirt` | `false` | Draws the sleeves before the player's shirt. | `false`
 `DrawBeforeHair` | `false` | Draws the sleeves before the player's hair. | `false`
 `UseShirtColors` | `false` | Use the FS shirt's `SleeveColors` property to recolor the sleeves, based on the first three colors within sleeves's `ColorMasks`.<br/>Overrides the player's sleeve color choice. | `false`
