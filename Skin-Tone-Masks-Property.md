@@ -20,7 +20,7 @@ The `SkinToneMasks` looks like so:
 ```
 
 # Example Usage
-Below is the [Tentacles(https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Sleeves/Tentacles), found in the example pack.
+Below is the [Tentacles](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Sleeves/Tentacles), found in the example pack.
 
 ```jsonc
 {
