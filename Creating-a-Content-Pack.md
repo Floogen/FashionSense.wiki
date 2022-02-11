@@ -28,10 +28,14 @@ See [Creating a Sleeves Content Pack](https://github.com/Floogen/FashionSense/wi
 ### Pants
 See [Creating a Pants Content Pack](https://github.com/Floogen/FashionSense/wiki/Creating-a-Pants-Content-Pack).
 
+### Shoes
+See [Creating a Shoes Content Pack](https://github.com/Floogen/FashionSense/wiki/Creating-a-Shoes-Content-Pack).
+
 ## Default Draw Order
 The default draw order is the following:
 
 * Pants
+* Shoes
 * Shirts
 * Accessory #1
 * Accessory #2
