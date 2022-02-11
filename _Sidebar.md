@@ -24,6 +24,10 @@
     * [Structure][structure_pants]
     * [Basic Example][basic_example_pants]
     * [Animated Example][animated_example_pants]
+  * [Shoes Content Pack][content_pack_shoes]
+    * [Structure][structure_shoes]
+    * [Basic Example][basic_example_shoes]
+    * [Animated Example][animated_example_shoes]
 <br/><br/>
 * Models
   * [Accessory][accessorymodel]
@@ -32,6 +36,7 @@
   * [Shirt][shirtmodel]
   * [Sleeves][sleevesmodel]
   * [Pants][pantsmodel]
+  * [Shoes][shoesmodel]
 <br/><br/>
 * Properties
   * [Animation][animations]
@@ -82,12 +87,18 @@
 [basic_example_sleeves]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Sleeves-Content-Pack#basic-json-example
 [animated_example_sleeves]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Sleeves-Content-Pack#animated-json-example
 
+[content_pack_shoes]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Shoes-Content-Pack
+[structure_shoes]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Shoes-Content-Pack#structure
+[basic_example_shoes]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Shoes-Content-Pack#basic-json-example
+[animated_example_shoes]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Shoes-Content-Pack#animated-json-example
+
 [accessorymodel]: https://github.com/Floogen/FashionSense/wiki/Accessory-Model-Properties
 [hairmodel]: https://github.com/Floogen/FashionSense/wiki/Hair-Model-Properties
 [hatmodel]: https://github.com/Floogen/FashionSense/wiki/Hat-Model-Properties
 [shirtmodel]: https://github.com/Floogen/FashionSense/wiki/Shirt-Model-Properties
 [sleevesmodel]: https://github.com/Floogen/FashionSense/wiki/Sleeves-Model-Properties
 [pantsmodel]: https://github.com/Floogen/FashionSense/wiki/Pants-Model-Properties
+[shoesmodel]: https://github.com/Floogen/FashionSense/wiki/Shoes-Model-Properties
 
 [animations]: https://github.com/Floogen/FashionSense/wiki/Animation-Properties
 [color_masks]: https://github.com/Floogen/FashionSense/wiki/Color-Masks-Property
