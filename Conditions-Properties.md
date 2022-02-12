@@ -32,7 +32,10 @@ Name | Description | Expected Value | Example Value
 `IsSitting` | If the player is currently sitting | `boolean` | `false`
 `IsEating` | If the player is performing the eating animation | `boolean` | `false` 
 `IsDrinking` | If the player is performing the drinking animation | `boolean` | `false` 
-`IsFishing` | If the player is performing the fishing animation | `boolean` | `false` 
+`IsCasting` | If the player is casting a line out while fishing | `boolean` | `false`
+`IsFishing` | If the player is performing the waiting fishing animation | `boolean` | `false`
+`IsNibbling` | If the player is fishing and there is a fish nibbling on the line | `boolean` | `false`
+`IsReeling` | If the player is currently reeling in a fish | `boolean` | `false`
 `IsUsingHeavyTool` | If the player is currently using the hoe / pickaxe / axe | `boolean` | `false` 
 `IsUsingMilkPail` | If the player is currently using the milk pail | `boolean` | `false` 
 `IsUsingShears` | If the player is currently using the shears | `boolean` | `false` 
