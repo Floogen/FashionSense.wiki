@@ -8,7 +8,7 @@ Property | Required | Description | Default
 `HideWhileWearingBathingSuit ` | `false` | If `true` and the player is wearing a bathing suit, hides the accessories sprite | `false`
 `HideWaterLine` | `false` | If `true` and the player is swimming, hides water line sprite that appears while swimming | `false`
 `HideSleeves` | `false` | If `true`, hides the player's sleeves / arms | `false`
-`DrawBeforeHair` | `false` | Draws the accessory behind the player's hair. | `false`
+`DrawBeforeHair` | `false` | Draws the accessory behind the player's hair | `false`
 `DrawAfterPlayer` <sup>[1](#drawAfterPlayer)</sup> | `false` | Draws the accessory after the player's body | `false`
 `DrawAfterSleeves` | `false` | Performs the draw after the player's sleeves are drawn.<br/>Note that this will automatically set `DrawAfterPlayer` to `true`. | `false`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
