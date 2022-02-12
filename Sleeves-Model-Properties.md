@@ -7,8 +7,8 @@ Property | Required | Description | Default
 `HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the sleeves sprite | `true`
 `HideWhileWearingBathingSuit ` | `false` | If `true` and the player is wearing a bathing suit, hides the sleeves sprite | `true`
 `HideWaterLine` | `false` | If `true` and the player is swimming, hides water line sprite that appears while swimming | `false`
-`DrawBeforeShirt` | `false` | Draws the sleeves before the player's shirt. | `false`
-`DrawBeforeHair` | `false` | Draws the sleeves before the player's hair. | `false`
+`DrawBeforeShirt` | `false` | Draws the sleeves behind the player's shirt. | `false`
+`DrawBeforeHair` | `false` | Draws the sleeves behind the player's hair. | `false`
 `UseShirtColors` | `false` | Use the FS shirt's `SleeveColors` property to recolor the sleeves, based on the first three colors within sleeves's `ColorMasks`.<br/>Overrides the player's sleeve color choice. | `false`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
 `DisableGrayscale` | `false` | Disables the player's sleeves color choice and uses the sprite's native color instead | `false`
