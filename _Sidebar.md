@@ -47,7 +47,7 @@
   * [Skin Tone Masks][skin_tone_masks]
 <br/><br/>
 * Resources
-  * [Using the API][api]
+  * [Fashion Sense API][api]
   * [Content Patcher Tokens][tokens]
   * [Hand Mirror Tool][hand_mirror]
   * [Examples & Gallery][examples]
