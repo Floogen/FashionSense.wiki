@@ -38,6 +38,12 @@ This property causes the current frame to end when the farmer's sprite updates (
 **Additional Note:** If the farmer's sprite doesn't update (such as when riding a horse), the frame will play indefinitely until the farmer's sprite updates again (such as when dismounting).
 
 &nbsp;
+## AppearanceSyncing Property
+This property allows for syncing your Fashion Sense appearance with a different appearance (such as syncing shoes to pants), causing both to animate at the same time.
+
+For more details, see the [Appearance Syncing page](https://github.com/Floogen/FashionSense/wiki/Appearance-Syncing).
+
+&nbsp;
 ## Example Hairstyle Animation
 ```json
 {
