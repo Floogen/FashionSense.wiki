@@ -24,4 +24,4 @@ if (response.Key is true)
 ## Usage notes
 The setters in the API all return a `KeyValuePair<bool, string>`, the key being the status of the call (e.g. if it was successful) and the value representing any error or result messages.
 
-If setting a Fashion Sense appearance that belongs to a missing pack (e.g. not installed), you will get a response from the API that the call failed due to a invalid appearance id.
+If setting a Fashion Sense appearance that belongs to a missing pack (e.g. not installed), you will get a response from the API that the call failed due to an invalid appearance id.
