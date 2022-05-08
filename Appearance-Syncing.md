@@ -1,5 +1,5 @@
 # What is Appearance Syncing?
-Appearance syncing allows mod authors to associate the animation updating of Fashion Sense appearances to another appearance (such as pants). This makes it easier to sync the movement between two appearances without having to worry about the `Duration` or `EndWhenFarmerFrameUpdates` animation properties.
+`AppearanceSyncing` allows mod authors to associate the animation updating of Fashion Sense appearances to another appearance (such as pants). This makes it easier to sync the movement between two appearances without having to worry about the `Duration` or `EndWhenFarmerFrameUpdates` animation properties.
 
 For example, you could sync the appearance of your Fashion Sense shoes with the pants of the player, causing the shoes to animate (e.g. iterate their animation frame) when the player's pants animate.
 
