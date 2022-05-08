@@ -3,6 +3,9 @@
 
 For example, you could sync the appearance of your Fashion Sense shoes with the pants of the player, causing the shoes to animate (e.g. iterate their animation frame) when the player's pants animate.
 
+
+**Note:** When a Fashion Sense appearance's animation updates (the frame iterates), [conditions](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties) will still be evaluated. If the newly iterated frame is not value, then Fashion Sense will keep iterating until a valid frame is found.
+
 ## TargetAppearanceType
 The `TargetAppearanceType` property determines the target that your appearance will sync to.
 
