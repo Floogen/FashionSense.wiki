@@ -6,7 +6,7 @@ The API allows mod authors to set (override) the player's current appearance wit
 ## Connecting to the API
 To utilize Fashion Sense's API, you'll need to create a SMAPI mod. From there, you'll need to copy [Fashion Sense API's interface](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Framework/Interfaces/API/Api.cs) to your project.
 
-You can more detailed instructions on [Stardew Valley's wiki](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Integrations#Using_an_API).
+You can find more detailed instructions on [Stardew Valley's wiki](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Integrations#Using_an_API).
 
 ## Using the API
 Once you've connected to the API, you can simply call any of the methods found in the interface.
