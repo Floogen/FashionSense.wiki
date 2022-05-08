@@ -40,12 +40,14 @@
 <br/><br/>
 * Properties
   * [Animation][animations]
+  * [Appearance Syncing][appearance_syncing]
   * [Color Masks][color_masks]
-  * [Skin Tone Masks][skin_tone_masks]
   * [Conditions][conditions]
   * [Lights][lights]
+  * [Skin Tone Masks][skin_tone_masks]
 <br/><br/>
 * Resources
+  * [Using the API][api]
   * [Content Patcher Tokens][tokens]
   * [Hand Mirror Tool][hand_mirror]
   * [Examples & Gallery][examples]
@@ -101,6 +103,7 @@
 [shoesmodel]: https://github.com/Floogen/FashionSense/wiki/Shoes-Model-Properties
 
 [animations]: https://github.com/Floogen/FashionSense/wiki/Animation-Properties
+[appearance_syncing]: https://github.com/Floogen/FashionSense/wiki/Appearance-Syncing
 [color_masks]: https://github.com/Floogen/FashionSense/wiki/Color-Masks-Property
 [skin_tone_masks]: https://github.com/Floogen/FashionSense/wiki/Skin-Tone-Masks-Property
 [conditions]: https://github.com/Floogen/FashionSense/wiki/Conditions-Properties
@@ -109,6 +112,7 @@
 [smapi_reload]: https://github.com/Floogen/FashionSense/wiki/SMAPI-Commands#reloading
 [smapi_debug]: https://github.com/Floogen/FashionSense/wiki/SMAPI-Commands#debugging
 
+[api]: https://github.com/Floogen/FashionSense/wiki/Fashion-Sense-API
 [tokens]: https://github.com/Floogen/FashionSense/wiki/Content-Patcher-Tokens
 [hand_mirror]: https://github.com/Floogen/FashionSense/wiki/Hand-Mirror-Tool
 [examples]: https://github.com/Floogen/FashionSense/wiki/Examples-&-Gallery
