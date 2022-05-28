@@ -4,6 +4,7 @@ Property | Required | Description | Default
 `HeadPosition` | `true` | Where the player's head would be in relation to the hats in `hat.png` | `N/A`
 `HatSize` | `true` | Specifies how width and long the hats sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the hats sprite if `true`, which is useful for `LeftHat` / `RightHat` | `false`
+`Scale` | `false` | Determines how the hat's size is scaled when drawn | `4.0`
 `UseBaldHead` | `false` | If `true`, the farmer's sprite will be replaced with the game's bald variation | `false`
 `HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the hat sprite | `false`
 `HideWhileWearingBathingSuit ` | `false` | If `true` and the player is wearing a bathing suit, hides the hat sprite | `false`
