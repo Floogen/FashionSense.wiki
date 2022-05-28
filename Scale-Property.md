@@ -1,5 +1,5 @@
 # What is Scale?
-`Scale` allows mod authors to change how a Fashion Sense appearance is drawn.
+`Scale` allows mod authors to change the size of a Fashion Sense appearance when drawn by the framework.
 
 For example, using a `Scale` of 2 with a sprite that is 16x16 will result in Fashion Sense scaling it up to 32x32. Using a `Scale` of 1 will result in the same sprite being drawn as its original 16x16 size.
 
