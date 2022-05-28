@@ -4,6 +4,7 @@ Property | Required | Description | Default
 `BodyPosition` | `true` | Where the player's body would be in relation to the pants in `pants.png` | `N/A`
 `PantsSize` | `true` | Specifies how width and long the pants sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the pants sprite if `true`, which is useful for `LeftPants` / `RightPants` | `false`
+`Scale` | `false` | Determines how the pants' size is scaled when drawn | `4.0`
 `HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the pants sprite | `true`
 `HideWhileWearingBathingSuit ` | `false` | If `true` and the player is wearing a bathing suit, hides the pants sprite | `true`
 `HideWaterLine` | `false` | If `true` and the player is swimming, hides water line sprite that appears while swimming | `false`
