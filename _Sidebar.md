@@ -44,6 +44,7 @@
   * [Color Masks][color_masks]
   * [Conditions][conditions]
   * [Lights][lights]
+  * [Scale][scale]
   * [Skin Tone Masks][skin_tone_masks]
 <br/><br/>
 * Resources
@@ -108,6 +109,7 @@
 [skin_tone_masks]: https://github.com/Floogen/FashionSense/wiki/Skin-Tone-Masks-Property
 [conditions]: https://github.com/Floogen/FashionSense/wiki/Conditions-Properties
 [lights]: https://github.com/Floogen/FashionSense/wiki/Light-Properties
+[scale]: https://github.com/Floogen/FashionSense/wiki/Scale-Property
 
 [smapi_reload]: https://github.com/Floogen/FashionSense/wiki/SMAPI-Commands#reloading
 [smapi_debug]: https://github.com/Floogen/FashionSense/wiki/SMAPI-Commands#debugging
