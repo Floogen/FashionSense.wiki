@@ -4,6 +4,7 @@ Property | Required | Description | Default
 `BodyPosition` | `true` | Where the player's body would be in relation to the shirts in `shirt.png` | `N/A`
 `ShirtSize` | `true` | Specifies how width and long the shirts sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the shirts sprite if `true`, which is useful for `LeftShirt` / `RightShirt` | `false`
+`Scale` | `false` | Determines how the shirt's size is scaled when drawn | `4.0`
 `HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the shirt sprite | `true`
 `HideWhileWearingBathingSuit ` | `false` | If `true` and the player is wearing a bathing suit, hides the shirt sprite | `true`
 `HideWaterLine` | `false` | If `true` and the player is swimming, hides water line sprite that appears while swimming | `false`
