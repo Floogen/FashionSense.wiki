@@ -4,6 +4,7 @@ Property | Required | Description | Default
 `BodyPosition` | `true` | Where the player's body would be in relation to the shoes in `shoes.png` | `N/A`
 `ShoesSize` | `true` | Specifies how width and long the shoes sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the shoes sprite if `true`, which is useful for `LeftShoes` / `RightShoes` | `false`
+`Scale` | `false` | Determines how the shoes' size is scaled when drawn | `4.0`
 `HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the shoes sprite | `true`
 `HideWhileWearingBathingSuit ` | `false` | If `true` and the player is wearing a bathing suit, hides the shoes sprite | `true`
 `HideWaterLine` | `false` | If `true` and the player is swimming, hides water line sprite that appears while swimming | `false`
