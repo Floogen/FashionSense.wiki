@@ -36,11 +36,14 @@ Name | Description | Expected Value | Example Value
 `IsFishing` | If the player is performing the waiting fishing animation | `boolean` | `false`
 `IsNibbling` | If the player is fishing and there is a fish nibbling on the line | `boolean` | `false`
 `IsReeling` | If the player is currently reeling in a fish | `boolean` | `false`
+`IsPullingFishOutOfWater` | If the player is currently pulling a fish out of water (after the minigame) | `boolean` | `false`
+`ToolChargeLevel` | If the player is currently "charging" the upgraded tool (the hoe / watering can / axe) | `boolean` | `false` 
 `IsUsingHeavyTool` | If the player is currently using the hoe / pickaxe / axe | `boolean` | `false` 
 `IsUsingMilkPail` | If the player is currently using the milk pail | `boolean` | `false` 
 `IsUsingShears` | If the player is currently using the shears | `boolean` | `false` 
 `IsUsingPan` | If the player is currently using the pan | `boolean` | `false` 
 `IsUsingScythe` | If the player is currently using the scythe | `boolean` | `false` 
+`IsWatering` | If the player is currently using the watering can | `boolean` | `false` 
 `IsUsingMeleeWeapon` | If the player is currently using a melee weapon | `boolean` | `false` 
 `IsUsingSlingshot` | If the player is currently using a slingshot | `boolean` | `false` 
 `IsHarvesting` | If the player is performing the harvesting animation (plucking crop from the ground) | `boolean` | `false` 
@@ -50,7 +53,9 @@ Name | Description | Expected Value | Example Value
 `StaminaLevel` | The player's current stamina | `int` | `100` 
 `IsCarrying` | If the player is currently holding an item above their head | `boolean` | `false` 
 `IsSwimming` | If the player is currently swimming | `boolean` | `false` 
-`IsInBathingSuit ` | If the player is currently wearing their bathing suit | `boolean` | `false` 
+`IsInBathingSuit` | If the player is currently wearing their bathing suit | `boolean` | `false` 
+`IsSick` | If the player is currently playing the "sick" animation | `boolean` | `false` 
+`IsPassingOut` | If the player is currently passing out | `boolean` | `false` 
 
 &nbsp;
 # Comparison Operators
