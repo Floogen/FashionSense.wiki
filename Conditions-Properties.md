@@ -37,7 +37,7 @@ Name | Description | Expected Value | Example Value
 `IsNibbling` | If the player is fishing and there is a fish nibbling on the line | `boolean` | `false`
 `IsReeling` | If the player is currently reeling in a fish | `boolean` | `false`
 `IsPullingFishOutOfWater` | If the player is currently pulling a fish out of water (after the minigame) | `boolean` | `false`
-`ToolChargeLevel` | If the player is currently "charging" the upgraded tool (the hoe / watering can / axe) | `boolean` | `false` 
+`ToolChargeLevel` | The current tool charge level, when the player is "charging" the upgraded tool (the hoe / watering can / axe) | `boolean` | `false` 
 `IsUsingHeavyTool` | If the player is currently using the hoe / pickaxe / axe | `boolean` | `false` 
 `IsUsingMilkPail` | If the player is currently using the milk pail | `boolean` | `false` 
 `IsUsingShears` | If the player is currently using the shears | `boolean` | `false` 
