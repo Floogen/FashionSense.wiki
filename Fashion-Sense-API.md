@@ -13,7 +13,7 @@ Once you've connected to the API, you can simply call any of the methods found i
 
 For example, setting the player's hat to the Animated Pumpkin Head hat found in example pack can be done like so:
 ```csharp
-var api = Helper.ModRegistry.GetApi<IApi>(this.ModManifest.UniqueID);
+var api = Helper.ModRegistry.GetApi<IApi>("PeacefulEnd.FashionSense");
 var response = api.SetHatAppearance("ExampleAuthor.ExampleFashionSensePack", "Animated Pumpkin Head", this.ModManifest);
 if (response.Key is true)
 {
