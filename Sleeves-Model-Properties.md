@@ -4,6 +4,7 @@ Property | Required | Description | Default
 `BodyPosition` | `true` | Where the player's body would be in relation to the sleeves in `sleeves.png` | `N/A`
 `SleevesSize` | `true` | Specifies how width and long the sleeves sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the sleeves sprite if `true`, which is useful for `LeftSleeves` / `RightSleeves` | `false`
+`DisableNativeOffset` | `false` | If `true`, disables the framework's native offsets.<br/>This is useful when using modified vanilla tilesheets, as they are already properly offset for each frame. | `false`
 `Scale` | `false` | Determines how the sleeve's size is scaled when drawn | `4.0`
 `HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the sleeves sprite | `true`
 `HideWhileWearingBathingSuit ` | `false` | If `true` and the player is wearing a bathing suit, hides the sleeves sprite | `true`
