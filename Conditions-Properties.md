@@ -8,6 +8,7 @@ If a frame's condition(s) fails to pass, then the frame will be skipped.
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Name` | `true` | The logical condition to check against<br/>[See the section below for more details.](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties#conditions-list) | `N/A`
+`GroupName` | `true` | The conditional group to check against<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Condition-Groups) | `N/A`
 `Value` | `true` | The value to check against, based on `Name`.<br/>This can utilize the [random function](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties/#random-function). | `N/A`
 `Operator` | `false` | Accepts a [comparison operator](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties/#comparison-operators), which allows for comparisons against the `Value` property. | `N/A`
 `Independent` | `false` | If `false`, this condition will require all other conditions to be `true`.<br/><br/>If `true`, this condition will return `true` so long as it evaluates as `true`, regardless of the other conditions | `false`
@@ -46,6 +47,7 @@ Name | Description | Expected Value | Example Value
 `IsWatering` | If the player is currently using the watering can | `boolean` | `false` 
 `IsUsingMeleeWeapon` | If the player is currently using a melee weapon | `boolean` | `false` 
 `IsUsingSlingshot` | If the player is currently using a slingshot | `boolean` | `false` 
+`IsUsingDagger ` | If the player is currently using a dagger | `boolean` | `false`
 `IsHarvesting` | If the player is performing the harvesting animation (plucking crop from the ground) | `boolean` | `false` 
 `IsInMines` | If the current location is within the mines | `boolean` | `false` 
 `IsOutdoors` | If the current location is outdoors | `boolean` | `false` 
@@ -55,7 +57,8 @@ Name | Description | Expected Value | Example Value
 `IsSwimming` | If the player is currently swimming | `boolean` | `false` 
 `IsInBathingSuit` | If the player is currently wearing their bathing suit | `boolean` | `false` 
 `IsSick` | If the player is currently playing the "sick" animation | `boolean` | `false` 
-`IsPassingOut` | If the player is currently passing out | `boolean` | `false` 
+`IsPassingOut` | If the player is currently passing out | `boolean` | `false`
+`CurrentFarmerFrame` | The current [FarmerSprite.CurrentFrame](https://stardewvalleywiki.com/Modding:Farmer_sprite) of the player | `int` | `false`
 
 &nbsp;
 # Comparison Operators
