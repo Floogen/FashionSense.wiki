@@ -43,6 +43,7 @@
   * [Appearance Syncing][appearance_syncing]
   * [Color Masks][color_masks]
   * [Conditions][conditions]
+  * [Condition Groups][conditional_groups]
   * [Lights][lights]
   * [Scale][scale]
   * [Skin Tone Masks][skin_tone_masks]
@@ -51,6 +52,7 @@
   * [Fashion Sense API][api]
   * [Content Patcher Tokens][tokens]
   * [Hand Mirror Tool][hand_mirror]
+  * [Sleeves Template][template_sleeves]
   * [Examples & Gallery][examples]
 <br/><br/>
 * SMAPI
@@ -108,6 +110,7 @@
 [color_masks]: https://github.com/Floogen/FashionSense/wiki/Color-Masks-Property
 [skin_tone_masks]: https://github.com/Floogen/FashionSense/wiki/Skin-Tone-Masks-Property
 [conditions]: https://github.com/Floogen/FashionSense/wiki/Conditions-Properties
+[conditional_groups]: https://github.com/Floogen/FashionSense/wiki/Condition-Groups
 [lights]: https://github.com/Floogen/FashionSense/wiki/Light-Properties
 [scale]: https://github.com/Floogen/FashionSense/wiki/Scale-Property
 
@@ -118,3 +121,4 @@
 [tokens]: https://github.com/Floogen/FashionSense/wiki/Content-Patcher-Tokens
 [hand_mirror]: https://github.com/Floogen/FashionSense/wiki/Hand-Mirror-Tool
 [examples]: https://github.com/Floogen/FashionSense/wiki/Examples-&-Gallery
+[template_sleeves]: https://github.com/Floogen/FashionSense/wiki/Sleeves-Template
