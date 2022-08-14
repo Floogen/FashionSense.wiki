@@ -59,6 +59,7 @@ Name | Description | Expected Value | Example Value
 `IsSick` | If the player is currently playing the "sick" animation | `boolean` | `false` 
 `IsPassingOut` | If the player is currently passing out | `boolean` | `false`
 `CurrentFarmerFrame` | The current [FarmerSprite.CurrentFrame](https://stardewvalleywiki.com/Modding:Farmer_sprite) of the player | `int` | `false`
+`RandomChance` | The percentage value to be checked against the framework| `float` | `0.0`
 
 &nbsp;
 # Comparison Operators
