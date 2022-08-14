@@ -4,7 +4,7 @@ Property | Required | Description | Default
 `Light` | `false` | If given, allows the appearance to give off a custom light.<br/> See [See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Light-Properties) | `false`
 `EndWhenFarmerFrameUpdates` | `false` | When `true` this animation will ignore the `Duration` property and immediately stop (and go to the next frame) when the player's farmer sprite updates.<br/><br/>The farmer's sprite updates when performing animations such as walking (each frame change will trigger this property).<br/>[See the section below for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties#endwhenfarmerframeupdates-property) | `false`
 `OverrideStartingIndex` | `false` | When `true` the animation will start from this point onward.<br/> It will continue to do this until its `Conditions` are `false` or the player changes direction / movement state | `false`
-`Duration` | `false` | Determines how long this section plays in milliseconds | `1000`
+`Duration` | `false` | Determines how long this section plays in milliseconds.<br/>This can utilize the [random function](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties/#random-function). | `1000`
 `Conditions` | `false` | If given, this section will only play if the required conditions evaluate `true`.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties) | `null`
 
 1. <a name="frame"> The sprite displayed is based off the following formula: `StartingPosition` + `SpriteSize` * `Frame`.
