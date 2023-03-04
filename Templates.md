@@ -1,6 +1,6 @@
-To simplify the creation of appearances, Fashion Sense's example pack comes with several template files. With these templates, no modifications to the `.json` are necessary (besides changing the `Name` property).
+To simplify the creation of appearances, Fashion Sense's example pack comes with several template files. With these templates, no major modifications to the `.json` file are necessary (besides changing the `Name` property).
 
-To use these templates, simply replace the `Name` property and modify the respective `.png` as you see fit.
+To use these templates, simply replace the `Name` property and modify the respective `.png` file as you see fit.
 
 **Note:** These templates are very basic and use vanilla sizes (such as 16x32 for hairstyles). To fully utilize Fashion Sense, see the respective model properties for each appearance type.
 
