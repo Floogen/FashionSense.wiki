@@ -52,7 +52,7 @@
   * [Fashion Sense API][api]
   * [Content Patcher Tokens][tokens]
   * [Hand Mirror Tool][hand_mirror]
-  * [Sleeves Template][template_sleeves]
+  * [Templates][templates]
   * [Examples & Gallery][examples]
 <br/><br/>
 * SMAPI
@@ -121,4 +121,4 @@
 [tokens]: https://github.com/Floogen/FashionSense/wiki/Content-Patcher-Tokens
 [hand_mirror]: https://github.com/Floogen/FashionSense/wiki/Hand-Mirror-Tool
 [examples]: https://github.com/Floogen/FashionSense/wiki/Examples-&-Gallery
-[template_sleeves]: https://github.com/Floogen/FashionSense/wiki/Sleeves-Template
+[templates]: https://github.com/Floogen/FashionSense/wiki/Templates
