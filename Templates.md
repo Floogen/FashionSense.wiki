@@ -2,7 +2,7 @@ To simplify the creation of appearances, Fashion Sense's example pack comes with
 
 To use these templates, simply replace the `Name` property and modify the respective `.png` file as you see fit.
 
-**Note:** These templates are very basic and use vanilla sizes (such as 16x32 for hairstyles). To fully utilize Fashion Sense, see the respective model properties for each appearance type.
+**Note:** These templates are very basic and use vanilla sizes (such as 16x32 for hairstyles). To fully utilize Fashion Sense (such as to use bigger sprite or animations), see the respective model properties for each appearance type.
 
 # Available Templates
 ## Accessory
