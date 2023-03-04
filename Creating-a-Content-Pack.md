@@ -31,6 +31,9 @@ See [Creating a Pants Content Pack](https://github.com/Floogen/FashionSense/wiki
 ### Shoes
 See [Creating a Shoes Content Pack](https://github.com/Floogen/FashionSense/wiki/Creating-a-Shoes-Content-Pack).
 
+## Templates
+Fashion Sense has several template files available for ease of use, which can be found on [this page](https://github.com/Floogen/FashionSense/wiki/Templates).
+
 ## Default Draw Order
 The default draw order is the following:
 
