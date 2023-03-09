@@ -1,5 +1,5 @@
 # What is IsLocked?
-`IsLocked` allows mod authors to hide an appearance from the Hand Mirror tool when its value is set to `true`.
+`IsLocked` is a property available to all appearances which, when enabled, hides the respective model from the Hand Mirror tool.
 
 This property can easily be changed by using [Content Patcher](https://github.com/Pathoschild/StardewMods/blob/develop/ContentPatcher/docs/author-guide.md#what-is-content-patcher) to modify `Data/PeacefulEnd/FashionSense/AppearanceData`.
 
