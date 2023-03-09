@@ -40,11 +40,9 @@ The default draw order is the following:
 * Pants
 * Shoes
 * Shirts
-* Accessory #1
-* Accessory #2
-* Accessory #3
 * Hair
 * Sleeves
+* Accessories
 * Hat
 
 **Note:** Each appearance draws over the previous item in the above list. For example, shirts draw over pants, hats over sleeves and so on.
