@@ -9,7 +9,7 @@ Property | Required | Description | Default
 `HideWhileWearingBathingSuit ` | `false` | If `true` and the player is wearing a bathing suit, hides the accessories sprite | `false`
 `HideWaterLine` | `false` | If `true` and the player is swimming, hides water line sprite that appears while swimming | `false`
 `HideSleeves` | `false` | If `true`, hides the player's sleeves / arms | `false`
-`DrawBeforeHair` | `false` | Draws the accessory behind the player's hair | `false`
+`DrawBeforeHair` <sup>[2](#drawBeforeHair)</sup> | `false` | Draws the accessory behind the player's hair | `false`
 `DrawAfterPlayer` <sup>[1](#drawAfterPlayer)</sup> | `false` | Draws the accessory after the player's body | `false`
 `DrawAfterSleeves` | `false` | Performs the draw after the player's sleeves are drawn.<br/>Note that this will automatically set `DrawAfterPlayer` to `true`. | `false`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
@@ -24,7 +24,8 @@ Property | Required | Description | Default
 `MovementAnimation` | `false` | Animation to play while the player is moving.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
 
 
-1. <a name="drawAfterPlayer"> Starting in v2.6.2 and in order to better represent its functionality, `DrawBeforePlayer` was renamed to `DrawAfterPlayer`.
+1. <a name="drawAfterPlayer"> Starting in v2.6.2, in order to better represent its functionality, `DrawBeforePlayer` was renamed to `DrawAfterPlayer`.
+2. <a name="drawBeforeHair"> Starting in v5.0.0, and in order to better represent its functionality, `DrawBeforeHair` was renamed to `DrawBehindHead`.
 
 &nbsp;
 ## All Four Accessory Models Example
