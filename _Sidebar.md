@@ -44,6 +44,7 @@
   * [Color Masks][color_masks]
   * [Conditions][conditions]
   * [Condition Groups][conditional_groups]
+  * [Locking Appearances][is_locked]
   * [Lights][lights]
   * [Scale][scale]
   * [Skin Tone Masks][skin_tone_masks]
@@ -113,6 +114,7 @@
 [conditional_groups]: https://github.com/Floogen/FashionSense/wiki/Condition-Groups
 [lights]: https://github.com/Floogen/FashionSense/wiki/Light-Properties
 [scale]: https://github.com/Floogen/FashionSense/wiki/Scale-Property
+[is_locked]: https://github.com/Floogen/FashionSense/wiki/IsLocked-Property
 
 [smapi_reload]: https://github.com/Floogen/FashionSense/wiki/SMAPI-Commands#reloading
 [smapi_debug]: https://github.com/Floogen/FashionSense/wiki/SMAPI-Commands#debugging
