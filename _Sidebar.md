@@ -28,7 +28,6 @@
     * [Structure][structure_shoes]
     * [Basic Example][basic_example_shoes]
     * [Animated Example][animated_example_shoes]
-* [Content Patcher Integration][content_patcher]
 <br/><br/>
 * Models
   * [Accessory][accessorymodel]
@@ -53,6 +52,7 @@
 * Resources
   * [Fashion Sense API][api]
   * [Content Patcher Tokens][tokens]
+  * [Content Patcher Integration][content_patcher]
   * [Hand Mirror Tool][hand_mirror]
   * [Templates][templates]
   * [Examples & Gallery][examples]
