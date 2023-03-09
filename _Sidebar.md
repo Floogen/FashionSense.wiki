@@ -63,7 +63,7 @@
 
 
 [content_pack]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Content-Pack
-[content_patcher]: https://github.com/Floogen/AlternativeTextures/wiki/Content-Patcher-Integration
+[content_patcher]: https://github.com/Floogen/FashionSense/wiki/Content-Patcher-Integration
 
 [content_pack_accessory]: https://github.com/Floogen/FashionSense/wiki/Creating-an-Accessory-Content-Pack
 [structure_accessory]: https://github.com/Floogen/FashionSense/wiki/Creating-an-Accessory-Content-Pack#structure
