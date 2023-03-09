@@ -25,7 +25,7 @@ Property | Required | Description | Default
 
 
 1. <a name="drawAfterPlayer"> Starting in v2.6.2, in order to better represent its functionality, `DrawBeforePlayer` was renamed to `DrawAfterPlayer`.
-2. <a name="drawBeforeHair"> Starting in v5.0.0, and in order to better represent its functionality, `DrawBeforeHair` was renamed to `DrawBehindHead`.
+2. <a name="drawBeforeHair"> Starting in v5.0.0, in order to better represent its functionality, `DrawBeforeHair` was renamed to `DrawBehindHead`.
 
 &nbsp;
 ## All Four Accessory Models Example
