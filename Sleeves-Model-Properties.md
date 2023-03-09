@@ -10,7 +10,7 @@ Property | Required | Description | Default
 `HideWhileWearingBathingSuit ` | `false` | If `true` and the player is wearing a bathing suit, hides the sleeves sprite | `true`
 `HideWaterLine` | `false` | If `true` and the player is swimming, hides water line sprite that appears while swimming | `false`
 `DrawBeforeShirt` | `false` | Draws the sleeves behind the player's shirt. | `false`
-`DrawBeforeHair` | `false` | Draws the sleeves behind the player's hair. | `false`
+`DrawBeforeHair` <sup>[1](#drawBeforeHair)</sup> | `false` | Draws the sleeves behind the player's hair. | `false`
 `UseShirtColors` | `false` | Use the FS shirt's `SleeveColors` property to recolor the sleeves, based on the first three colors within sleeves's `ColorMasks`.<br/>Overrides the player's sleeve color choice. | `false`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
 `DisableGrayscale` | `false` | Disables the player's sleeves color choice and uses the sprite's native color instead | `false`
@@ -22,6 +22,8 @@ Property | Required | Description | Default
 `UniformAnimation` | `false` | Animation to always play, regardless of player movement.<br/>This is ignored if `IdleAnimation` or `MovementAnimation` are given.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
 `IdleAnimation` | `false` | Animation to play while the player is standing still.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
 `MovementAnimation` | `false` | Animation to play while the player is moving.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
+
+1. <a name="drawBeforeHair"> Starting in v5.0.0, in order to better represent its functionality, `DrawBeforeHair` was renamed to `DrawBehindHead`.
 
 &nbsp;
 ## All Four Sleeves Models Example
