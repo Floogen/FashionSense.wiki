@@ -123,6 +123,7 @@ An overview of the required properties for `hair.json`:
 Property |  | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Name` | **Required** | Name of the hairstyle, which **can** contain spaces. | `N/A`
+`Format` | **Recommended** | The format version to use, which should be set to Fashion Sense's [current version](https://github.com/Floogen/FashionSense/blob/378951c65020144ba733da597882e17749085674/FashionSense/FashionSense.csproj#L3). | `"1.0.0"`
 `BackHair` | **Optional** <sup>[1](#hairmodel)</sup> | Specifies how the hairstyle will look while the player is facing backwards.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Hair-Model-Properties) | `null`
 `RightHair` | **Optional** <sup>[1](#hairmodel)</sup> | Specifies how the hairstyle will look while the player is facing right.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Hair-Model-Properties) | `null`
 `FrontHair` | **Optional** <sup>[1](#hairmodel)</sup> | Specifies how the hairstyle will look while the player is facing forward.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Hair-Model-Properties) | `null`
