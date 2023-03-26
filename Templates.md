@@ -44,6 +44,6 @@ A big thank you to [Violetlizabet](https://www.nexusmods.com/stardewvalley/users
 A big thank you to [Violetlizabet](https://www.nexusmods.com/stardewvalley/users/120958053?tab=user+files) for contributing the pants template!
 
 ## Shoes
-[ShoesTemplate](https://github.com/Floogen/FashionSense/tree/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Shoes/ShoesTemplate)
+[Shoes Template](https://github.com/Floogen/FashionSense/tree/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Shoes/ShoesTemplate)
 
 **Note:** This template is intended for 16x32 shoe sprites. For larger sprites, the template will need further modifications.
