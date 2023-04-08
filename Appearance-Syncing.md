@@ -13,8 +13,6 @@ The `TargetAppearanceType` property determines the target that your appearance w
 * Hat
 * Hair
 * Accessory
-* AccessorySecondary
-* AccessoryTertiary
 * Shirt
 * Sleeves
 * Pants
