@@ -5,6 +5,7 @@ Property | Required | Description | Default
 `HairSize` | `true` | Specifies how width and long the hairstyle sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the hairstyle sprite if `true`, which is useful for `LeftHair` / `RightHair` | `false`
 `Scale` | `false` | Determines how the hairstyle's size is scaled when drawn | `4.0`
+`DrawOrderOverride ` | `false` | Overrides the default draw order for this appearance. <br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/DrawOrderOverride-Property) | `false`
 `UseBaldHead` | `false` | If `true`, the farmer's sprite will be replaced with the game's bald variation | `false`
 `HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the hair sprite | `false`
 `HideWhileWearingBathingSuit ` | `false` | If `true` and the player is wearing a bathing suit, hides the hair sprite | `false`
