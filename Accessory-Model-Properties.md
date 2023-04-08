@@ -9,7 +9,7 @@ Property | Required | Description | Default
 `HideWhileWearingBathingSuit ` | `false` | If `true` and the player is wearing a bathing suit, hides the accessories sprite | `false`
 `HideWaterLine` | `false` | If `true` and the player is swimming, hides water line sprite that appears while swimming | `false`
 `HideSleeves` | `false` | If `true`, hides the player's sleeves / arms | `false`
-`DrawOrderOverride ` | `false` | Overrides the default draw order. <br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/DrawOrderOverride-Property) | `false`
+`DrawOrderOverride ` | `false` | Overrides the default draw order for this appearance. <br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/DrawOrderOverride-Property) | `false`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
 `DisableGrayscale` | `false` | Disables the player's accessory color choice and uses the sprite's native color instead | `false`
 `DisableSkinGrayscale` | `false` | If `true`, prevents the accessory's `SkinToneMasks` from being affected by the player's color choice | `false`
