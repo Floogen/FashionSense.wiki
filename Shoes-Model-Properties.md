@@ -5,11 +5,11 @@ Property | Required | Description | Default
 `ShoesSize` | `true` | Specifies how width and long the shoes sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the shoes sprite if `true`, which is useful for `LeftShoes` / `RightShoes` | `false`
 `Scale` | `false` | Determines how the shoes' size is scaled when drawn | `4.0`
+`DrawOrderOverride` | `false` | Overrides the default draw order for this appearance. <br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/DrawOrderOverride-Property) | `false`
 `HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the shoes sprite | `true`
 `HideWhileWearingBathingSuit ` | `false` | If `true` and the player is wearing a bathing suit, hides the shoes sprite | `true`
 `HideWaterLine` | `false` | If `true` and the player is swimming, hides water line sprite that appears while swimming | `false`
 `HideSleeves` | `false` | If `true`, hides the player's sleeves / arms | `false`
-`DrawBeforePants` | `false` | Draws the shoes behind the pants. | `false`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
 `DisableGrayscale` | `false` | Disables the player's shoes color choice and uses the sprite's native color instead | `false`
 `DisableSkinGrayscale` | `false` | If `true`, prevents the shoes' `SkinToneMasks` from being affected by the player's color choice | `false`
@@ -29,7 +29,6 @@ Property | Required | Description | Default
 {
   "Name": "Sandals",
   "FrontShoes": {
-    "DrawBeforeShoes": true,
     "ColorMasks": [
       [ 195, 195, 208 ],
       [ 58, 58, 74 ]
@@ -74,7 +73,6 @@ Property | Required | Description | Default
     ]
   },
   "BackShoes": {
-    "DrawBeforeShoes": true,
     "ColorMasks": [
       [ 195, 195, 208 ],
       [ 58, 58, 74 ]
@@ -123,7 +121,6 @@ Property | Required | Description | Default
     ]
   },
   "RightShoes": {
-    "DrawBeforeShoes": true,
     "ColorMasks": [
       [ 195, 195, 208 ],
       [ 58, 58, 74 ]
@@ -173,7 +170,6 @@ Property | Required | Description | Default
   },
   "LeftShoes": {
     "Flipped": true,
-    "DrawBeforeShoes": true,
     "ColorMasks": [
       [ 195, 195, 208 ],
       [ 58, 58, 74 ]
