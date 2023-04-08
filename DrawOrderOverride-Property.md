@@ -9,6 +9,7 @@ Property | Description | Options
 `AppearanceType` | Determines the targeted appearance type to draw before or after. | `["Hair", "Accessory", "Hat", "Shirt", "Pants", "Sleeves", "Shoes", "Player"]`
 
 
+&nbsp;
 ## Example Usage
 Below is an example usage of `DrawOrderOverride`, which changes the `FrontAccessory` to draw before the player and the `BackAccessory` to draw before the hair.
 
