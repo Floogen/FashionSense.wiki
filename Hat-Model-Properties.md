@@ -5,6 +5,7 @@ Property | Required | Description | Default
 `HatSize` | `true` | Specifies how width and long the hats sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the hats sprite if `true`, which is useful for `LeftHat` / `RightHat` | `false`
 `Scale` | `false` | Determines how the hat's size is scaled when drawn | `4.0`
+`DrawOrderOverride` | `false` | Overrides the default draw order for this appearance. <br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/DrawOrderOverride-Property) | `false`
 `UseBaldHead` | `false` | If `true`, the farmer's sprite will be replaced with the game's bald variation | `false`
 `HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the hat sprite | `false`
 `HideWhileWearingBathingSuit ` | `false` | If `true` and the player is wearing a bathing suit, hides the hat sprite | `false`
