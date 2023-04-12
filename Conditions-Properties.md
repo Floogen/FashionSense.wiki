@@ -21,13 +21,14 @@ Name | Description | Expected Value | Example Value
 `MovementSpeedLogical` | The speed which the player is moving at. Affected by terrain, buffs and horse riding.<br/><br/>Unlike `MovementSpeed`, this condition can make use of the `Operator` logic. | `long` | `5`
 `MovementDuration` | Duration (milliseconds) that the player has been moving.<br/>The duration resets when the player stops moving.<br/><br/>**Note:** Is true if the given input is **greater than or equal to** the player's current movement duration. | `long` | `1000`
 `MovementDurationLogical` | Duration (milliseconds) that the player has been moving.<br/>The duration resets when the player stops moving.<br/><br/>Unlike `MovementDuration`, this condition can make use of the `Operator` logic. | `long` | `1000`
-`IsElapsedTimeMultipleOf ` | Duration (milliseconds) that has passed since this frame has been played.<br/><br/>The duration resets after the frame is played. | `long` | `1000`
+`IsElapsedTimeMultipleOf` | Duration (milliseconds) that has passed since this frame has been played.<br/><br/>The duration resets after the frame is played. | `long` | `1000`
 `DidPreviousFrameDisplay` | Whether or not the frame before this one played successfully (i.e. passed its conditions) | `bool` | `true`
 `RidingHorse` | If the player is currently riding a horse | `boolean` | `false` 
 `InventoryItemCount` | The current amount of items in the player's inventory | `int` | `12` 
 `IsInventoryFull` | If the player's inventory is currently full | `boolean` | `false` 
 `IsDarkOut` | If the current location is dark or raining or if the current mine location is dark | `boolean` | `false` 
 `IsRaining` | If the current location is raining | `boolean` | `false` 
+`IsSnowing` | If the current location is snowing | `boolean` | `false` 
 `IsWalking` | If the player is performing the walking animation | `boolean` | `false` 
 `IsRunning` | If the player is performing the running animation | `boolean` | `false`
 `IsSitting` | If the player is currently sitting | `boolean` | `false`
