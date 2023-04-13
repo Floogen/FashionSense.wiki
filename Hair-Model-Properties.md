@@ -8,7 +8,7 @@ Property | Required | Description | Default
 `DrawOrderOverride` | `false` | Overrides the default draw order for this appearance. <br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/DrawOrderOverride-Property) | `false`
 `UseBaldHead` | `false` | If `true`, the farmer's sprite will be replaced with the game's bald variation | `false`
 `HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the hair sprite | `false`
-`HideWhileWearingBathingSuit ` | `false` | If `true` and the player is wearing a bathing suit, hides the hair sprite | `false`
+`HideWhileWearingBathingSuit` | `false` | If `true` and the player is wearing a bathing suit, hides the hair sprite | `false`
 `HideWaterLine` | `false` | If `true` and the player is swimming, hides water line sprite that appears while swimming | `false`
 `HideSleeves` | `false` | If `true`, hides the player's sleeves / arms | `false`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
