@@ -8,7 +8,7 @@ Property | Required | Description | Default
 `Scale` | `false` | Determines how the sleeve's size is scaled when drawn | `4.0`
 `DrawOrderOverride` | `false` | Overrides the default draw order for this appearance. <br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/DrawOrderOverride-Property) | `false`
 `HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the sleeves sprite | `true`
-`HideWhileWearingBathingSuit ` | `false` | If `true` and the player is wearing a bathing suit, hides the sleeves sprite | `true`
+`HideWhileWearingBathingSuit` | `false` | If `true` and the player is wearing a bathing suit, hides the sleeves sprite | `true`
 `HideWaterLine` | `false` | If `true` and the player is swimming, hides water line sprite that appears while swimming | `false`
 `UseShirtColors` | `false` | Use the FS shirt's `SleeveColors` property to recolor the sleeves, based on the first three colors within sleeves's `ColorMasks`.<br/>Overrides the player's sleeve color choice. | `false`
 `RequireAnimationToFinish` | `false` | Prevents the movement animation from finishing early, even if the player has stopped moving  | `false`
