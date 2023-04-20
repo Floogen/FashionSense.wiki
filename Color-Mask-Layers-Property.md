@@ -118,4 +118,4 @@ Two layers are given, one for "Ring (non-colorable)" and another for "Gem". Noti
 
 Example sprite:
 
-![](https://github.com/Floogen/FashionSense/tree/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Accessories/Priestess/accessory.png)
+![](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Accessories/Priestess/accessory.png)
