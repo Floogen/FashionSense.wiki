@@ -42,6 +42,7 @@
   * [Animation][animations]
   * [Appearance Syncing][appearance_syncing]
   * [Color Masks][color_masks]
+  * [Color Mask Layers][color_mask_layers]
   * [Conditions][conditions]
   * [Condition Groups][conditional_groups]
   * [Draw Order Override][draw_order_override]
@@ -112,6 +113,7 @@
 [animations]: https://github.com/Floogen/FashionSense/wiki/Animation-Properties
 [appearance_syncing]: https://github.com/Floogen/FashionSense/wiki/Appearance-Syncing
 [color_masks]: https://github.com/Floogen/FashionSense/wiki/Color-Masks-Property
+[color_mask_layers]: https://github.com/Floogen/FashionSense/wiki/Color-Mask-Layers-Property
 [skin_tone_masks]: https://github.com/Floogen/FashionSense/wiki/Skin-Tone-Masks-Property
 [conditions]: https://github.com/Floogen/FashionSense/wiki/Conditions-Properties
 [conditional_groups]: https://github.com/Floogen/FashionSense/wiki/Condition-Groups
