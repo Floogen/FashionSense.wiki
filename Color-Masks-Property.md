@@ -1,12 +1,24 @@
 # What are Color Masks?
 Color masks allow mod authors to specify a list of RGB colors to target for color overlays.
 
-If the `ColorMasks` property is excluded or left blank, then the whole sprite will be targeted by the player's color choice.
+If both the `ColorMasks` and `ColorMaskLayers` properties are excluded, then the whole sprite will be targeted by the player's color choice.
 
-**Note:** Color masks are ignored if `DisableGrayscale` is set to `true`.
+**Note:** All color masks are ignored if `DisableGrayscale` is set to `true`.
+
+## Properties
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`ColorMasks` | `true` | The list of RGB colors to use for the color masking / replacement. | `[]`
+
+## What is the difference between Color Masks and Color Mask Layers?
+While [Color mask layers](https://github.com/Floogen/FashionSense/wiki/Color-Mask-Layers-Property) act primarily the same as the `ColorMasks` property, the following should be noted:
+* `ColorMaskLayers` allows for multiple colorable sections, while `ColorMasks` only allows for one colorable section to be set.
+* `ColorMaskLayers` can "protect" colors of an appearance by using its `IgnoreUserColorChoice` property.
+
+**Note:** Using `ColorMasks` and `ColorMaskLayers` together is not supported.
 
 ## Multiple Color Targets
-Multiple RGB colors can be targeted via `ColorMasks`, allowing mod authors to create different regions within the sprite that change color according to the player's color choice.
+Multiple RGB colors can be targeted via `ColorMasks`, allowing mod authors to specify colors within the sprite that change according to the player's own color choice.
 
 **Note:** The RGB colors listed in `ColorMasks` **do not have** to be grayscale, as they can be any possible RGB color.
 
