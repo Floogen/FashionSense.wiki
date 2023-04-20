@@ -21,7 +21,7 @@ Each layer is recommended to have its own unique `Name` and should not have any 
 
 **Additional note:** If the color given is not grayscale, then the color overlay will be treated as additive. This means the resulting color will be a different hue compared to any grayscale counterpart.
 
-# Example Usage
+# Example Usages
 ## Multiple Color Layers
 Below is the [Multiple Color Layers Overalls](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Shirts/MultipleColorLayersOveralls), found in the example pack.
 
