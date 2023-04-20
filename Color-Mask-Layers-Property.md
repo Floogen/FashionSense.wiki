@@ -79,7 +79,9 @@ Example sprite:
 ## Excluded Color Layer
 Below is the [Priestess](https://github.com/Floogen/FashionSense/tree/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Accessories/Priestess), found in the example pack.
 
-Two layers are given, one for "Ring (non-colorable)" and another for "Gem". Notice that the first layer is utilizing the `IgnoreUserColorChoice` property, which means the colors specified in `Values` won't be affected by the player's color choices and will not appear in the layers listed in the UI.
+Two layers are given, one for "Ring (non-colorable)" and another for "Gem".
+
+Notice that the first layer is utilizing the `IgnoreUserColorChoice` property, which means the colors specified in `Values` won't be affected by the player's color choices and will not appear in the layers listed in the UI. The second layer "Gem" remains recolorable by the player.
 
 ```jsonc
 {
