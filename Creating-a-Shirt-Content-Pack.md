@@ -64,7 +64,7 @@ It is important to note that the `manifest.json` file must contain the following
 }
 ```
 
-**Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Fashion Sense [found here](https://github.com/Floogen/FashionSense/blob/af7d0576b96f6045a26e31eed0a64967ca91e77c/FashionSense/FashionSense.csproj#L3).
+**Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Fashion Sense [found here](https://github.com/Floogen/FashionSense/blob/development/FashionSense/FashionSense.csproj#L3).
 
 &nbsp;
 # Creating Shirts
@@ -123,7 +123,7 @@ An overview of the required properties for `shirt.json`:
 Property |  | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Name` | **Required** | Name of the shirt, which **can** contain spaces. | `N/A`
-`Format` | **Recommended** | The format version to use, which should be set to Fashion Sense's [current version](https://github.com/Floogen/FashionSense/blob/378951c65020144ba733da597882e17749085674/FashionSense/FashionSense.csproj#L3). | `"1.0.0"`
+`Format` | **Recommended** | The format version to use, which should be set to Fashion Sense's [current version](https://github.com/Floogen/FashionSense/blob/development/FashionSense/FashionSense.csproj#L3). | `"1.0.0"`
 `BackShirt` | **Optional** <sup>[1](#shirtmodel)</sup> | Specifies how the shirt will look while the player is facing backwards.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Shirt-Model-Properties) | `null`
 `RightShirt` | **Optional** <sup>[1](#shirtmodel)</sup> | Specifies how the shirt will look while the player is facing right.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Shirt-Model-Properties) | `null`
 `FrontShirt` | **Optional** <sup>[1](#shirtmodel)</sup> | Specifies how the shirt will look while the player is facing forward.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Shirt-Model-Properties) | `null`
