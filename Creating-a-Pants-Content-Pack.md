@@ -60,7 +60,7 @@ It is important to note that the `manifest.json` file must contain the following
 }
 ```
 
-**Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Fashion Sense [found here](https://github.com/Floogen/FashionSense/blob/af7d0576b96f6045a26e31eed0a64967ca91e77c/FashionSense/FashionSense.csproj#L3).
+**Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Fashion Sense [found here](https://github.com/Floogen/FashionSense/blob/development/FashionSense/FashionSense.csproj#L3).
 
 &nbsp;
 # Creating Pants
@@ -112,7 +112,7 @@ An overview of the required properties for `pants.json`:
 Property |  | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Name` | **Required** | Name of the pants, which **can** contain spaces. | `N/A`
-`Format` | **Recommended** | The format version to use, which should be set to Fashion Sense's [current version](https://github.com/Floogen/FashionSense/blob/378951c65020144ba733da597882e17749085674/FashionSense/FashionSense.csproj#L3). | `"1.0.0"`
+`Format` | **Recommended** | The format version to use, which should be set to Fashion Sense's [current version](https://github.com/Floogen/FashionSense/blob/development/FashionSense/FashionSense.csproj#L3). | `"1.0.0"`
 `BackPants` | **Optional** <sup>[1](#pantsmodel)</sup> | Specifies how the pants will look while the player is facing backwards.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Pants-Model-Properties) | `null`
 `RightPants` | **Optional** <sup>[1](#pantsmodel)</sup> | Specifies how the pants will look while the player is facing right.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Pants-Model-Properties) | `null`
 `FrontPants` | **Optional** <sup>[1](#pantsmodel)</sup> | Specifies how the pants will look while the player is facing forward.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Pants-Model-Properties) | `null`
