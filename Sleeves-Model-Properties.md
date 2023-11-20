@@ -7,6 +7,7 @@ Property | Required | Description | Default
 `DisableNativeOffset` | `false` | If `true`, disables the framework's native offsets.<br/>This is useful when using modified vanilla tilesheets, as they are already properly offset for each frame. | `false`
 `Scale` | `false` | Determines how the sleeve's size is scaled when drawn | `4.0`
 `DrawOrderOverride` | `false` | Overrides the default draw order for this appearance. <br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/DrawOrderOverride-Property) | `false`
+`HidePlayerBase` | `false` | If `true`, hides the player's base sprite | `false`
 `HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the sleeves sprite | `true`
 `HideWhileWearingBathingSuit` | `false` | If `true` and the player is wearing a bathing suit, hides the sleeves sprite | `true`
 `HideWaterLine` | `false` | If `true` and the player is swimming, hides water line sprite that appears while swimming | `false`
