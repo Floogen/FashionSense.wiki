@@ -34,6 +34,13 @@ See [Creating a Shoes Content Pack](https://github.com/Floogen/FashionSense/wiki
 ## Templates
 Fashion Sense has several template files available for ease of use, which can be found on [this page](https://github.com/Floogen/FashionSense/wiki/Templates).
 
+## Preset Outfits
+Content pack authors can include custom outfits as part of their pack via `preset_outfits.json`.
+
+These preset outfits can be selected by clicking the "Presets" button in the outfits menu.
+
+An example of a `preset_outfits.json` can be [within the example pack](https://github.com/Floogen/FashionSense/blob/v6.0.0-alpha.6/FashionSense/Examples/%5BFS%5D%20Example%20Pack/preset_outfits.json).
+
 ## Default Draw Order
 The default draw order is the following:
 
@@ -48,10 +55,3 @@ The default draw order is the following:
 **Note:** Each appearance draws over the previous item in the above list. For example, shirts draw over pants, hats over sleeves and so on.
 
 **Additional Note:** This order can be changed by using appearance specific properties, such as accessory's `DrawBeforeHair`.
-
-## Preset Outfits
-Content pack authors can include custom outfits as part of their pack via `preset_outfits.json`.
-
-These preset outfits can be selected by clicking the "Presets" button in the outfits menu.
-
-An example of a `preset_outfits.json` can be [within the example pack](https://github.com/Floogen/FashionSense/blob/v6.0.0-alpha.6/FashionSense/Examples/%5BFS%5D%20Example%20Pack/preset_outfits.json).
