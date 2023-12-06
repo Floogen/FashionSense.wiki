@@ -52,6 +52,6 @@ The default draw order is the following:
 ## Preset Outfits
 Content pack authors can include custom outfits as part of their pack via `preset_outfits.json`.
 
-These preset outfits can be found by clicking the "Presets" button in the outfits menu.
+These preset outfits can be selected by clicking the "Presets" button in the outfits menu.
 
 An example of a `preset_outfits.json` can be [within the example pack](https://github.com/Floogen/FashionSense/blob/v6.0.0-alpha.6/FashionSense/Examples/%5BFS%5D%20Example%20Pack/preset_outfits.json).
