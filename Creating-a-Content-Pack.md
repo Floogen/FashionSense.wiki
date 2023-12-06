@@ -48,3 +48,8 @@ The default draw order is the following:
 **Note:** Each appearance draws over the previous item in the above list. For example, shirts draw over pants, hats over sleeves and so on.
 
 **Additional Note:** This order can be changed by using appearance specific properties, such as accessory's `DrawBeforeHair`.
+
+## Preset Outfits
+Content pack authors can include preassembled outfits as part of their FS pack via `preset_outfits.json`.
+
+An example of a `preset_outfits.json` can be [within the example pack](https://github.com/Floogen/FashionSense/blob/v6.0.0-alpha.6/FashionSense/Examples/%5BFS%5D%20Example%20Pack/preset_outfits.json).
