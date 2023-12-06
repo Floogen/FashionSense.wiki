@@ -17,6 +17,7 @@ Property | Required | Description | Default
 # Conditions List
 Name | Description | Expected Value | Example Value
 ------------ | ------------- | ------------- | -------------
+`GameStateQuery` | TA [game state query](https://github.com/Floogen/SolidFoundations/wiki/Game-State-Queries) which determines if the output should be created | `string` | `N/A`
 `MovementSpeed` | The speed which the player is moving at. Affected by terrain, buffs and horse riding.<br/><br/>**Note:** Is true if the given input is **greater than or equal to** the player's current speed. | `long` | `5`
 `MovementSpeedLogical` | The speed which the player is moving at. Affected by terrain, buffs and horse riding.<br/><br/>Unlike `MovementSpeed`, this condition can make use of the `Operator` logic. | `long` | `5`
 `MovementDuration` | Duration (milliseconds) that the player has been moving.<br/>The duration resets when the player stops moving.<br/><br/>**Note:** Is true if the given input is **greater than or equal to** the player's current movement duration. | `long` | `1000`
