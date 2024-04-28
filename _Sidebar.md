@@ -4,6 +4,9 @@
     * [Structure][structure_accessory]
     * [Basic Example][basic_example_accessory]
     * [Animated Example][animated_example_accessory]
+  * [Body Content Pack][content_pack_body]
+    * [Structure][structure_body]
+    * [Basic Example][basic_example_body]
   * [Hairstyle Content Pack][content_pack_hairstyle]
     * [Structure][structure_hairstyle]
     * [Basic Example][basic_example_hairstyle]
@@ -31,6 +34,7 @@
 <br/><br/>
 * Models
   * [Accessory][accessorymodel]
+  * [Body][bodymodel]
   * [Hair][hairmodel]
   * [Hat][hatmodel]
   * [Shirt][shirtmodel]
@@ -72,6 +76,10 @@
 [basic_example_accessory]: https://github.com/Floogen/FashionSense/wiki/Creating-an-Accessory-Content-Pack#basic-json-example
 [animated_example_accessory]: https://github.com/Floogen/FashionSense/wiki/Creating-an-Accessory-Content-Pack#animated-json-example
 
+[content_pack_body]: https://github.com/Floogen/FashionSense/wiki/Creating-an-Body-Content-Pack
+[structure_body]: https://github.com/Floogen/FashionSense/wiki/Creating-an-Body-Content-Pack#structure
+[basic_example_body]: https://github.com/Floogen/FashionSense/wiki/Creating-an-Body-Content-Pack#basic-json-example
+
 [content_pack_hairstyle]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Hairstyle-Content-Pack
 [structure_hairstyle]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Hairstyle-Content-Pack#structure
 [basic_example_hairstyle]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Hairstyle-Content-Pack#basic-json-example
@@ -103,6 +111,7 @@
 [animated_example_shoes]: https://github.com/Floogen/FashionSense/wiki/Creating-a-Shoes-Content-Pack#animated-json-example
 
 [accessorymodel]: https://github.com/Floogen/FashionSense/wiki/Accessory-Model-Properties
+[bodymodel]: https://github.com/Floogen/FashionSense/wiki/Body-Model-Properties
 [hairmodel]: https://github.com/Floogen/FashionSense/wiki/Hair-Model-Properties
 [hatmodel]: https://github.com/Floogen/FashionSense/wiki/Hat-Model-Properties
 [shirtmodel]: https://github.com/Floogen/FashionSense/wiki/Shirt-Model-Properties
