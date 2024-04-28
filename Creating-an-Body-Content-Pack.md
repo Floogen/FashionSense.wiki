@@ -196,6 +196,7 @@ The `EyePosition` property is used to tell the framework where the player's head
 The corresponding `body.png`
 
 ![](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Bodies/BodyTemplate/body.png)
+
 ![](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Bodies/BodyTemplate/eyes.png)
 
 The layout requirements for `body.png` is fairly relaxed, as the framework utilizes `StartingPosition`, `EyePosition` and `BodySize` to determine where the body sprites are located.
