@@ -11,7 +11,7 @@ To use these templates, simply replace the `Name` property and modify the respec
 **Note:** This template is intended for 16x16 accessory sprites. For larger sprites, the template will need further modifications.
 
 ## Body
-[Accessory Template](https://github.com/Floogen/FashionSense/tree/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Bodies/BodyTemplate)
+[Body Template](https://github.com/Floogen/FashionSense/tree/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Bodies/BodyTemplate)
 
 **Note:** This template is intended for 16x32 body sprites. For larger sprites, the template will need further modifications.
 
