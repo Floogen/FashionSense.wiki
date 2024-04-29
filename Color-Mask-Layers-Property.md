@@ -9,7 +9,7 @@ If both the `ColorMasks` and `ColorMaskLayers` properties are excluded, then the
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Name` | `true` | The name of the layer, which will be displayed to the user if `IgnoreUserColorChoice` is `false`. | `N/A`
-`DefaultColor` | `false` | The default color to apply, if the appearance has not been loaded yet. | `N/A`
+`DefaultColor` | `false` | The default color to apply, if the color has not been overridden by the user. | `N/A`
 `IgnoreUserColorChoice` | `false` | If set to `true`, the colors specified in `Values` will be protected from the player's color choice.<br>The layer will also be hidden from the player's view. | `false`
 `Values` | `true` | The list of RGB colors to use for the color masking / replacement. | `[]`
 
