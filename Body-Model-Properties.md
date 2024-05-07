@@ -1,8 +1,8 @@
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `StartingPosition` | `true` | Used to determine where the starting point is (top-left most pixel for the `BodyModel`) | `N/A`
-`EyeBackgroundPosition` | `true` | Where the player's face / eye background (for blinking) would be in relation to the body in `body.png`.<br/>Given in pixels relative to the game. | `N/A`
-`EyePosition` | `true` | Where the player's eyes (for blinking) would be in relation to the body in `body.png`.<br/>Given in pixels relative to the game. | `N/A`
+`EyeBackgroundPosition` | `true` | Where the player's face / eye background (for blinking) would be in relation to the body in `body.png`.<br/>Given in pixels, relative to the game. | `N/A`
+`EyePosition` | `true` | Where the player's eyes (for blinking) would be in relation to the body in `body.png`.<br/>Given in pixels, relative to the game. | `N/A`
 `EyeBaseSourceRectangle` | `false` | Determines the background of the player's eye, based on the given rectangle against the `body.png`. | `{"X": 5, "Y": 16, "Width": 2, "Height": 2 }`
 `BodySize` | `true` | Specifies how width and long the body sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the body sprite if `true`, which is useful for `LeftBody` / `RightBody` | `false`
