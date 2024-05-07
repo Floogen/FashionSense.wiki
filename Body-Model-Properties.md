@@ -3,8 +3,8 @@ Property | Required | Description | Default
 `StartingPosition` | `true` | Used to determine where the starting point is (top-left most pixel for the `BodyModel`) | `N/A`
 `EyeBackgroundPosition` | `true` | Where the player's face / eye background (for blinking) would be in relation to the body in `body.png` | `N/A`
 `EyePosition` | `true` | Where the player's eyes (for blinking) would be in relation to the body in `body.png` | `N/A`
-`BodySize` | `true` | Specifies how width and long the body sprite is in pixels | `N/A`
 `EyeBaseSourceRectangle` | `false` | Determines the background of the player's eye, based on the given rectangle against the `body.png`. | `{"X": 5, "Y": 18, "Width": 6, "Height": 2 }`
+`BodySize` | `true` | Specifies how width and long the body sprite is in pixels | `N/A`
 `Flipped` | `false` | Flips the body sprite if `true`, which is useful for `LeftBody` / `RightBody` | `false`
 `Scale` | `false` | Determines how the body's size is scaled when drawn | `4.0`
 `DrawOrderOverride` | `false` | Overrides the default draw order for this appearance. <br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/DrawOrderOverride-Property) | `false`
