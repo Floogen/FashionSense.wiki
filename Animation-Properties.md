@@ -6,6 +6,9 @@ Property | Required | Description | Default
 `OverrideStartingIndex` | `false` | When `true` the animation will start from this point onward.<br/> It will continue to do this until its `Conditions` are `false` or the player changes direction / movement state | `false`
 `Duration` | `false` | Determines how long this section plays in milliseconds.<br/>This can utilize the [random function](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties/#random-function). | `1000`
 `Conditions` | `false` | If given, this section will only play if the required conditions evaluate `true`.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Conditions-Properties) | `null`
+`Offset` | `false` | Measured in pixels, this offsets the appearance when drawn. | `{ "X": 0, "Y": 0 }`
+`EyesOffset` | `false` | Measured in pixels, this offsets the player's eyes when drawn, given in pixels.<br/>Only applicable to `BodyModel`. | `{ "X": 0, "Y": 0 }`
+`PlayerOffset` | `false` | Measured in pixels, this offsets the player's whole sprite (body + appearances) when drawn, given in pixels.<br/>Only applicable to `BodyModel`. | `{ "X": 0, "Y": 0 }`
 
 1. <a name="frame"> The sprite displayed is based off the following formula: `StartingPosition` + `SpriteSize` * `Frame`.
 
