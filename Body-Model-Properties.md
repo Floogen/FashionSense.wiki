@@ -4,7 +4,7 @@ Property | Required | Description | Default
 `EyeBackgroundPosition` | `true` | Where the player's face / eye background (for blinking) would be in relation to the body in `body.png` | `N/A`
 `EyePosition` | `true` | Where the player's eyes (for blinking) would be in relation to the body in `body.png` | `N/A`
 `BodySize` | `true` | Specifies how width and long the body sprite is in pixels | `N/A`
-`HideEyes` | `false` | Disables drawing the player's eyes animation | `false`
+`EyeBaseSourceRectangle` | `false` | Determines the background of the player's eye, based on the given rectangle against the `body.png`. | `{"X": 5, "Y": 18, "Width": 6, "Height": 2 }`
 `Flipped` | `false` | Flips the body sprite if `true`, which is useful for `LeftBody` / `RightBody` | `false`
 `Scale` | `false` | Determines how the body's size is scaled when drawn | `4.0`
 `DrawOrderOverride` | `false` | Overrides the default draw order for this appearance. <br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/DrawOrderOverride-Property) | `false`
@@ -13,6 +13,7 @@ Property | Required | Description | Default
 `LegOffset` | `false` | The offset to apply to all equipped pants and shoes | `0`
 `BodyOffset` | `false` | The offset to apply to all equipped shirts | `0`
 `ArmsOffset` | `false` | The offset to apply to all equipped sleeves | `0`
+`ShoeOffset` | `false` | The offset to apply to all equipped sleeves | `0`
 `HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the body sprite | `false`
 `HideWhileWearingBathingSuit` | `false` | If `true` and the player is wearing a bathing suit, hides the body sprite | `false`
 `HideWaterLine` | `false` | If `true` and the player is swimming, hides water line sprite that appears while swimming | `false`
