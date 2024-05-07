@@ -121,6 +121,7 @@ Property |  | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Name` | **Required** | Name of the body, which **can** contain spaces. | `N/A`
 `Format` | **Recommended** | The format version to use, which should be set to Fashion Sense's [current version](https://github.com/Floogen/FashionSense/blob/development/FashionSense/FashionSense.csproj#L3). | `"1.0.0"`
+`HideEyes` | `false` | Disables drawing the player's eyes animation | `false`
 `BackBody` | **Optional** <sup>[1](#bodymodel)</sup> | Specifies how the body will look while the player is facing backwards.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Body-Model-Properties) | `null`
 `RightBody` | **Optional** <sup>[1](#bodymodel)</sup> | Specifies how the body will look while the player is facing right.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Body-Model-Properties) | `null`
 `FrontBody` | **Optional** <sup>[1](#bodymodel)</sup> | Specifies how the body will look while the player is facing forward.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Body-Model-Properties) | `null`
