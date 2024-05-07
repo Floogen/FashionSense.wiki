@@ -8,12 +8,12 @@ Property | Required | Description | Default
 `Flipped` | `false` | Flips the body sprite if `true`, which is useful for `LeftBody` / `RightBody` | `false`
 `Scale` | `false` | Determines how the body's size is scaled when drawn | `4.0`
 `DrawOrderOverride` | `false` | Overrides the default draw order for this appearance. <br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/DrawOrderOverride-Property) | `false`
-`AccessoryOffset` | `false` | The offset to apply to all equipped accessories | `0`
-`HeadOffset` | `false` | The offset to apply to all equipped hairs and hats | `0`
-`LegOffset` | `false` | The offset to apply to all equipped pants and shoes | `0`
-`BodyOffset` | `false` | The offset to apply to all equipped shirts | `0`
-`ArmsOffset` | `false` | The offset to apply to all equipped sleeves | `0`
-`ShoeOffset` | `false` | The offset to apply to all equipped sleeves | `0`
+`AccessoryOffset` | `false` | Given in pixel, this offset applies to all equipped accessories | `0`
+`HeadOffset` | `false` | Given in pixel, this offset applies to all equipped hairs and hats | `0`
+`LegOffset` | `false` | Given in pixel, this offset applies to all equipped pants and shoes | `0`
+`ShoeOffset` | `false` | Given in pixel, this offset applies to all just the equipped shoes | `0`
+`BodyOffset` | `false` | Given in pixel, this offset applies to all equipped shirts | `0`
+`ArmsOffset` | `false` | Given in pixel, this offset applies to all equipped sleeves | `0`
 `HideWhileSwimming` | `false` | If `true` and the player is swimming, hides the body sprite | `false`
 `HideWhileWearingBathingSuit` | `false` | If `true` and the player is wearing a bathing suit, hides the body sprite | `false`
 `HideWaterLine` | `false` | If `true` and the player is swimming, hides water line sprite that appears while swimming | `false`
