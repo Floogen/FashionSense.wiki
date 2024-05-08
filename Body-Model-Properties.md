@@ -40,9 +40,6 @@ Property |  | Description | Example
 
 &nbsp;
 ## All Four Body Example
-```
-```
-
 ```json
 {
   // See the wiki for all body properties: https://github.com/Floogen/FashionSense/wiki/Body-Model-Properties
