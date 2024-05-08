@@ -8,6 +8,7 @@ Property | Required | Description | Default
 `Flipped` | `false` | Flips the body sprite if `true`, which is useful for `LeftBody` / `RightBody` | `false`
 `Scale` | `false` | Determines how the body's size is scaled when drawn | `4.0`
 `DrawOrderOverride` | `false` | Overrides the default draw order for this appearance. <br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/DrawOrderOverride-Property) | `false`
+`Portrait` | `false` | Overrides the vanilla portrait constraints to allow for better control of the player's image drawn in menus and maps.<br/>Only applicable to `FrontBody`.<br/>[See this section for more details.](https://github.com/Floogen/FashionSense/wiki/Body-Model-Properties#portrait-property) | `null`
 `AccessoryOffset` | `false` | Given in pixels, this offset applies to all equipped accessories | `0`
 `HeadOffset` | `false` | Given in pixels, this offset applies to all equipped hairs and hats | `0`
 `LegOffset` | `false` | Given in pixels, this offset applies to all equipped pants and shoes | `0`
@@ -31,8 +32,16 @@ Property | Required | Description | Default
 `Tags` | `false` | A list of keywords that can be searched against in the appearance search menu | `[]`
 
 &nbsp;
+## Portrait Property
+Property |  | Description | Example
+------------ | ------------- | ------------- | -------------
+`SourceRectangle` | **Required** | Determines the section of the `body.png` to use for the portrait image. | `{"X": 0, "Y": 0, "Width": 16, "Height": 16 }`
+`Offset` | **Optional** | Adjusts the position of the portrait sprite. | `{"X": 0, "Y": 0 }`
+
+&nbsp;
 ## All Four Body Example
-![](https://github.com/Floogen/FashionSense/blob/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Bodies/BodyTemplate/body.png)
+```
+```
 
 ```json
 {
