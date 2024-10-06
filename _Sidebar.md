@@ -61,7 +61,7 @@
   * [Content Patcher Tokens][tokens]
   * [Content Patcher Integration][content_patcher]
   * [Hand Mirror Tool][hand_mirror]
-  * [Mannequins][mannequins]
+  * [Using Mannequins][mannequins]
   * [Templates][templates]
   * [Examples & Gallery][examples]
 <br/><br/>
