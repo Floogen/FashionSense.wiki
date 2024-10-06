@@ -50,6 +50,7 @@
   * [Conditions][conditions]
   * [Condition Groups][conditional_groups]
   * [Draw Order Override][draw_order_override]
+  * [Item][item]
   * [Locking Appearances][is_locked]
   * [Lights][lights]
   * [Scale][scale]
@@ -130,6 +131,7 @@
 [scale]: https://github.com/Floogen/FashionSense/wiki/Scale-Property
 [is_locked]: https://github.com/Floogen/FashionSense/wiki/IsLocked-Property
 [draw_order_override]: https://github.com/Floogen/FashionSense/wiki/DrawOrderOverride-Property
+[item]: https://github.com/Floogen/FashionSense/wiki/Item-Properties
 
 [smapi_reload]: https://github.com/Floogen/FashionSense/wiki/SMAPI-Commands#reloading
 [smapi_debug]: https://github.com/Floogen/FashionSense/wiki/SMAPI-Commands#debugging
