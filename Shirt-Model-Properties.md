@@ -1,5 +1,6 @@
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
+`Item` | `false` | Adds the shirt as a wearable in-game item.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Item-Properties) | `N/A`
 `StartingPosition` | `true` | Used to determine where the starting point is (top-left most pixel for the `ShirtModel`) | `N/A`
 `BodyPosition` | `true` | Where the player's body would be in relation to the shirts in `shirt.png` | `N/A`
 `ShirtSize` | `true` | Specifies how width and long the shirts sprite is in pixels | `N/A`
