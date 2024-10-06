@@ -1,5 +1,6 @@
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
+`Item` | `false` | Adds the hat as a wearable in-game item.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Item-Properties) | `N/A`
 `StartingPosition` | `true` | Used to determine where the starting point is (top-left most pixel for the `HatModel`) | `N/A`
 `HeadPosition` | `true` | Where the player's head would be in relation to the hats in `hat.png` | `N/A`
 `HatSize` | `true` | Specifies how width and long the hats sprite is in pixels | `N/A`
