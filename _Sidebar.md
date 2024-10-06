@@ -61,6 +61,7 @@
   * [Content Patcher Tokens][tokens]
   * [Content Patcher Integration][content_patcher]
   * [Hand Mirror Tool][hand_mirror]
+  * [Mannequins][mannequins]
   * [Templates][templates]
   * [Examples & Gallery][examples]
 <br/><br/>
@@ -139,5 +140,6 @@
 [api]: https://github.com/Floogen/FashionSense/wiki/Fashion-Sense-API
 [tokens]: https://github.com/Floogen/FashionSense/wiki/Content-Patcher-Tokens
 [hand_mirror]: https://github.com/Floogen/FashionSense/wiki/Hand-Mirror-Tool
+[mannequins]: https://github.com/Floogen/FashionSense/wiki/Using-Mannequins
 [examples]: https://github.com/Floogen/FashionSense/wiki/Examples-&-Gallery
 [templates]: https://github.com/Floogen/FashionSense/wiki/Templates
