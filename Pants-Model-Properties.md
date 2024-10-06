@@ -1,5 +1,6 @@
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
+`Item` | `false` | Adds the pants as a wearable in-game item.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Item-Properties) | `N/A`
 `StartingPosition` | `true` | Used to determine where the starting point is (top-left most pixel for the `PantsModel`) | `N/A`
 `BodyPosition` | `true` | Where the player's body would be in relation to the pants in `pants.png` | `N/A`
 `PantsSize` | `true` | Specifies how width and long the pants sprite is in pixels | `N/A`
