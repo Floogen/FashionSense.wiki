@@ -11,7 +11,7 @@ Property | Required | Description | Default
 `SpriteSize` | `true` | The size (in pixels) of the sprite located within the appearance's `.png` file (such as `shirt.png`). | `N/A`
 
 &nbsp;
-## Adding Item to Store
+## Adding to a Store
 The item can be added to in-game stores via [Content Patcher](https://github.com/Pathoschild/StardewMods/blob/develop/ContentPatcher/docs/author-guide.md) by using the item's `Id` property.
 
 Example (adds the [Animated Pumpkin Head](https://github.com/Floogen/FashionSense/tree/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Hats/AnimatedPumpkinHead) to [Pierre's Store](https://stardewvalleywiki.com/Pierre%27s_General_Store)):
