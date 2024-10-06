@@ -50,11 +50,11 @@
   * [Conditions][conditions]
   * [Condition Groups][conditional_groups]
   * [Draw Order Override][draw_order_override]
-  * [Item][item]
   * [Locking Appearances][is_locked]
   * [Lights][lights]
   * [Scale][scale]
   * [Skin Tone Masks][skin_tone_masks]
+  * [Wearable Item][item]
 <br/><br/>
 * Resources
   * [Fashion Sense API][api]
