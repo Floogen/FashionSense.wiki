@@ -25,6 +25,7 @@ Property | Required | Description | Default
 `IdleAnimation` | `false` | Animation to play while the player is standing still.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
 `MovementAnimation` | `false` | Animation to play while the player is moving.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
 `Tags` | `false` | A list of keywords that can be searched against in the appearance search menu | `[]`
+`FromItemId` | `false` | Links this appearance to an existing in-game item, using vanilla dimensions to automatically populate the required Fashion Sense fields.<br/>Should only be used when adding appearances via Content Patcher.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Content-Patcher-Integration#fromitemid) | `N/A`
 
 &nbsp;
 ## Custom Sleeve Recoloring 
