@@ -34,7 +34,6 @@ To start making changes to the relevant Fashion Sense appearance properties, you
 Example of a `content.json` which sets `IsLocked` for the hat [Animated Pumpkin Head](https://github.com/Floogen/FashionSense/tree/development/FashionSense/Examples/%5BFS%5D%20Example%20Pack/Hats/AnimatedPumpkinHead) until 9PM in the game:
 ```jsonc
 {
-  "Format": "1.26.0",
   "Changes": [
     {
       "Action": "EditData",
@@ -83,6 +82,81 @@ Appearance Type | Data Path
 [Shoes](https://github.com/Floogen/FashionSense/wiki/Shoes-Model-Properties) | `ShoesData`
 [Body](https://github.com/Floogen/FashionSense/wiki/Body-Model-Properties) | `BodyData`
 
+
+## Using an in-game Hat or Shirt
+Fashion Sense supports creating a Hat or Shirt appearance via an existing in-game item that has been added via Content Patcher.
+
+Example of a `content.json` which creates an in-game Hat via Content Patcher before using it to create a Fashion Sense appearance (adding it to the Hand Mirror) via the `FromItemId` property:
+```jsonc
+{
+  "Changes": [
+    // Load in the Hat textures
+    {
+      "Action": "Load",
+      "Target": "Mods.PeacefulEnd.ContentPatcherForFashionSense.TestHat",
+      "FromFile": "assets/test_hat.png"
+    },
+    {
+      "Action": "Load",
+      "Target": "Mods.PeacefulEnd.ContentPatcherForFashionSense.ActualHat",
+      "FromFile": "assets/actual_hat.png"
+    },
+    // Load in the Fashion Sense Hat
+    {
+      "Action": "EditData",
+      "Target": "Data/PeacefulEnd/FashionSense/HatData",
+      "Entries": {
+        // The key should follow the format: PackId/PackType/Name
+        "ExampleAuthor.ContentPatcherForFashionSense/Hat/Test Hat": {
+          "Author": "ExampleAuthor", // The author name to display in the Hand Mirror when using the given Fashion Sense pack
+          "PackName": "FS Appearances via Content Patcher", // Name of the Fashion Sense pack (multiple appearances may be part of a pack)
+          "PackId": "ExampleAuthor.ContentPatcherForFashionSense", // ID of the Fashion Sense pack, usually the manifest ID of the manifest.json
+          "Name": "Test Hat", // Name of the Fashion Sense item
+          "TexturePath": "Mods.PeacefulEnd.ContentPatcherForFashionSense.TestHat",
+          "FrontHat": {
+            "DisableGrayscale": true,
+            "StartingPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "HeadPosition": {
+              "X": -2,
+              "Y": 0
+            },
+            "HatSize": {
+              "Width": 16,
+              "Length": 16
+            }
+          }
+        }
+      }
+    },
+    // Load in an in-game hat, to use as a Fashion Sense Hat
+    // add hat data
+    {
+      "Action": "EditData",
+      "Target": "Data/Hats",
+      "Entries": {
+        "ExampleAuthor.ContentPatcherForFashionSense/Hat/Actual Hat": "ExampleAuthor.ContentPatcherForFashionSense.Hat.Actual Hat/An actual hat./true/true//Actual Hat/0/Mods.PeacefulEnd.ContentPatcherForFashionSense.ActualHat"
+      }
+    },
+    // Load in the Fashion Sense Hat (by using an existing in-game hat)
+    {
+      "Action": "EditData",
+      "Target": "Data/PeacefulEnd/FashionSense/HatData",
+      "Entries": {
+        // The key should follow the format: PackId/PackType/Name
+        "ExampleAuthor.ContentPatcherForFashionSense/Hat/Test Hat": {
+          "Author": "ExampleAuthor", // The author name to display in the Hand Mirror when using the given Fashion Sense pack
+          "PackName": "FS Appearances via Content Patcher", // Name of the Fashion Sense pack (multiple appearances may be part of a pack)
+          "PackId": "ExampleAuthor.ContentPatcherForFashionSense", // ID of the Fashion Sense pack, usually the manifest ID of the manifest.json
+          "FromItemId": "(H)ExampleAuthor.ContentPatcherForFashionSense/Hat/Actual Hat"
+        }
+      }
+    }
+  ]
+}
+```
 
 ## Update rates
 The framework will sync changes immediately with Content Patcher when using `OnDayStart`, `OnLocationChange` or `OnTimeChange` for the `Update` field.
