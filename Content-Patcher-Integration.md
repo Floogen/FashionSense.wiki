@@ -38,7 +38,7 @@ Example of a `content.json` which sets `IsLocked` for the hat [Animated Pumpkin 
   "Changes": [
     {
       "Action": "EditData",
-      "Target": "Data/PeacefulEnd/FashionSense/AppearanceData",
+      "Target": "Data/PeacefulEnd/FashionSense/HatData",
       "Fields": {
         "ExampleAuthor.ExampleFashionSensePack/Hat/Animated Pumpkin Head": {
           "IsLocked": true
@@ -51,7 +51,7 @@ Example of a `content.json` which sets `IsLocked` for the hat [Animated Pumpkin 
     },
     {
       "Action": "EditData",
-      "Target": "Data/PeacefulEnd/FashionSense/AppearanceData",
+      "Target": "Data/PeacefulEnd/FashionSense/HatData",
       "Fields": {
         "ExampleAuthor.ExampleFashionSensePack/Hat/Animated Pumpkin Head": {
           "IsLocked": false
@@ -66,10 +66,22 @@ Example of a `content.json` which sets `IsLocked` for the hat [Animated Pumpkin 
 }
 ```
 
-### The Fashion Sense Data Path
-Notice the `"Target"` property is set to: `Data/PeacefulEnd/FashionSense/AppearanceData`
+### The Fashion Sense Data Paths
+Notice the `"Target"` property is set to: `Data/PeacefulEnd/FashionSense/HatData`
 
-This is the path in which Fashion Sense stores all relevant appearance data and enables for external, dynamic changes.
+This is the path in which Fashion Sense stores all Hat data and enables for external, dynamic changes.
+
+The full list of data paths are as follows
+Appearance Type | Data Path
+------------ | -------------
+[Accessory](https://github.com/Floogen/FashionSense/wiki/Accessory-Model-Properties) | `AccessoryData`
+[Hat](https://github.com/Floogen/FashionSense/wiki/Hat-Model-Properties) | `HatData`
+[Hair](https://github.com/Floogen/FashionSense/wiki/Hair-Model-Properties) | `HairData`
+[Shirt](https://github.com/Floogen/FashionSense/wiki/Shirt-Model-Properties) | `ShirtData`
+[Sleeves](https://github.com/Floogen/FashionSense/wiki/Sleeves-Model-Properties) | `SleevesData`
+[Pants](https://github.com/Floogen/FashionSense/wiki/Pants-Model-Properties) | `PantsData`
+[Shoes](https://github.com/Floogen/FashionSense/wiki/Shoes-Model-Properties) | `ShoesData`
+[Body](https://github.com/Floogen/FashionSense/wiki/Body-Model-Properties) | `BodyData`
 
 
 ## Update rates
