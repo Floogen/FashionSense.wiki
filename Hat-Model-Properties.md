@@ -1,7 +1,6 @@
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Item` | `false` | Adds the hat as a wearable in-game item.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Item-Properties) | `N/A`
-`FromItemId` | `false` | Links this appearance to an existing in-game item, using vanilla dimensions to automatically populate the required Fashion Sense fields.<br/>Should only be used when adding appearances via Content Patcher.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Content-Patcher-Integration#fromitemid) | `N/A`
 `StartingPosition` | `true` | Used to determine where the starting point is (top-left most pixel for the `HatModel`) | `N/A`
 `HeadPosition` | `true` | Where the player's head would be in relation to the hats in `hat.png` | `N/A`
 `HatSize` | `true` | Specifies how width and long the hats sprite is in pixels | `N/A`
@@ -27,6 +26,7 @@ Property | Required | Description | Default
 `IdleAnimation` | `false` | Animation to play while the player is standing still.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
 `MovementAnimation` | `false` | Animation to play while the player is moving.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Animation-Properties) | `null`
 `Tags` | `false` | A list of keywords that can be searched against in the appearance search menu | `[]`
+`FromItemId` | `false` | Links this appearance to an existing in-game item, using vanilla dimensions to automatically populate the required Fashion Sense fields.<br/>Should only be used when adding appearances via Content Patcher.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Content-Patcher-Integration#fromitemid) | `N/A`
 
 &nbsp;
 ## All Four Hat Models Example
