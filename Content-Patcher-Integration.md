@@ -73,14 +73,14 @@ This is the path in which Fashion Sense stores all Hat data and enables for exte
 The full list of data paths are as follows
 Appearance Type | Data Path
 ------------ | -------------
-[Accessory](https://github.com/Floogen/FashionSense/wiki/Accessory-Model-Properties) | `AccessoryData`
-[Hat](https://github.com/Floogen/FashionSense/wiki/Hat-Model-Properties) | `HatData`
-[Hair](https://github.com/Floogen/FashionSense/wiki/Hair-Model-Properties) | `HairData`
-[Shirt](https://github.com/Floogen/FashionSense/wiki/Shirt-Model-Properties) | `ShirtData`
-[Sleeves](https://github.com/Floogen/FashionSense/wiki/Sleeves-Model-Properties) | `SleevesData`
-[Pants](https://github.com/Floogen/FashionSense/wiki/Pants-Model-Properties) | `PantsData`
-[Shoes](https://github.com/Floogen/FashionSense/wiki/Shoes-Model-Properties) | `ShoesData`
-[Body](https://github.com/Floogen/FashionSense/wiki/Body-Model-Properties) | `BodyData`
+[Accessory](https://github.com/Floogen/FashionSense/wiki/Accessory-Model-Properties) | `Data/PeacefulEnd/FashionSense/AccessoryData`
+[Hat](https://github.com/Floogen/FashionSense/wiki/Hat-Model-Properties) | `Data/PeacefulEnd/FashionSense/HatData`
+[Hair](https://github.com/Floogen/FashionSense/wiki/Hair-Model-Properties) | `Data/PeacefulEnd/FashionSense/HairData`
+[Shirt](https://github.com/Floogen/FashionSense/wiki/Shirt-Model-Properties) | `Data/PeacefulEnd/FashionSense/ShirtData`
+[Sleeves](https://github.com/Floogen/FashionSense/wiki/Sleeves-Model-Properties) | `Data/PeacefulEnd/FashionSense/SleevesData`
+[Pants](https://github.com/Floogen/FashionSense/wiki/Pants-Model-Properties) | `Data/PeacefulEnd/FashionSense/PantsData`
+[Shoes](https://github.com/Floogen/FashionSense/wiki/Shoes-Model-Properties) | `Data/PeacefulEnd/FashionSense/ShoesData`
+[Body](https://github.com/Floogen/FashionSense/wiki/Body-Model-Properties) | `Data/PeacefulEnd/FashionSense/BodyData`
 
 
 ## Using an in-game Hat or Shirt
