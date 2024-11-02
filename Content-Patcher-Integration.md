@@ -158,5 +158,8 @@ Example of a `content.json` which creates an in-game Hat via Content Patcher bef
 }
 ```
 
+### `FromItemId`
+`FromItemId` allows users to automatically populate required Fashion Sense appearance properties (such as `Name`, `StartingPosition` and `Size`). These values are populated based on the *vanilla dimensions*, so the property can only be used if the appearance follows the game's format / sizing.
+
 ## Update rates
 The framework will sync changes immediately with Content Patcher when using `OnDayStart`, `OnLocationChange` or `OnTimeChange` for the `Update` field.
