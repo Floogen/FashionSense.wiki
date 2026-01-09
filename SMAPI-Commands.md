@@ -3,7 +3,7 @@ Using the `fs_reload` command will reload all Fashion Sense content packs and ap
 
 This is useful to apply changes to a content pack and see how they reflect in-game, without having to reload the game itself.
 
-Using the `fs_reload_continuous` command will also reload all Fashion Sense content packs, but will do so automatically every 2 seconds. Using the command again will disable the automatic reload.
+Using the `fs_reload_continuous` command will also reload all Fashion Sense content packs, but will do so automatically every 2 seconds. Using the command again will disable the automatic reloading.
 
 ## Debugging
 Using the `fs_display_movement` command will display debugging information in the top left corner of the game.
